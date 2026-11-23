@@ -143,9 +143,3 @@ sizebay-translations/
 Hospedado na [Vercel](https://vercel.com/): **[sizebay-translations.vercel.app](https://sizebay-translations.vercel.app)**
 
 ---
-
-<div align="center">
-
-Feito com ❤️ por [João Luiz Vieira](https://github.com/Jlvieira0909)
-
-</div>
