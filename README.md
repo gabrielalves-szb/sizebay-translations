@@ -141,5 +141,3 @@ sizebay-translations/
 ## 🌐 Deploy
 
 Hospedado na [Vercel](https://vercel.com/): **[sizebay-translations.vercel.app](https://sizebay-translations.vercel.app)**
-
----
