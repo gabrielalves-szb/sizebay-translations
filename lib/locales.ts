@@ -209,14 +209,6 @@ export const LOCALES: LocaleMeta[] = [
     name: "Chinese",
     native: "中文",
     group: "Asia & Pacific",
-    note: "Both `cn` and `zh` exist. Check which one the store loads.",
-  },
-  {
-    code: "zh",
-    name: "Chinese",
-    native: "中文",
-    group: "Asia & Pacific",
-    note: "Both `cn` and `zh` exist. Check which one the store loads.",
   },
   {
     code: "jp",
