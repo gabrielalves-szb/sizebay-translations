@@ -1,0 +1,999 @@
+{
+  "shoe_size": {
+    "fit_loose": "Suelto",
+    "shoe_accessory": {
+      "no_recommendation": {
+        "subtitle": "No pudimos encontrar un tamaño para las medidas a continuación. Ajuste si es necesario.",
+        "title": "No encontramos ninguna talla."
+      },
+      "all_measures": {
+        "measurements_guide": "Guía de Medidas [PDF]",
+        "title": "¿Cuál es el tamaño de tus pies?"
+      },
+      "info_drawer_subtitle": "Para encontrar la mejor talla de zapatos, ¿por qué no nos cuentas un poco sobre ti?"
+    },
+    "recommendation": "Según tu información, esta es la medida de tu pie. Ajusta si es necesario",
+    "foot_shape_question": "¿Cuál es la forma de tu pie?",
+    "title": "¿Cuál es la longitud de tu pie?",
+    "drawer_title": "¿Qué tan largos son tus pies?",
+    "subtitle": {
+      "0": "Cuéntanos un poco sobre ti para encontrar la mejor talla de calzado",
+      "box": {
+        "subtitle": "Coloca una hoja de papel en el suelo contra una pared. Ponte de pie con el talón en el papel y la pared. Marca la punta de tu dedo más largo, luego mide la distancia.",
+        "title": "Cómo medir tu pie correctamente:"
+      }
+    },
+    "fit_description_ideal": "Hay un <strong>pequeño espacio</strong> entre tus dedos y el zapato.",
+    "length_example": "Ponte tu <strong>{{brandName}}</strong> en talla <strong>{{size}}</strong> y cuéntanos cómo se ajusta el largo en tu pie.",
+    "fit_tight": "Acogedor",
+    "fit_ideal": "Ajustado",
+    "open_drawer_button": "Como medirte a ti mismo",
+    "fit_description_loose": "Hay un <strong>gran espacio</strong> entre tus dedos y el zapato.",
+    "shoe_accessory_subtitle": "Seleccione la medida de su pie a continuación, siguiendo nuestra guía\nsobre cómo medirte a ti mismo.",
+    "drawer_button": "Entiendo",
+    "fit_description_tight": "El zapato toca tus dedos <strong>sin espacio</strong>.",
+    "length_question": "¿Cómo te queda el zapato en cuanto al largo?"
+  },
+  "footer": {
+    "add_to_cart_mobile_2": "Añadir a la cesta",
+    "confirm": "Confirmar",
+    "none_of_those": "Ninguno de estos",
+    "save_measures": "Guardar medidas",
+    "view_recommendation": "Ver Recomendación",
+    "print_measurement_tape": "Cinta métrica impresa",
+    "virtual_fitting_room": "Vestidor Virtual",
+    "info_box": "Elija un tamaño personalizado si desea que su chaqueta se adapte a las medidas de su cuerpo",
+    "yes": "Si",
+    "add_to_cart": "Añadir al carrito",
+    "brand_not_found": "No pude encontrar la marca",
+    "proceed": "Seguir",
+    "edit_data": "Editar Datos",
+    "not_yet": "Aún no",
+    "cancel_alt": "No, cancela",
+    "next": "Siguiente",
+    "cancel": "Cancelar",
+    "by-sizebay": "por Sizebay®",
+    "sure": "¡Por supuesto!",
+    "add_profile": "Crear perfil",
+    "create_new_profile": "Crear nuevo perfil",
+    "restart": "Reiniciar",
+    "close": "Cerrar",
+    "select_another_profile": "Seleccionar otro perfil",
+    "continue_without_brand": "no pude encontrar la marca",
+    "unsure": "No estoy seguro",
+    "save": "Guardar",
+    "edit_measures": "Editar Medidas",
+    "proceed_anyway": "Continuar de todos modos",
+    "edit_profile": "Editar perfiles",
+    "add_to_cart_mobile": "Comprar",
+    "back": "Volver"
+  },
+  "composed_measures": {
+    "welcome": {
+      "link_tooltip": "<b>{{suffix}} {{measureName}} ancho.</b>",
+      "item_text": "Mi {{measureName}} tiene {{range}} {{sizeSystem}} de ancho",
+      "measures_range_item": "{{initialRange}} a {{finalRange}}",
+      "tooltip_text": "Haga clic para elegir otro tamaño",
+      "tooltip_instructions": "Haga clic aquí para saber cómo tomar su medida de {{measureName}}",
+      "height": {
+        "item_text": "Soy {{range}} {{sizeSystem}} alto",
+        "link_tooltip": "<b>cuanto mides.</b>",
+        "title": "¿Cuanto mides?",
+        "instructions": "Necesitamos saber tu <b>altura</b> para mostrarte las posibles recomendaciones según"
+      },
+      "title": "¿Cuál es la medida de {{suffix}} {{measureName}}?",
+      "instructions": "¿Qué ancho tiene {{suffix}} <b>{{measureName}}</b>? Necesitamos saber el tamaño de {{suffix}} {{measureName}} para mostrarte las posibles recomendaciones según",
+      "option": "Selecciona la variación"
+    },
+    "height": {
+      "title": "¿Cuánto mides?",
+      "link_tooltip": "para mostrar tu altura"
+    },
+    "table": {
+      "helper_height": "Esta altura va desde {{range}} {{sizeSystem}} de altura. ¿Esta medida es inexacta?",
+      "tooltip_change": "Cambia aquí.",
+      "helper": "Este {{measureName}} tiene una longitud de {{range}} {{sizeSystem}}. ¿Esta medida es inexacta?",
+      "title": "Estos son los tamaños posibles para el <span>{{range}}</span> {{measureName}}",
+      "vfr_tooltip": "¿Tienes tus medidas? ¿Por qué no pruebas a descubrir tu talla en el probador virtual?"
+    }
+  },
+  "body_measurements": {
+    "diameter": "DIÁMETRO",
+    "collar": "Collarín",
+    "length": "Largura de la pieza",
+    "centralSeam": "Gancho",
+    "weightChart": "Peso",
+    "width": "Ancho",
+    "waistUpper": "Cintura Alta",
+    "weight": "Peso",
+    "circumference": "Circunferencia",
+    "insoleLength": "Longitud del pie",
+    "label1": "TALLA (ES)",
+    "sleve": "Largura de manga",
+    "waist": "Cintura",
+    "chest_m": "Tórax",
+    "chest_f": "Busto",
+    "neck": "Cuello",
+    "comfort": "Comodidad",
+    "sleeve": "Brazo",
+    "thigh": "Muslo",
+    "headCircumference": "Cabeza",
+    "hip": "Cadera",
+    "shoulderWidth": "Hombro a hombro",
+    "waistLower": "Cintura Baja",
+    "wrist": "Muñeca",
+    "palm": "Palma",
+    "bar": "Dobladillo",
+    "chest": "Pecho / Busto",
+    "lowerLength": "Menor longitud",
+    "finger_circumference": "CIRCUNFERENCIA",
+    "insoleWidth": "Anchura del pie",
+    "height": "Altura",
+    "ageChart": "Edad",
+    "underBust": "Debajo del busto",
+    "insideLeg": "Entre piernas",
+    "biceps": "Bíceps",
+    "calf": "Ternero",
+    "fist": "Puño",
+    "fullBodyLength": "Longitud de cuerpo completo"
+  },
+  "measures_info": {
+    "insideLeg": "Mida la distancia interna de la pierna desde el pubis hasta las plantas de los pies.",
+    "fullBodyLength": "Mide la distancia desde tus hombros hasta el suelo.",
+    "weightChart": "¿Cuál es su peso?",
+    "waistUpper": "Mida la circunferencia de la cintura por encima del ombligo.",
+    "insoleLength": "Coloca una hoja de papel en el suelo contra una pared. Ponte de pie con el talón en el papel y la pared. Marca la punta de tu dedo más largo, luego mide la distancia.",
+    "biceps": "Contorne la cinta métrica en la altura media del brazo, identificando la parte más ancha del brazo.",
+    "height": "Esto es fácil. Es la distancia entre la parte superior de la cabeza (cráneo) y el suelo (planta de los pies), medida con la postura recta.",
+    "width": "Mide el ancho de tu ropa.",
+    "weight": "Su peso.",
+    "sleeve": "Con el brazo ligeramente doblado, mida la distancia entre el hombro y la muñeca pasando la cinta por detrás del codo.",
+    "neck": "Contorne la altura media de tu cuello con la cinta métrica sin apretarla. Use un espejo para ayudar a comprobar la medición.",
+    "collar": "Mida alrededor de su cuello, justo por encima de la clavícula, colocando un dedo entre la cinta y su cuello.",
+    "chest": "Contornee su pecho o busto con una cinta métrica y respire normalmente. Observe las variaciones mientras respira y registre el mayor número.",
+    "ageChart": "¿Qué edad tiene?",
+    "circumference": "Mide la circunferencia de tu ropa.",
+    "length_botton": "Coloque el comienzo de la cinta métrica en el punto más alto de su cuerpo donde estará la ropa. Suelte el resto de la cinta y marque la medida.",
+    "waist": "Póngase delante de un espejo con la cintura visible. Inclinando el torso ligeramente hacia un lado, visualice la información de un pliegue, que indica la posición natural de la cintura. Envuelve la cintura.",
+    "footLength": "Pongase de pie sobre una superficie plana, con su altura alineada con la pared. Mida la parte más larga del pie (desde el talón hasta los dedos) con una regla.",
+    "lowerLength": "Esta es la distancia entre la cadera y el suelo.",
+    "chest_m": "Contorne su pecho con la cinta métrica y respira normalmente. Observe las variaciones mientras respiras y registre el mayor número.",
+    "chest_f": "Contornee su busto con una cinta métrica y respire normalmente. Observe las variaciones mientras respira y registre el mayor número.\n",
+    "palm": "Coloque una regla sobre una superficie plana, flexione la mano, coloque el lado izquierdo de su mano dominante en el punto cero de la regla y tome nota de la extensión de su mano.",
+    "waistLower": "Mida la circunferencia de la cintura por debajo de su ombligo, donde generalmente  se ajusta la pretina (cintura baja).",
+    "thigh": "Contornee con una cinta métrica la región más ‘ancha’ por debajo de la cintura, pasando paralelamente a la parte más alta de los glúteos.",
+    "underBust": "Mida con la cinta métrica su tórax alrededor de la región justo debajo de su busto. Respire normalmente observando las variaciones en las mediciones y registre el mayor número.",
+    "bar": "Mide el dobladillo de tu ropa",
+    "insoleWidth": "Retire la plantilla de un zapato que le quede bien y mida la anchura de la plantilla como se muestra.",
+    "headCircumference": "Mida la circunferencia de su cabeza (por encima de las orejas) con la cinta métrica.",
+    "wrist": "Contorne la cinta métrica alrededor de su muñeca, exactamente donde colocaría un reloj, por ejemplo.",
+    "hip": "Contorne con la cinta métrica a través de la región más 'ancha' por debajo de la cintura pasando paralelamente a la parte más alta de las nalgas.",
+    "diameter": "Mida el diámetro del círculo interior de un anillo que usa en el mismo dedo de la misma mano donde desea usar este producto.",
+    "length": "Mida la distancia entre la parte más alta del torso (unión con el cuello) y la cintura baja (justo debajo del vientre) alrededor del vientre.",
+    "fist": "Contorne la cinta métrica alrededor de su muñeca, exactamente donde colocaría un reloj, por ejemplo.",
+    "calf": "Siéntese en una silla y mantenga el pie en el suelo, doblando la pierna a 90 grados. Con la cinta métrica en el costado de la pantorrilla, tome la medida desde la base del pie hasta el pliegue de la rodilla.",
+    "shoulderWidth": "Con la ayuda de otra persona, mida la distancia entre los extremos de sus hombros como en la imagen.",
+    "ring": "Ate una cuerda delgada alrededor del mismo dedo que desea usar este producto, marque la unión de la cuerda y mida la longitud para obtener la circunferencia",
+    "centralSeam": "Sentado en una superficie plana, mida con la cinta de medir la distancia entre su cintura y la superficie"
+  },
+  "privacy": {
+    "services": {
+      "anchor": "Servicios Sizebay",
+      "text": "<p>Los servicios de SIZEBAY están disponibles en la plataforma de comercio electrónico en forma de software como servicio (SaaS), lo que significa que SIZEBAY otorga la licencia de comercio electrónico para usar el software.</p>",
+      "title": "¿Cómo pone a disposición SIZEBAY sus servicios?"
+    },
+    "clear_data": {
+      "button": {
+        "initial": "Borrar todos los datos",
+        "cleared": "¡limpio!",
+        "cleaning": "Limpiar..."
+      },
+      "title": "limpieza de galletas",
+      "tooltip": "¡Tus datos han sido borrados!",
+      "text": "Haga clic en el botón a continuación si desea borrar todos sus datos de navegación, caché y cookies almacenados por Sizebay."
+    },
+    "contact": {
+      "title": "En caso de duda, ¿cómo ponerse en contacto?",
+      "text": "<p>Si tiene alguna pregunta sobre las Políticas de SIZEBAY o cómo puede ejercer sus derechos como propietario de datos, comuníquese con el Delegado de Protección de Datos (DPO) de SIZEBAY:<br><br>Janderson Roberto Araujo<br>Dirección: R. Blumenau, 953 – Sala 402 – América, Joinville – SC, 89204-251 – Brasil.<br>Teléfono: +55 48 4042-0150<br>E-mail: <a href='mailto:privacy@sizebay.com' target='_blank'>privacy@sizebay.com</a></p><br><a href='https://sizebay.com/pt/legal/' target='_blank'><strong>Ver más políticas</strong></a>"
+    },
+    "data_protection": {
+      "anchor": "Protección de Datos",
+      "title": "¿Cómo protege SIZEBAY sus datos?",
+      "text": "<p>SIZEBAY considera de suma importancia la confidencialidad y seguridad de la información de sus clientes, usuarios y visitantes; por ello, utiliza tecnología de Cifrado y Cortafuegos, y hará todo lo posible para garantizar la protección de tus datos e información.</p><p>Te recomendamos limpiar periódicamente las cookies almacenadas en el navegador que utilices, con el fin de para evitar que la información recopilada sea eliminada de la base de datos de SIZEBAY, así como de otros sitios web a los que se acceda.</p>"
+    },
+    "how_data_is_collected": {
+      "text": "<p>La recogida de datos se realiza cuando el usuario proporciona información al utilizar los servicios de Virtual Fitting Room y Fit & Size Chart, o a través de cookies, cuando el usuario accede a la aplicación o web de SIZEBAY.</p>",
+      "title": "¿Cómo recopila datos SIZEBAY?"
+    },
+    "users_obligations": {
+      "anchor": "Obligaciones de los usuarios",
+      "title": "¿Cuáles son las obligaciones del usuario?\n",
+      "text": "<p>Los usuarios de la aplicación se comprometen a utilizar los servicios de SIZEBAY siempre respetando y observando las Políticas, así como la legislación vigente, las costumbres, el orden público y los requisitos obligatorios exigidos para utilizar y aceptar la plataforma.</p>"
+    },
+    "data_collected": {
+      "title": "¿Qué datos recopila SIZEBAY?",
+      "text": "<p>Para prestar sus servicios, SIZEBAY podrá recabar datos de perfil como apodo (opcional), edad, sexo, altura, peso, perfil anatómico y medidas corporales. Además, se pueden recopilar datos de registro de acceso y datos de cookies, con el fin de mejorar la experiencia del usuario y facilitar el uso de la aplicación, sin necesidad de volver a proporcionar datos ya informados por el usuario en caso de otra compra o análisis de producto.< /p><p>SIZEBAY también podrá recolectar datos de la orden de compra realizada en el e-commerce, con el fin de analizar la talla recomendada y la talla realmente comprada, esto para mejorar los servicios disponibles para la recomendación de tallas de ropa. y zapatos. </p><p>Aclaramos que la aplicación SIZEBAY se preocupa por la privacidad de sus usuarios, por lo que los servicios fueron desarrollados de tal forma que la recolección de datos se realiza sin que sea posible identificar a los titulares de los datos.</p >",
+      "anchor": "Datos recolectados"
+    },
+    "how_it_works": {
+      "anchor": "¿Cómo funciona?",
+      "title": "¿Cómo funciona el acceso al probador virtual y al cuadro de tallas y tallas?",
+      "text": "<p>Para utilizar los servicios no es necesario que el usuario se registre en la plataforma SIZEBAY. El acceso a la tabla de tallas y tallas estará disponible y para usar el probador virtual es necesario que el usuario complete algunos datos básicos para que la aplicación haga la recomendación de tallas de ropa y zapatos.</p><p>Crear una perfil en la aplicación SIZEBAY no requiere que el usuario utilice su nombre o apellido, pudiendo incluso rellenar datos ficticios, si está interesado en preservar aún más su privacidad.</p><p>Los menores de edad no podrán utilizar la solicitud a menos que estén representados y/o asistidos por sus padres o tutores.</p>"
+    },
+    "title": "Política de Privacidad",
+    "overview": {
+      "title": "¿Para qué sirven los Términos y Condiciones de Uso y la Política de Privacidad?",
+      "text": "<p>Los TÉRMINOS Y CONDICIONES DE USO DE SIZEBAY tienen por objeto regular: (i) el uso de los servicios puestos a disposición por SIZEBAY, a través de la plataforma de comercio electrónico de sus clientes, así como (ii) el acceso y contenidos puestos a disposición en la sitio web de SIZEBAY, (iii) las obligaciones de los usuarios, visitantes y clientes de la plataforma y del sitio web durante el uso de la aplicación o el acceso al sitio web de SIZEBAY, (iv) la responsabilidad de las partes involucradas.</p><p><strong>La POLÍTICA DE PRIVACIDAD</strong> tiene como objetivo aclarar cómo SIZEBAY trata el tratamiento de datos durante el uso y acceso a su aplicación y sitio web, también se aclaran los derechos del titular y cómo puede ejercerlos con SIZEBAY.</p><p>Al acceder y al utilizar el Probador virtual y la Tabla de tallas y tallas, usted acepta las Políticas de SIZEBAY. Puedes acceder a las Políticas completas de SIZEBAY en el enlace.</p><p><strong>A continuación te resumimos la información principal:</strong></p>",
+      "anchor": "Privacidad"
+    },
+    "share_data": {
+      "text": "<p>El intercambio de datos siempre se puede realizar con el objetivo de permitir una mejor experiencia de compra en línea o para que la aplicación pueda funcionar, por lo tanto, se puede realizar con: clientes, socios comerciales, proveedores de servicios, subcontratistas, ropa y calzado fabricantes de productos.</p>",
+      "title": "¿Con quién SIZEBAY puede compartir datos?"
+    }
+  },
+  "product_not_found": {
+    "report_status": {
+      "sending": "Notificando...",
+      "sent": "¡Gracias!",
+      "not_sending": "Notificanos",
+      "not_sent": "Notificanos"
+    },
+    "description": "Todavía no tenemos suficiente información sobre este producto para recomendarlo.",
+    "title": "¡Oh, no!"
+  },
+  "languages": {
+    "all_langs": {
+      "fr": "Francés",
+      "et": "estonio",
+      "es": "Español",
+      "en": "Inglés",
+      "fi": "finlandés",
+      "dk": "danés",
+      "cn": "Chino",
+      "de": "Alemán",
+      "cz": "checo",
+      "br": "portugués",
+      "ar": "Arábica",
+      "bg": "búlgaro",
+      "mx": "Español",
+      "no": "noruego",
+      "nl": "Holandés",
+      "lt": "lituano",
+      "lv": "letón",
+      "jp": "japonés",
+      "ko": "coreano",
+      "it": "italiano",
+      "hu": "húngaro",
+      "hr": "croata",
+      "id": "Indonesia",
+      "gr": "Griego",
+      "he": "Hebreo",
+      "vn": "vietnamita",
+      "uk": "Inglés",
+      "th": "tailandés",
+      "tr": "turco",
+      "sr": "serbio",
+      "sv": "sueco",
+      "sl": "esloveno",
+      "sk": "eslovaco",
+      "ru": "ruso",
+      "ro": "rumano",
+      "pt": "portugués",
+      "pl": "Polaco",
+      "esAR": "Español",
+      "esCT": "español (castellano)",
+      "ukr": "ucranio",
+      "zh": "Chino",
+      "sq": "Albanés",
+      "srLatn": "Serbio (latino)"
+    },
+    "select": "Idiomas disponibles: {{langs}}",
+    "box": "Selector de idioma, estás usando el idioma {{currentLang}}"
+  },
+  "garment_measurements": {
+    "hip_width": "Ancho de cadera",
+    "thigh_width": "Ancho del muslo",
+    "head_circumference": "Circunferencia de la cabeza",
+    "lower_waist_circumference": "Circunferencia de la cintura más baja",
+    "collar": "Collar",
+    "waistband_circumference": "Circunferencia de la cintura",
+    "hip_circumference": "Circunferencia de la cadera",
+    "biceps": "Bíceps",
+    "waistband_width": "Ancho de la pretina",
+    "hem": "Hemorragia",
+    "lower_waist_width": "Ancho inferior de la cintura",
+    "chest_circumference": "Circunferencia del pecho",
+    "waist_circumference": "Circunferencia de la cintura",
+    "insole_width": "Ancho de plantilla",
+    "palm_length": "Longitud de la palma",
+    "shoulder_length": "Largo de los hombros",
+    "length": "Longitud",
+    "waist_width": "Ancho de cintura",
+    "chest_width": "Ancho de pecho",
+    "wrist_width": "Anchura de la muñeca",
+    "insole_length": "Longitud de la plantilla",
+    "calf_width": "Ancho de pantorrilla",
+    "heel_height": "Altura del tacón",
+    "front_length": "Longitud delantera",
+    "brim": "Ala",
+    "sleeve": "Manga",
+    "thigh_circumference": "Circunferencia del muslo",
+    "inside_leg": "Entrepierna",
+    "wrist_circumference": "Circunferencia de muñeca",
+    "high_waist_circumference": "Circunferencia de cintura alta",
+    "shaft_height": "Altura del eje",
+    "calf_circumference": "Circunferencia de la pantorrilla",
+    "full_body_length": "Longitud total del cuerpo",
+    "back_hook": "Gancho trasero",
+    "platform_height": "Altura de la plataforma",
+    "circumference": "Circunferencia",
+    "hook": "Gancho",
+    "lower_length": "Longitud inferior",
+    "under_bust": "Bajo busto",
+    "high_waist_width": "Ancho de Cintura Alta",
+    "back_length": "Longitud de la espalda"
+  },
+  "regions": {
+    "IT": "Italiano",
+    "HU": "Húngaro",
+    "FR": "Francés",
+    "MX": "Mexicano",
+    "CUSTOM": "International",
+    "JP": "Japonés",
+    "code": {
+      "CUSTOM": "CUSTOM",
+      "US": "US",
+      "UK": "UK",
+      "AU": "AU",
+      "IT": "IT",
+      "MEX": "MEX",
+      "JP": "JP",
+      "FR": "FR",
+      "EU": "EU",
+      "CN": "CN",
+      "BR": "BR",
+      "DE": "DE"
+    },
+    "ES": "España",
+    "EU": "Europeo",
+    "DE": "Alemán",
+    "CN": "China",
+    "AU": "Australiano",
+    "BR": "Brasileño",
+    "region": "Región",
+    "other": "Desconocido",
+    "mx_marti": "Marti",
+    "PT": "Español ES",
+    "letter-br": "Brasileño",
+    "US": "Americano",
+    "UK": "Británico"
+  },
+  "size_chart": {
+    "subtitle": "Desliza las barras de desplazamiento para ver más medidas y tallas",
+    "title_web": "Tabla de medidas",
+    "scroll_action": "Desliza",
+    "subtitle_mobile": "Desliza para ver más medidas y talles",
+    "returns_link": "Obtenga más información sobre la política de cambios.",
+    "returns": "¿Aún tiene dudas? No se preocupe, el primer cambio es gratis.",
+    "title_accessory": "Tabla de tallas para este accesorio",
+    "title": "Seleccione un tamaño y verifique las medidas",
+    "instruction_measure": "Consulta nuestro material sobre cómo medirte y compara tus medidas con esta tabla.",
+    "title_mobile": "Compare las medidas de su cuerpo con esta tabla. Toque en los títulos de las columnas abajo y vea cómo medir correctamente su cuerpo."
+  },
+  "generics": {
+    "disable": "Desactivar",
+    "less_than_year": "< 1 año",
+    "profile_tooltip": "Haga clic aquí para editar sus datos o agregar nuevos perfiles.",
+    "weight": "Peso",
+    "age": "Edad",
+    "accessibility": "Accesibilidad",
+    "language": "Idioma",
+    "years": "años",
+    "female": "Femeninas",
+    "size_fit": "Tamaño",
+    "no_name": "Sin Nombre",
+    "pronoun_female": "Mi",
+    "year": "Año",
+    "suffix_male": "tu",
+    "months": "meses",
+    "size_chart": "Tabla de tallas",
+    "chart": "Carta del tamaño",
+    "closeVfr": "Cerrar el probador virtual",
+    "about": "Acerca de Sizebay",
+    "see_how_to_measure": "Ver cómo medir",
+    "kg": "Kilogramos",
+    "assistive_mode": "{{status}} modo de asistencia",
+    "suffix_female": "tu",
+    "switcher": {
+      "title_chart": "Mediciones:"
+    },
+    "lb": "Libras",
+    "how_to_measure": "Ver cómo medir",
+    "unavailable": "--",
+    "other_profiles": "Otros perfiles",
+    "privacy": "Privacidad",
+    "ft": "Pies",
+    "pronoun_male": "Mi",
+    "got_it": "Entiendo",
+    "enable": "Permitir",
+    "cm": "Centímetros",
+    "height": "Altura",
+    "male_singular": "masculina",
+    "uninformed": "No informado",
+    "female_singular": "femenina",
+    "profile": {
+      "title": "Perfil de usuario"
+    },
+    "male": "Masculinas",
+    "confirm_edit": "OK",
+    "st": "Piedras",
+    "in": "Pulgadas"
+  },
+  "privacy_v2": {
+    "overview": {
+      "text": "<p>Para que puedas comprender mejor las Políticas que regulan el uso de las soluciones desarrolladas por<strong> SIZEBAY</strong>, hemos preparado este breve resumen para ti. Esta descripción general no reemplaza el contenido completo de las Políticas, por lo que le recomendamos que luego lea atentamente cada documento. </p><p>Los <strong>TÉRMINOS Y CONDICIONES DE USO</strong> de <strong>SIZEBAY</strong> tienen por objeto regular: (i) el uso de la servicios prestados por <strong>SIZEBAY</strong>, a través de la plataforma de comercio electrónico de <a href={{ pageTenant }} target=_blank>{{ tenantName }} ({{ pageTenant }})</a>, y también (ii) el acceso y contenido puesto a disposición en el sitio web de <strong>SIZEBAY</strong>, (iii) las obligaciones de los usuarios, visitantes y clientes de la plataforma y del sitio web al usar la aplicación o acceder al sitio web de <strong>SIZEBAY</strong>, (iv) responsabilidad de las partes involucradas.</p>{{ pagePrivacyTenant }}<p>UNA <strong>POLÍTICA DE PRIVACIDAD </strong> tiene como objetivo aclarar cómo <strong>SIZEBAY</strong> trata datos durante el uso y acceso a su aplicación y sitio web, también se aclaran los derechos de los titulares y cómo pueden ejercerlos con <strong>SIZEBAY</strong>.</p>",
+      "title": "Visión general"
+    },
+    "clear_data": {
+      "text": "Borre todos sus datos de navegación, caché y cookies almacenados por Sizebay",
+      "button": {
+        "initial": "eliminar cookies"
+      }
+    },
+    "person": {
+      "first": {
+        "name": "marcelo bastos",
+        "info": "<li>Unión Europea</li> <li>privacy@sizebay.com</li>"
+      },
+      "second": {
+        "name": "Janderson Roberto Araujo",
+        "info": "<li>Otras ubicaciones</li> <li>privacy@sizebay.com</li>"
+      }
+    },
+    "services": {
+      "title": "¿Cómo presta sus servicios SizeBAY?",
+      "text": "<span><img src=https://static.sizebay.technology/assets/icons/computer-face.svg /><p> Los servicios <strong>SIZEBAY</strong> están disponibles en la plataforma de comercio electrónico en forma de software como servicio (SaaS), lo que significa que <strong>SIZEBAY</strong> otorga al comercio electrónico la licencia para usar el software.</p></span> <div><img src=https://static.sizebay.technology/assets/icons/computer-face.svg /></div>"
+    },
+    "contact": {
+      "text": "<p>Si tiene alguna pregunta sobre las Políticas de <strong>SIZEBAY</strong> o cómo puede ejercer sus derechos como interesado, comuníquese con el Delegado de Protección de Datos (RPD) de <strong>SIZEBAY</strong>:</p>",
+      "title": "En caso de dudas ¿cómo contactar?"
+    },
+    "data_collected": {
+      "title": "¿Qué datos recopila SizeBAY?",
+      "text": "<span><img src=https://static.sizebay.technology/assets/icons/cookies.svg /><p> Para poder prestar sus servicios, <strong>SIZEBAY</strong> podrá recabar datos de perfil, tales como apodo (opcional), edad, sexo, altura, peso, perfil anatómico y medidas corporales. Además, se podrán recoger datos de registro de acceso y cookies, con el objetivo de mejorar la experiencia del usuario y facilitar el uso de la aplicación, sin necesidad de volver a facilitar datos ya informados por el usuario en una próxima compra o análisis del producto.</p> </span><span><img src=https://static.sizebay.technology/assets/icons/bag.svg /><p> <strong>SIZEBAY</strong> también podrá recabar datos de la orden de compra realizada en el e-commerce, con el fin de realizar análisis entre la talla recomendada y la realmente comprada, con el fin de mejorar los servicios de recomendación de talla de prendas de vestir y calzado.</p></span><span><img src=https://static.sizebay.technology/assets/icons/anonymous-person.svg /><p> Aclaramos que la aplicación <strong>SIZEBAY</strong> se preocupa por la privacidad de sus usuarios, por lo tanto, los servicios fueron desarrollados de tal manera que la recolección de datos se realiza sin que sea posible identificarlos. datos de los titulares.</p></span><div><img src=https://static.sizebay.technology/assets/icons/cookies.svg /> <img src=https://static.sizebay.technology/assets/icons/bag.svg /> <img src=https://static.sizebay.technology/assets/icons/anonymous-person.svg /></div>"
+    },
+    "how_it_works": {
+      "text": "<span><img src=https://static.sizebay.technology/assets/icons/mannequin.svg /><p> Para utilizar los servicios, no es necesario que el usuario se registre en la plataforma <strong>SIZEBAY</strong>. El acceso a la tabla de medidas siempre estará disponible. Para usar el Probador Virtual, el usuario debe completar algunos datos básicos para que la aplicación pueda recomendar la talla de prendas y zapatos. </p></span><span><img src=https://static.sizebay.technology/assets/icons/anonymous.svg /><p> La creación de un perfil en la aplicación <strong>SIZEBAY</strong> no requiere que el usuario use su nombre o apellido, pudiendo incluso rellenar con datos ficticios, si está interesado en preservar aún más su privacidad.</p></span><span><img src=https://static.sizebay.technology/assets/icons/persons.svg /><p> Los menores de edad no pueden utilizar la aplicación, salvo que estén representados y/o asistidos por sus padres o guardianes.</p></span><div><img src=https://static.sizebay.technology/assets/icons/mannequin.svg /><img src=https://static.sizebay.technology/assets/icons/anonymous.svg /><img src=https://static.sizebay.technology/assets/icons/persons.svg /></div>",
+      "title": "¿Cómo funciona el acceso a los servicios de Probador Virtual y Mesa Virtual?"
+    },
+    "share_data": {
+      "text": "<span><img src=https://static.sizebay.technology/assets/icons/share.svg /><p> El intercambio de datos siempre se puede realizar con el objetivo de brindar una mejor experiencia de compra en línea o para hacer posible el funcionamiento de la aplicación, por lo que se puede realizar con: clientes y proveedores.</p></span><div><img src=https://static.sizebay.technology/assets/icons/share.svg /></div>",
+      "title": "¿Con quién puede compartir datos SizeBAY?"
+    },
+    "actions": {
+      "terms": {
+        "content": "<li><a href=https://sizebay.com/es/legal/conditions-of-use/ target=_blank>Términos de uso</a></li><li><a href=https://sizebay.com/es/legal/politica-de-privacidad/ target=_blank>Política de Privacidad</a></li><li><a href=https://sizebay.com/es/legal/politica-de-cookies target=_blank>Política de Cookies</a></li>",
+        "conditions-use": "Condiciones de uso",
+        "privacy": "política de privacidad",
+        "cookies": "Política de cookies",
+        "title": "Términos"
+      },
+      "statements": {
+        "gdpr": "Cumplimiento del RGPD",
+        "title": "declaraciones",
+        "lgpd": "Cumplimiento LGPD",
+        "content": "<li><a href=https://sizebay.com/es/legal/gdpr/ target=_blank >Cumplimiento del GDPR</a></li><li><a href=https://sizebay.com/es/legal/lgpd/ target=_blank >Cumplimiento LGPD</a></li><li><a href=https://home.sizebay.com/{ {lang }}/legal/ccpa target=_blank >Cumplimiento de CCPA</a></li>",
+        "pipl": "Cumplimiento de PIPL",
+        "ccpa": "Cumplimiento de la CCPA"
+      },
+      "title": "Acceda a nuestras páginas de términos",
+      "redirect_privacy": {
+        "text": "Haga clic aquí para redirigirlo a la página de privacidad de {{ tenantName }}"
+      }
+    },
+    "how_data_is_collected": {
+      "text": "<span><img src=https://static.sizebay.technology/assets/icons/computer-hanger.svg /><p> La recogida de datos se realiza cuando el usuario proporciona información al utilizar los servicios de Virtua Fitter y Tabla de Medición, o a través de cookies, cuando el usuario accede a la aplicación o sitio web <strong>SIZEBAY</strong>. nuevamente datos ya informados por el usuario en una próxima compra o análisis del producto.</p></span><div><img src=https://static.sizebay.technology/assets/icons/computer-hanger.svg /></div>",
+      "title": "¿Cómo recopila datos SizeBAY?"
+    },
+    "users_obligations": {
+      "title": "¿Cuáles son las obligaciones del usuario?",
+      "text": "<span><img src=https://static.sizebay.technology/assets/icons/obligations.svg /><p> Los usuarios de la aplicación se comprometen a utilizar los servicios de <strong>SIZEBAY</strong> siempre respetando y observando las Políticas, así como la legislación vigente, las costumbres, el orden público, así como los requisitos obligatorios exigidos para el uso y aceptación del uso de la plataforma .</p></span><div><img src=https://static.sizebay.technology/assets/icons/obligations.svg /></div>"
+    },
+    "data_protection": {
+      "text": "<span><img src=https://static.sizebay.technology/assets/icons/security.svg /><p> <strong>SIZEBAY</strong> considera sumamente importante el secreto y la seguridad de la información de sus clientes, usuarios y visitantes. Para ello utiliza tecnología de Cifrado y Firewall, y hará todo lo posible para garantizar la protección de sus datos e información.</p></span><span><img src=https://static.sizebay.technology/assets/icons/http.svg /><p> Le recomendamos que limpie periódicamente las Cookies almacenadas en su navegador, con el fin de evitar la información recopilada sea eliminada de la base de datos <strong>SIZEBAY</strong>, así como de otros sitios a los que se acceda.</p></span><div><img src=https://static.sizebay.technology/assets/icons/security.svg /> <img src=https://static.sizebay.technology/assets/icons/http.svg /></div>",
+      "title": "¿Cómo protege SizeBAY sus datos?"
+    }
+  },
+  "garment_measures_info": {
+    "shaft_height": "Mide desde la base del talón hasta la parte superior del tubo de la bota.",
+    "shoulder_length": "Ancho de una costura de la manga a la otra, en la parte posterior de la prenda.",
+    "full_body_length": "Mida desde la costura superior hasta el dobladillo inferior de una pieza completa del cuerpo.",
+    "hem": "Ancho de la parte inferior de la pieza.",
+    "back_length": "Mide desde el cuello hasta el dobladillo de la parte superior, desde la parte posterior.",
+    "lower_waist_width": "Ancho de la pretina de la prenda de tiro bajo.",
+    "hip_circumference": "Ancho de la prenda, aproximadamente 20 cm por debajo de la cintura, multiplicado por dos.",
+    "palm_length": "Mide desde la muñeca hasta la punta del dedo medio.",
+    "calf_circumference": "Medida alrededor de la parte superior del eje de la bota, generalmente en el punto más ancho de la pantorrilla.",
+    "head_circumference": "Mide alrededor del interior del sombrero donde descansa la cabeza.",
+    "sleeve": "Mide desde la entrepierna donde comienza la manga hasta el final del puño.",
+    "waist_width": "Ancho de la parte más estrecha de la parte superior, entre las axilas y el dobladillo.",
+    "thigh_width": "Ancho de la parte más ancha del muslo.",
+    "waistband_circumference": "Medición de la apertura superior de la prenda.",
+    "circumference": "Mide alrededor de una pieza, generalmente multiplicando el ancho por 2.",
+    "lower_waist_circumference": "Ancho de la prenda, justo debajo de la cintura natural, multiplicado por dos.",
+    "high_waist_width": "Ancho de la pretina de la prenda de talle alto.",
+    "chest_circumference": "Medición del ancho de la prenda superior, de un lado al otro, justo debajo de la axila, multiplicado por dos.",
+    "waist_circumference": "Ancho de la parte más estrecha de la prenda multiplicado por dos.",
+    "front_length": "Mide desde el cuello hasta el dobladillo de la prenda superior, desde el frente.",
+    "lower_length": "Mide desde la cintura hasta el dobladillo de la prenda, desde el costado.",
+    "wrist_circumference": "Medición de la circunferencia de la abertura de la manga donde se ajusta a la muñeca.",
+    "heel_height": "Mide desde la base del salto hasta el punto más alto.",
+    "wrist_width": "Manejar el ancho de la pieza.",
+    "hook": "Mide desde la parte superior de la pretina hasta la costura de la entrepierna.",
+    "thigh_circumference": "Medición de la parte más ancha del muslo de la prenda, justo debajo de la costura interior.",
+    "platform_height": "Mide desde la base del frente del zapato hasta la parte superior de la plataforma.",
+    "biceps": "Ancho de la manga, aproximadamente 2.5 cm por debajo de la axila.",
+    "insole_width": "Mide la parte más ancha de la plantilla.",
+    "brim": "Mide desde la base hasta la punta del borde de la gorra.",
+    "high_waist_circumference": "Mide alrededor de la pretina de la prenda de cintura alta.",
+    "hip_width": "Ancho de la pieza, 20 cm debajo de la pretina.",
+    "length": "Mide desde la costura superior hasta el dobladillo inferior de la pieza.",
+    "chest_width": "Mide el ancho de la pieza superior, de un lado al otro, justo debajo de las axilas.",
+    "calf_width": "Medición del ancho del eje de la bota a la altura de la pantorrilla.",
+    "collar": "Ancho del cuello de la blusa, medido alrededor de la base del cuello.",
+    "waistband_width": "Ancho de la pretina de la parte inferior.",
+    "back_hook": "Mide desde la pretina hasta la costura de la entrepierna, en la parte trasera de la prenda.",
+    "insole_length": "Mide desde la punta del talón hasta la punta del dedo del pie de la plantilla.",
+    "under_bust": "Medición del ancho de la prenda superior, de un lado al otro, justo debajo del busto, multiplicado por dos.",
+    "inside_leg": "Mide desde la costura de la entrepierna hasta el dobladillo del pantalón"
+  },
+  "error": {
+    "close": "Salir del probador",
+    "title": "¡Huy! Algo salió mal!",
+    "options": "Puede volver a intentarlo reiniciando el perfil o cerrar e intentar más tarde.",
+    "restart": "Reiniciar perfil",
+    "description": "No te preocupes, ya estamos investigando qué pasó para evitar que vuelva a suceder."
+  },
+  "recommendation": {
+    "3d_feel": {
+      "lanes": {
+        "large": "demasiado suelto",
+        "ideal": "ideal",
+        "slightly_loose": "ligeramente suelto",
+        "loose": "holgado",
+        "slightly_fit": "ligeramente justa",
+        "tight": "apretado",
+        "fit": "justa"
+      },
+      "title_suggested": "Mejor opción"
+    },
+    "lanes": {
+      "tight": "APRETADO",
+      "ideal": "IDEAL",
+      "fit": "JUSTA",
+      "looser": "Más flojo",
+      "large": "ANCHO",
+      "loose": "HOLGADO",
+      "tighter": "Más ajustado"
+    },
+    "title_not_suggested": "No se recomienda\n",
+    "measurements": {
+      "title": "Mediciones",
+      "conversion": {
+        "title": "Conversión de tamaño"
+      }
+    },
+    "centered_mode": {
+      "controls": {
+        "appearance": "Apariencia",
+        "comfort": "Comodidad"
+      },
+      "comfort_map": {
+        "header": "Los colores en la imagen 3D indican cuán ajustada o suelta estará la prenda en tu cuerpo."
+      },
+      "tag_info": "La simulación corporal en 3D representa tus medidas corporales individuales y el ajuste realista del producto.",
+      "measure_name": "en tu {{measureName}}"
+    },
+    "title_suggested": "Es la mejor opción",
+    "height_warning": {
+      "threshold": {
+        "long": "Largo",
+        "short": "Corto"
+      },
+      "message": "{{threshold}} demasiado sobre quién mide {{size}}"
+    },
+    "shoe": {
+      "insoleLength": "longitud",
+      "insoleWidth": "ancho"
+    },
+    "subtitle": "Vea los niveles de comodidad a continuación",
+    "subtitle_shoe": "Según la marca {{brandName}} y {{size}}\n",
+    "title_also_fits": "también sirve",
+    "carousel_also_try": "Prueba también las tallas:"
+  },
+  "product_comparison": {
+    "elements": {
+      "edit": "Editar",
+      "foot_format": "Forma del pie",
+      "category": "Categoría",
+      "brand": "Marca",
+      "size": "Talla"
+    },
+    "title": "Producto de comparación",
+    "subtitle": "Esta es la información utilizada para la recomendación de talla."
+  },
+  "warnings": {
+    "age_group": {
+      "age_group": "Producto {{ageGroup}}",
+      "limit_reached": "El número de perfiles ha llegado a su límite. Retire algunos para agregar uno nuevo.",
+      "subtitle": "El rango de edad del producto no es compatible con la edad del perfil {{profileName}}. Seleccione o añada un perfil para continuar.",
+      "prompt_message": "¿También quieres probarte ropa de la sección ({{ ageGroup }})?"
+    },
+    "we_need_more_measures": {
+      "subtitle": "No pudimos calcular las medidas para usted. Por favor infórmenos abajo o regrese para revisar los datos proporcionados",
+      "title": "Informe sus medidas"
+    },
+    "unmatched_gender": {
+      "choose_a_profile": "Seleccione el perfil deseado",
+      "select_profile": "No, seleccionar otro perfil",
+      "tooltip": "Este perfil no es adecuado para el tipo de producto elegido",
+      "title": "¿También quieres probarte ropa de la sección {{gender}}?",
+      "create_profile": "No, crear un perfil nuevo"
+    }
+  },
+  "brands_list": {
+    "search_question": "¿Qué marca utiliza?",
+    "not_found": {
+      "title": "No pudimos encontrar una marca con este nombre",
+      "subtitle": "Intente buscar de nuevo para corregir cualquier error tipográfico."
+    },
+    "subtitle": "Con algunas preguntas, le ayudaremos a elegir la mejor talla para su calzado.\n",
+    "title": "Probador Virtual",
+    "search_placeholder": "Escriba y busque su marca aquí",
+    "title_restricted": "¿Usa nuestros zapatos?"
+  },
+  "age_group": {
+    "adult": "Adulto",
+    "kids": "Infantil"
+  },
+  "a11y": {
+    "Chart": {
+      "vfr_button": "Presiona la barra espaciadora para ir al probador virtual",
+      "step_blocks": {
+        "table": {
+          "measure_description": "Este es el tamaño {{size}}, en el {{measureName}} debería medir"
+        },
+        "switcher": {
+          "instruction_press_space": "Presiona la barra espaciadora para cambiar los valores",
+          "option": "Su valor actual es {{value}}",
+          "imperial": "Medidas en pulgadas",
+          "group": "Unidad de medida",
+          "group_age": "Unidad de edad",
+          "group_weight": "Unidad de peso",
+          "group_height": "Unidad de altura"
+        },
+        "size_system": {
+          "instruction": "Ahora estás revisando las conversiones para el tamaño {{size}}.",
+          "conversion": "En la región {{region}}, el tamaño {{size}} corresponde a {{convertedSize}}"
+        }
+      },
+      "greeting": "Esta es la tabla de tallas",
+      "size_system": {
+        "instruction": "Su sistema de tallas actual es {{sizeSystem}}. Pulse la barra espaciadora para elegir otra opción."
+      },
+      "instruction": "Aquí puedes comparar tus medidas con las que aparecen en nuestra tabla",
+      "drawer": {
+        "close_group_handle": "Presione la barra espaciadora para cerrar el grupo",
+        "measurement_tape_handle": "Cinta métrica. Presiona la barra espaciadora para acceder a la cinta métrica",
+        "measurement_tape_header": "Cinta",
+        "measurement_tape_print_button": "Presiona la barra espaciadora para abrir la cinta de medir"
+      }
+    },
+    "shoe": {
+      "Brands": {
+        "highlighted": {
+          "edit_negative": "Presiona la barra espaciadora si no usas ninguna de estas marcas",
+          "edit_action": "Presiona la barra espaciadora para continuar con la marca elegida",
+          "instruction": "Presiona la barra espaciadora para continuar con {{brandName}}"
+        },
+        "restricted": {
+          "greeting": "Bienvenido al probador de zapatos de marcas restringidas. Elige una de las marcas de zapatos que ya usas"
+        }
+      },
+      "FootSize": {
+        "instruction": "Presiona la barra espaciadora para seleccionar el sistema de tallas {{ sizeSystem }}"
+      },
+      "EditData": {
+        "greeting": "Aquí puedes realizar cambios en la información sobre el pie y el calzado que nos enviaste"
+      },
+      "FootFormat": {
+        "instruction": "Elige una forma de pie.",
+        "edit_action": "Presiona la barra espaciadora para elegir {{ shoeFormat }}"
+      }
+    },
+    "clothes": {
+      "Welcome": {
+        "step_blocks": {
+          "gender": {
+            "question": "Tu género actual es {{gender}} . Pulsa la barra espaciadora para cambiar entre géneros",
+            "options": {
+              "female": " ",
+              "male": " "
+            }
+          },
+          "age": {
+            "tooltip": "Presiona la barra espaciadora para leer más información sobre cómo la edad afecta la recomendación",
+            "question": "Escribe tu edad aquí."
+          },
+          "height": {
+            "question": "Ingrese su altura en {{measurementSystem}} aquí."
+          },
+          "weight": {
+            "question": "Ingresa tu peso en {{measurementSystem}} aquí."
+          }
+        }
+      },
+      "ProfilesMenu": {
+        "blocks": {
+          "greeting": "Estos son todos tus perfiles en el probador virtual",
+          "edit": {
+            "add_profile": "Presiona la barra espaciadora o enter para agregar un nuevo perfil y obtener otra recomendación",
+            "profile_name": "Presiona enter para cambiar tu nombre de perfil",
+            "profile_box": "Este es tu perfil de {{profileName}}. Puedes elegir si deseas editar sus medidas o reiniciar para que puedas completar tu información nuevamente."
+          }
+        },
+        "chip": {
+          "message": "Presiona la barra espaciadora para acceder a más detalles de tu perfil {{profileName}}"
+        }
+      },
+      "Recommendation": {
+        "lane": "El tamaño {{ size }} es {{ label }} en el {{ measureName }}",
+        "carousel_instruction": "Encuentra más opciones de tamaño aquí",
+        "mannequin": "Maniquí que representa la forma de tu cuerpo"
+      },
+      "measures": {
+        "edit": "Presiona las teclas de flecha para aumentar o disminuir la medida de {{measureName}}",
+        "read": "Tu {{measureName}} mide {{measureValue}} en {{measureSystem}}"
+      },
+      "BodyAdjustment": {
+        "increase": "Aumentar {{measureName}}",
+        "skin_tone": "Tono de piel {{index}} de {{total}}",
+        "mannequin": "Maniquí que representa la forma de tu cuerpo",
+        "decrease": "Disminuir {{measureName}}",
+        "skin_tones_group": "Elige el tono de piel del modelo"
+      },
+      "product_image": "Imagen del producto"
+    },
+    "generics": {
+      "welcome": "Bienvenido al probador virtual",
+      "carousel": {
+        "next": "Ver siguiente opción",
+        "previous": "Ver opción anterior"
+      },
+      "menu": "Abrir el menú de opciones",
+      "toggle_section": "Expandir o contraer la sección",
+      "measure_instruction_image": "Ilustración que muestra cómo tomar la medida",
+      "product_observation": "Observaciones sobre el producto",
+      "measurement_tape_image": "Ilustración de una cinta métrica",
+      "close_chart": "Cerrar la tabla de medición"
+    }
+  },
+  "welcome": {
+    "age_disclaimer": "La forma del cuerpo cambia con la edad y esto afecta nuestro cálculo.",
+    "gender_f_kids": "Niña",
+    "title": "Probador Virtual",
+    "gender_m_kids": "Niño",
+    "foot_measurement_known": "Ya conozco la medida de mi pie",
+    "gender_m": "Masculino",
+    "shoe_measure": "Longitud del pie",
+    "gender_f": "Femenino",
+    "gender_u": "Unisex",
+    "subtitle": "Rellene los datos para probar este producto",
+    "privacy_disclaimer": "Al hacer clic en \"Siguiente\", usted entiende que Sizebay usará sus datos para su recomendación de talla. Más información en la <policy>Política de Privacidad</policy> de Sizebay."
+  },
+  "edit_measures": {
+    "view_less": "Ver menos medidas",
+    "view_all": "Ver más medidas"
+  },
+  "drawers": {
+    "manage": {
+      "actions": {
+        "select": "Seleccionar",
+        "delete": "Borrar"
+      },
+      "active_profile": {
+        "details_shoe": "{{brandName}} talla {{size}}",
+        "no_name": "Introduzca el nombre",
+        "delete": "Borrar perfil"
+      },
+      "new_profile": {
+        "input_example": "Ejemplo: Juan Cortez",
+        "title": "Añadir perfil",
+        "subtitle": "Introduzca un nombre para este perfil"
+      }
+    },
+    "knobs": {
+      "kids_shoes_tips": "Consejos de tamaño",
+      "garment_info": "Medidas de la prenda",
+      "size_content": "Guía de estilo",
+      "measurement_tape": "Cinta métrica",
+      "product_info": "Medidas corporales",
+      "size_hint_promo": "Completa la promoción",
+      "size_hint": "Sugerencia",
+      "sizes_conversions": "Conversiones de Tallas"
+    },
+    "kids_shoes_title": "Consejos y pautas sobre los pies y el calzado de los niños",
+    "kids_shoes_button": "Comprendido",
+    "kids_shoes_message": "Los pies de los niños crecen a la mitad cada 2 a 4 meses. Debido a este rápido crecimiento, le recomendamos que obtenga tallas un poco más holgadas para el niño para que los zapatos duren más y no pellizquen sus pies, que se desarrollan rápidamente."
+  },
+  "landscape_vertical_subtitle": "Coloque su dispositivo en posición vertical para comenzar a usarlo",
+  "coppa_gate": {
+    "close": "No, tengo menos de 13 años",
+    "confirm": "Si soy el guardián",
+    "prompt_title_months": "¿Es usted el padre o tutor del niño que tiene {{ months }} meses?",
+    "message": "Puede seguir probando este producto si es un adulto que creó este perfil para probar un producto para su hijo.",
+    "prompt_title_years": "¿Es usted el padre o tutor del niño que tiene {{ years }} años?",
+    "title": "Verificación de edad"
+  },
+  "fetching": {
+    "subtitle": "Estamos calculando las medidas para generar la recomendación de talla ideal",
+    "title": "¡Ya casi está!",
+    "shoe": {
+      "success": "¡Cálculo completado!",
+      "calculating": "Calculando tus medidas",
+      "analyzing": "Analizando tus respuestas"
+    }
+  },
+  "landscape_subtitle": "Sostenga su teléfono horizontalmente para comenzar",
+  "measurement_tape": {
+    "link_download": {
+      "in": "//static.sizebay.technology/assets/measurement_tape/measurement_tape_in_es.pdf",
+      "cm": "//static.sizebay.technology/assets/measurement_tape/measurement_tape_cm_es.pdf"
+    },
+    "title": "Cinta métrica",
+    "message": "Imprima, corte y monte esta cinta métrica para comprobar sus medidas.",
+    "print": "Cinta métrica",
+    "print_mobile": "Imprimir cinta métrica",
+    "download": {
+      "file": {
+        "title": "Instrucciones para imprimir y montar la cinta métrica",
+        "fold-and-rotate": "doble y rote",
+        "how-to-do": "Imprima:\nAntes de imprimir, asegúrese de que la opción \"ajustar a la página\" o “fit to page” en el cuadro de diálogo de impresión esté desactivada para que la impresora no reduzca ni aumente las dimensiones de la cinta.\n\nCortar:\nCon unas tijeras o un estilete, corte todas las líneas negras continuas indicadas con las \"tijeras\" para crear los segmentos de la cinta.\n\nArmar:\nDoble y gire los extremos (como se indica en la impresión) uniendo las líneas de puntos hasta que se ensamble una sola cinta.\n\nArregle los pliegues:\nDespués de la preparación, fije los pliegues de la cinta con pegamento, cinta adhesiva o una grapadora."
+      }
+    }
+  },
+  "foot_size": {
+    "select_region": "Seleccione una región:",
+    "not_selected": "Asegúrate de seleccionar un tamaño para continuar.",
+    "title": "¿Cuál es tu talla de zapatos?",
+    "pattern": "Estándar {{region}}",
+    "subtitle": "Elige tu talla en"
+  },
+  "child_name": {
+    "name": "Nombre",
+    "title": "¿Podría decirnos el nombre de su hijo?",
+    "subtitle": "Esto nos ayuda a crear un perfil para el Probador."
+  },
+  "size_hint": {
+    "title": "Hemos separado algunos productos que también le sirven.",
+    "discount-original-price": "Precio habitual: <span class='size-hint__discount-original-price discount-description-price'>{{ price }}</span> <span class='size-hint__discount-percentage'>-{{discount }}%</span>",
+    "discount-lowest-price": "Precio más bajo desde 30 días antes de la reducción: <span class='size-hint__discount-lowest-price discount-description-price'>{{ price }}</span> <span class='size-hint__discount-percentage'>-{{ discount }}%</span>",
+    "title_promo": "Completa la promoción",
+    "try_now": "Pruebe"
+  },
+  "size_tailor": {
+    "action_button": "Nosotros personalizamos para ti",
+    "title": "Producto personalizado",
+    "description": "Confirme las medidas de su cuerpo para que podamos desarrollar su producto a medida."
+  },
+  "miscellaneous": {
+    "hannaLinks": {
+      "recommendation": "Volver a mis resultados",
+      "welcome": "Regresar"
+    }
+  },
+  "measure_shape": {
+    "shape_bigger": "Más grande",
+    "shape_smaller": "Menor",
+    "skin_types": {
+      "toggle": "Cambiar el color de la piel"
+    },
+    "subtitle": "Esta es la forma del cuerpo aproximada que generamos a partir de sus medidas. Ajuste solo si es necesario.",
+    "measure_range": {
+      "1": "Mucho más pequeño",
+      "2": "Menor",
+      "3": "Promedio",
+      "4": "Más grande",
+      "5": "Mucho más grande"
+    },
+    "shape_regular": "Regular",
+    "title": "Ajustar la forma del cuerpo"
+  },
+  "calculating": {
+    "subtitle": "Revise las medidas y ajuste si es necesario",
+    "circle_title_loading": "Por favor, espere.",
+    "circle_title_completed": "Listo!",
+    "title": "Cálculos completados"
+  },
+  "brands_grid": {
+    "subtitle": "¿Qué marca sueles usar?",
+    "unique_brand": "¿Ya usas zapatos {{ brandName }}?",
+    "search_other_brands": "busca otra marca"
+  },
+  "modals": {
+    "remove_profile": {
+      "title_alt": "¿Está seguro de que desea eliminar este perfil?",
+      "title": "¿Borrar el perfil de {{profileName}}?",
+      "action": "Borrar perfil",
+      "confirm": "Borrar perfil"
+    }
+  },
+  "no_recommendation": {
+    "expected_size": "La talla recomendada es {{recommendedSize}}.",
+    "title_shoe": "Lamentablemente por el momento este modelo y talla no está disponible en nuestra tienda.",
+    "based_on": "Puedes editar tu información para volver a intentarlo",
+    "calculate_again": "Recalcular",
+    "title": "Tu talla no está disponible en este momento.",
+    "subtitle": "No pudimos encontrar una talla para las siguientes medidas. Ajuste si es necesario."
+  },
+  "accessory": {
+    "welcome": {
+      "subtitle": "Para probar este producto siga las instrucciones para tomar sus medidas e informar el número correspondiente",
+      "shoe": {
+        "subtitle": "Seleccione la medida de su pie a continuación, siguiendo nuestra guía sobre cómo medirse"
+      }
+    },
+    "bike": {
+      "recommendation": {
+        "title_suggested": "El tamaño de bicicleta que recomendamos es el mejor para su rendimiento y postura. Ni muy alto ni muy bajo, podrás andar en bicicleta cómodamente.",
+        "subtitle": "basado en tu altura",
+        "title_also_fits": "El tamaño de bicicleta que recomendamos es el mejor para su rendimiento y postura. Ni muy alto ni muy bajo, podrás andar en bicicleta cómodamente.",
+        "title_not_suggested": "El tamaño de bicicleta que recomendamos es el mejor para su rendimiento y postura. Ni muy alto ni muy bajo, podrás andar en bicicleta cómodamente."
+      }
+    },
+    "shoe_size": {
+      "subtitle": "Para probar este producto elija una talla acorde a la longitud de su pie"
+    }
+  },
+  "foot_format": {
+    "formats": {
+      "0": {
+        "description": "Los pies estrechos tienden a tener espacio adicional en los lados del zapato.",
+        "title": "Estrecho"
+      },
+      "1": {
+        "title": "Medio",
+        "description": "Los pies de tamaño mediano suelen ajustarse bien en la mayoría de los zapatos."
+      },
+      "2": {
+        "title": "Ancho",
+        "description": "Los pies anchos coinciden con la longitud del zapato pero se sienten apretados en los lados."
+      }
+    },
+    "subtitle": "Selecciona qué tan ancho es tu pie para mejorar tu ajuste.",
+    "title": "Forma del pie"
+  },
+  "landscape_warning": {
+    "title": "Probador Virtual"
+  },
+  "my_measures": {
+    "title": "Mis medidas",
+    "subtitle": "Ajuste las medidas según sea necesario"
+  },
+  "subcategory": {
+    "subtitle": "Elige el tipo de <strong>{{brandName}}</strong> calzado que usas habitualmente",
+    "title": "¿Qué tipo de {{categoryName}} usas?"
+  },
+  "model": {
+    "title": "¿Qué tipo de {{composedName}} usas?",
+    "subtitle": "Elige el modelo de <strong>{{brandName}}</strong> zapato que usas habitualmente"
+  },
+  "landscape_horizontal_subtitle": "Coloca tu dispositivo en posición horizontal para comenzar a usarlo.",
+  "category": {
+    "subtitle": "Elija un tipo de la lista a continuación que sea más similar a su <strong>{{brandName}}</strong> zapato",
+    "title": "¿Cuál es el tipo de tu zapato?"
+  },
+  "header": {
+    "title": "Fit Finder"
+  }
+}
