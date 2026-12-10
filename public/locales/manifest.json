@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T18:43:18.287Z",
+  "generatedAt": "2026-12-10T18:52:05.403Z",
   "locales": [
     {
       "code": "br",
@@ -189,6 +189,11 @@
     {
       "code": "cn",
       "file": "cn.json",
+      "keys": 683
+    },
+    {
+      "code": "zh",
+      "file": "zh.json",
       "keys": 683
     },
     {
