@@ -129,6 +129,32 @@ export const LOCALES: LocaleMeta[] = [
     group: "Central & Eastern Europe",
   },
   {
+    code: "srLatn",
+    name: "Serbian (Latin)",
+    native: "Srpski",
+    group: "Central & Eastern Europe",
+    note: "Latin script is `srLatn`. `sr` is Cyrillic.",
+  },
+  {
+    code: "bs",
+    name: "Bosnian",
+    native: "Bosanski",
+    group: "Central & Eastern Europe",
+  },
+  {
+    code: "cnr",
+    name: "Montenegrin",
+    native: "Crnogorski",
+    group: "Central & Eastern Europe",
+  },
+  {
+    code: "sq",
+    name: "Albanian",
+    native: "Shqip",
+    group: "Central & Eastern Europe",
+    note: "Albanian is `sq`, not `al`.",
+  },
+  {
     code: "ru",
     name: "Russian",
     native: "Русский",

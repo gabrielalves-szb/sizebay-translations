@@ -1,0 +1,995 @@
+{
+  "shoe_size": {
+    "fit_loose": "I lirshëm",
+    "shoe_accessory": {
+      "no_recommendation": {
+        "subtitle": "Nuk mundëm të gjejmë një madhësi për matjet më poshtë. Rregulloni nëse është e nevojshme.",
+        "title": "Nuk gjetëm asnjë madhësi"
+      },
+      "all_measures": {
+        "measurements_guide": "Udhëzues për Matjet [PDF]",
+        "title": "Cili është madhësia e këmbëve tuaja?"
+      },
+      "info_drawer_subtitle": "Për të gjetur madhësinë më të mirë të këpucëve, pse nuk na tregoni pak më shumë rreth vetes?"
+    },
+    "recommendation": "Bazuar në informacionin tuaj, kjo është masa e këmbës suaj. Rregulloni nëse është e nevojshme",
+    "foot_shape_question": "Cila është forma e këmbës suaj?",
+    "title": "Cila është gjatësia e këmbës suaj?",
+    "drawer_title": "Sa të gjata janë këmbët tuaja",
+    "subtitle": {
+      "0": "Na trego pak për veten që të gjejmë madhësinë më të përshtatshme të këpucëve",
+      "box": {
+        "subtitle": "Vendosni një letër në dysheme pranë murit. Qëndroni me thembrën mbi letër dhe pranë murit. Shenjoni majën e gishtit tuaj më të gjatë, pastaj matni distancën.",
+        "title": "Si të matni këmbën tuaj saktë:"
+      }
+    },
+    "fit_description_ideal": "Ka një <strong>hapësirë të vogël</strong> midis gishtërinjve tuaj dhe këpucës.",
+    "length_example": "Vishni madhësinë tuaj <strong>{{size}}</strong> të <strong>{{brandName}}</strong> dhe na tregoni si ju duket gjatësia në këmbët tuaja.",
+    "fit_tight": "Ngushtë",
+    "fit_ideal": "Përmasa e duhur",
+    "open_drawer_button": "Si të mateni vetë",
+    "fit_description_loose": "Ka një <strong>hapësirë të madhe</strong> midis gishtave të këmbës dhe këpucës.",
+    "shoe_accessory_subtitle": "Zgjidhni matjen e këmbës më poshtë, duke ndjekur udhëzimet tona për si të matni veten.",
+    "drawer_button": "E kuptova",
+    "fit_description_tight": "Këpuca prek gishtat tuaj <strong>pa hapësirë shtesë</strong>.",
+    "length_question": "Si është gjatësia e këpucës tuaj?"
+  },
+  "footer": {
+    "add_to_cart_mobile_2": "Shto në shportë",
+    "confirm": "Konfirmo",
+    "none_of_those": "Asnjëra prej tyre",
+    "save_measures": "Ruaj masat",
+    "view_recommendation": "Shiko Rekomandimin",
+    "print_measurement_tape": "Shtyp shiritin matës",
+    "virtual_fitting_room": "Dhomë Virtuale Provash",
+    "info_box": "Zgjidh Madhësinë e Personalizuar nëse dëshironi që xhaketa juaj të jetë përshtatur sipas përmasave të trupit tuaj",
+    "yes": "Po",
+    "add_to_cart": "Shto në shportë",
+    "brand_not_found": "Nuk e gjeta markën",
+    "proceed": "Vazhdo",
+    "edit_data": "Redakto të dhënat",
+    "not_yet": "Jo ende",
+    "cancel_alt": "Jo, anulo",
+    "next": "Tjetra",
+    "cancel": "Anulo",
+    "by-sizebay": "nga Sizebay®",
+    "sure": "Sigurisht!",
+    "add_profile": "Krijo profil",
+    "create_new_profile": "Krijo profil të ri",
+    "restart": "Rivendos",
+    "close": "Mbyll",
+    "select_another_profile": "Zgjidh një profil tjetër",
+    "continue_without_brand": "Nuk mund ta gjeta markën",
+    "unsure": "Nuk jam i sigurt",
+    "save": "Ruaj",
+    "edit_measures": "Redakto Matjet",
+    "proceed_anyway": "Vazhdo gjithsesi",
+    "edit_profile": "Redakto profilet",
+    "add_to_cart_mobile": "Bli",
+    "back": "E mëparshme"
+  },
+  "composed_measures": {
+    "welcome": {
+      "link_tooltip": "<b>Gjerësia {{suffix}} {{measureName}}.</b>",
+      "item_text": "Masa ime {{measureName}} është {{range}} {{sizeSystem}} e gjerë",
+      "measures_range_item": "{{initialRange}} deri në {{finalRange}}",
+      "tooltip_text": "Kliko për të zgjedhur një madhësi tjetër",
+      "tooltip_instructions": "Kliko këtu për të mësuar si të marrësh matjen tënde për {{measureName}}",
+      "height": {
+        "item_text": "Unë jam {{range}} {{sizeSystem}} i gjatë",
+        "link_tooltip": "<b>sa i gjatë je.</b>",
+        "title": "Sa i gjatë je?",
+        "instructions": "Nevojitet të dimë <b>gjatësinë</b> tuaj për t'ju treguar rekomandimet e mundshme sipas"
+      },
+      "title": "Cili është matësi i {{suffix}} {{measureName}}?",
+      "instructions": "Sa i gjerë është {{suffix}} <b>{{measureName}}</b>? Na duhet të dimë madhësinë e {{suffix}} {{measureName}} për t’ju treguar rekomandimet e mundshme sipas",
+      "option": "Zgjidh variantin"
+    },
+    "height": {
+      "title": "Cila është gjatësia juaj?",
+      "link_tooltip": "shfaq gjatësinë tuaj"
+    },
+    "table": {
+      "helper_height": "Kjo lartësi shkon nga {{range}} {{sizeSystem}} e lartë. A është ky matje i pasaktë?",
+      "tooltip_change": "Ndrysho këtu.",
+      "helper": "Kjo {{measureName}} shkon nga {{range}} {{sizeSystem}} e gjatë. A është ky matje i pasaktë?",
+      "title": "Këto janë madhësitë e mundshme për <span>{{range}}</span> {{measureName}}",
+      "vfr_tooltip": "I ke marrë matjet? Përse nuk provon të zbulosh madhësinë tënde në Dhomën Virtuale të Provës?"
+    }
+  },
+  "body_measurements": {
+    "diameter": "DIAMETRI",
+    "collar": "Jakë",
+    "length": "Gjatësia e Produktit",
+    "centralSeam": "Pjesa e Përparme e Belit",
+    "weightChart": "Pesha",
+    "width": "Gjerësia",
+    "waistUpper": "Bel i sipërm",
+    "weight": "Pesha",
+    "circumference": "Perimetri",
+    "insoleLength": "Gjatësia e shputës",
+    "label1": "Masa (SHBA)",
+    "sleve": "Gjatësia e mëngës",
+    "waist": "Barku",
+    "chest_m": "Gjoks",
+    "chest_f": "Gjoks",
+    "neck": "Qafa",
+    "comfort": "Komoditet",
+    "sleeve": "Krah",
+    "thigh": "Kofshë",
+    "headCircumference": "Koka",
+    "hip": "IJëra",
+    "shoulderWidth": "Shpatullat",
+    "waistLower": "Bel i poshtëm",
+    "wrist": "Kyç",
+    "palm": "Pëllëmbë dore",
+    "bar": "Gjatësia e shtrëngueses",
+    "chest": "Gjëksi / Busti",
+    "lowerLength": "Gjatësia e poshtme",
+    "finger_circumference": "PERIMETRI",
+    "insoleWidth": "Gjerësia e shputës",
+    "height": "Gjatësia",
+    "ageChart": "Mosha",
+    "underBust": "Nën bust",
+    "insideLeg": "Gjatësia e brendshme e këmbës",
+    "biceps": "Biceps",
+    "calf": "Viçkë",
+    "fist": "Grusht",
+    "fullBodyLength": "Gjatësia e plotë e trupit"
+  },
+  "measures_info": {
+    "insideLeg": "Matni distancën e brendshme të këmbës nga pubisi deri te shputat e këmbëve.",
+    "fullBodyLength": "Matni distancën nga supet tuaja deri në dysheme.",
+    "weightChart": "Sa peshoni?",
+    "waistUpper": "Matni perimetrin e belit mbi kërthizën tuaj.",
+    "insoleLength": "Vendosni një fletë letre në dysheme pranë murit. Qëndroni me thembrën tuaj mbi letër dhe pranë murit. Shënoni majën e gishtit tuaj më të gjatë, pastaj matni distancën.",
+    "biceps": "Vendosni metrin rreth mesit të krahut tuaj, duke identifikuar pjesën më të gjerë të tij.",
+    "height": "Kjo është e lehtë. Është distanca nga maja e kokës (kafkës) deri te toka (shputat), e matur në qëndrim të drejtë.",
+    "width": "Merrni masën e gjerësisë së rrobave tuaja",
+    "weight": "Pesha juaj.",
+    "sleeve": "Me krahun paksa të përkulur, matni distancën midis shpatullës dhe kyçit të dorës duke kaluar metrën pas bërrylit.",
+    "neck": "Përcaktoni gjatësinë mesatare të qafës tuaj me një metër pa e shtrënguar. Përdorni një pasqyrë për të ndihmuar në kontrollimin e matjes.",
+    "collar": "Matni rreth qafës suaj, pak sipër kockës së qafës, duke vendosur një gisht midis metrës dhe qafës suaj.",
+    "chest": "Rrethojeni gjoksin ose kraharorin (zonën e gjirit) me një metër të butë dhe merrni frymë normalisht. Vëzhgoni ndryshimet gjatë frymëmarrjes dhe shënoni numrin më të madh.",
+    "ageChart": "Sa vjeç je?",
+    "circumference": "Merrni matjen e perimetrit të veshjes suaj",
+    "length_botton": "Poziciononi fillimin e metrës matëse në pikën më të lartë të trupit tuaj ku do të jetë veshja. Lëshoni pjesën tjetër të metrës dhe shënoni matjen.",
+    "waist": "Vendosuni përballë një pasqyre me belin të dukshëm. Duke anuar pak bustin anash, vëreni formimin e një vije, e cila tregon pozicionin e belit natyral. Mbështillni belin.",
+    "footLength": "Qëndroni në një sipërfaqe të sheshtë, me lartësinë tuaj të drejtuar drejt murit. Matni pjesën më të gjatë të shputës së këmbës (nga thembra deri te gishtat) duke përdorur një vizore.",
+    "lowerLength": "Ky është distanca midis ijës tuaj dhe dyshemesë.",
+    "chest_m": "Vijatoni gjoksin tuaj me një shirit matës dhe merrni frymë normalisht. Vëzhgoni ndryshimet gjatë frymëmarrjes dhe regjistroni numrin më të lartë.",
+    "chest_f": "Rrethoni bustin (zonën e gjoksit) me një centimetër dhe merrni frymë normalisht. Vëzhgoni ndryshimet ndërsa merrni frymë dhe shënoni numrin më të lartë.",
+    "palm": "Vendosni një metër në një sipërfaqe të sheshtë, përkuleni dorën tuaj, vendosni anën e majtë të dorës dominuese në pikën zero të metrit dhe shënoni përmasën e hapjes së dorës tuaj.",
+    "waistLower": "Matni perimetrin e belit poshtë kërthizës, atje ku zakonisht vendoset brezi (beli i ulët).",
+    "thigh": "Vendoseni shiritin matës rreth pjesës më të gjerë të kofshës tuaj, e cila ndodhet menjëherë poshtë vitheve.",
+    "underBust": "Matni gjoksin duke vendosur metrin rreth zonës menjëherë poshtë gjoksit. Frymoni normalisht duke vëzhguar ndryshimet në matje dhe shënoni numrin më të lartë.",
+    "bar": "Merr matjen e fundit të rrobave të tua",
+    "insoleWidth": "Hiq shputën e brendshme nga një këpucë që të rri mirë dhe mat gjerësinë e shputës së brendshme siç tregohet në imazh.",
+    "headCircumference": "Matni perimetrin e kokës tuaj (mbi veshët) me shiritin matës.",
+    "wrist": "Vendoseni metrin rreth kyçit të dorës, pikërisht aty ku do të vendosnit një orë, për shembull.",
+    "hip": "Matni me shirit mase zonën më të “gjerë” poshtë belit, duke e mbajtur paralel me pjesën më të lartë të vitheve.",
+    "diameter": "Matni diametrin e rrethit të brendshëm të një unaze që mbani në të njëjtin gisht të së njëjtës dorë ku dëshironi të vendosni këtë produkt",
+    "length": "Matni distancën midis pjesës së sipërme të bustit tuaj (bashkimi me qafën) dhe belit tuaj të ulët (pak poshtë barkut), rreth barkut tuaj.",
+    "fist": "Vendosni metrin rreth kyçit të dorës, pikërisht aty ku do të vendosnit një orë, për shembull.",
+    "calf": "Ulu në një karrige dhe mbaj këmbën në tokë, duke e përkulur në 90 gradë. Me metrën matëse në anën e pulpës, merr matjen nga baza e këmbës deri te pala e gjurit.",
+    "shoulderWidth": "Me ndihmën e një personi tjetër, matni distancën ndërmjet skajeve të shpatullave tuaja siç tregohet.",
+    "ring": "Lidhni një fill të hollë rreth të njëjtit gisht ku dëshironi të mbani këtë produkt, shënoni vendin ku bashkohen fijet dhe matni gjatësinë për të marrë perimetrin",
+    "centralSeam": "Uleni në një sipërfaqe të sheshtë dhe matni distancën midis belit tuaj dhe sipërfaqes me një metr matës"
+  },
+  "privacy": {
+    "services": {
+      "anchor": "Shërbimet Sizebay",
+      "text": "<p>Shërbimet e SIZEBAY janë të disponueshme në platformën e e-commerce në formën e softuerit si shërbim (SaaS), që do të thotë se SIZEBAY i jep e-commerce licencën për të përdorur softuerin.</p>",
+      "title": "Si i vë në dispozicion shërbimet e saj SIZEBAY?"
+    },
+    "clear_data": {
+      "button": {
+        "initial": "Fshi të gjitha të dhënat",
+        "cleared": "u pastrua!",
+        "cleaning": "Duke pastruar..."
+      },
+      "title": "Pastrimi i cookies",
+      "tooltip": "Të dhënat tuaja janë fshirë!",
+      "text": "Klikoni butonin më poshtë nëse dëshironi të fshini të gjitha të dhënat tuaja të shfletimit, cache dhe cookies të ruajtura nga Sizebay."
+    },
+    "contact": {
+      "title": "Në rast dyshimi, si të kontaktoni?",
+      "text": "<p>Nëse keni ndonjë pyetje rreth Politikave të SIZEBAY apo se si mund të ushtroni të drejtat tuaja si pronar i të dhënave, ju lutemi kontaktoni Zyrtarin për Mbrojtjen e të Dhënave të SIZEBAY (DPO):<br><br>Janderson Roberto Araujo<br>Adresa: R. Blumenau, 953 – Sala 402 – América, Joinville – SC, 89204-251 – Brazil.<br>Telefoni: +55 48 4042-0150<br>E-mail: <a href='mailto:privacy@sizebay.com' target='_blank'>privacy@sizebay.com</a></p><br><a href='https://sizebay.com/pt/legal/' target='_blank'><strong>Shihni më shumë politika</strong></a>"
+    },
+    "data_protection": {
+      "anchor": "Mbrojtja e të dhënave",
+      "title": "Si i mbron SIZEBAY të dhënat e saj?",
+      "text": "<p>SIZEBAY e konsideron konfidencialitetin dhe sigurinë e informacionit të klientëve, përdoruesve dhe vizitorëve të saj jashtëzakonisht të rëndësishme; për këtë arsye, përdor teknologjinë e Enkriptimit dhe Firewall-it, dhe do të bëjë gjithçka është në fuqinë e saj për të siguruar mbrojtjen e të dhënave dhe informacionit tuaj.</p><p>Ne ju rekomandojmë që periodikisht të pastroni cookies e ruajtura në shfletuesin që përdorni, në mënyrë që të parandaloni fshirjen e informacionit të mbledhur nga baza e të dhënave të SIZEBAY, si dhe nga faqet e tjera të internetit që vizitoni.</p>"
+    },
+    "how_data_is_collected": {
+      "text": "<p>Mbledhja e të dhënave kryhet kur përdoruesi jep informacion gjatë përdorimit të shërbimeve Virtual Fitting Room dhe Fit & Size Chart, ose përmes cookies, kur përdoruesi akseson aplikacionin ose faqen e internetit SIZEBAY.</p>",
+      "title": "Si i mbledh SIZEBAY të dhënat?"
+    },
+    "users_obligations": {
+      "anchor": "Detyrimet e Përdoruesve",
+      "title": "Cilat janë detyrimet e përdoruesit?",
+      "text": "<p>Përdoruesit e aplikacionit marrin përsipër të përdorin shërbimet e SIZEBAY gjithmonë duke respektuar dhe zbatuar Politikat, si dhe legjislacionin në fuqi, zakonet, rendin publik dhe kërkesat e detyrueshme të nevojshme për të përdorur dhe pranuar platformën.</p>"
+    },
+    "data_collected": {
+      "title": "Çfarë të dhënash mblidhen nga SIZEBAY?",
+      "text": "<p>Për të ofruar shërbimet e saj, SIZEBAY mund të mbledhë të dhëna profili si pseudonimi (opsionale), mosha, gjinia, gjatësia, pesha, profili anatomik dhe matjet trupore. Përveç kësaj, mund të mblidhen të dhënat e regjistrit të aksesit dhe të dhënat e cookies, me qëllim përmirësimin e përvojës së përdoruesit dhe lehtësimin e përdorimit të aplikacionit, pa qenë nevoja të ofrohen sërish të dhënat tashmë të informuara nga përdoruesi në rast të një blerjeje apo analize tjetër të produktit.</p><p>SIZEBAY gjithashtu do të mund të mbledhë të dhëna nga porositë e kryera në e-commerce, me qëllim analizimin e madhësisë së rekomanduar dhe madhësisë së blerë realisht, kjo për të përmirësuar shërbimet në dispozicion për rekomandimin e madhësisë së veshjeve dhe këpucëve.</p><p>Sqarojmë se aplikacioni SIZEBAY i kushton rëndësi privatësisë së përdoruesve të saj, prandaj shërbimet janë zhvilluar në mënyrë të tillë që mbledhja e të dhënave të kryhet pa mundësinë e identifikimit të pronarëve të të dhënave.</p>",
+      "anchor": "Të dhënat e mbledhura"
+    },
+    "how_it_works": {
+      "anchor": "Si funksionon?",
+      "title": "Si funksionon qasja në Dhomën e Provës Virtuale dhe Tabelën e Madhësive & Përshtatjes?",
+      "text": "<p>Për të përdorur shërbimet, nuk është e nevojshme që përdoruesi të regjistrohet në platformën SIZEBAY. Qasja në Fit & Size Chart do të jetë e disponueshme dhe për të përdorur dhomën virtuale të provës është e nevojshme që përdoruesi të plotësojë disa informacione bazë që aplikacioni të mund të rekomandojë madhësinë e veshjeve dhe këpucëve.</p><p>Krijimi i një profili në aplikacionin SIZEBAY nuk kërkon që përdoruesi të përdorë emrin ose mbiemrin e tij, dhe mund të plotësojë edhe të dhëna fiktive, nëse është i interesuar të ruajë më tej privatësinë e tij.</p><p>Të miturit nuk do të mund të përdorin aplikacionin përveç nëse janë të përfaqësuar dhe/ose të asistuar nga prindërit ose kujdestarët e tyre.</p>"
+    },
+    "title": "Privatësia",
+    "overview": {
+      "title": "Për çfarë shërbejnë Kushtet dhe Termet e Përdorimit dhe Politika e Privatësisë?",
+      "text": "<p>KUSHTET DHE TERMAT E PËRDORIMIT TË SIZEBAY kanë për qëllim të rregullojnë: (i) përdorimin e shërbimeve të ofruara nga SIZEBAY, përmes platformës së saj të e-commerce të klientëve, dhe gjithashtu (ii) aksesin dhe përmbajtjen e bërë të disponueshme në faqen e internetit të SIZEBAY, (iii) detyrimet e përdoruesve, vizitorëve dhe klientëve të platformës dhe faqes së internetit gjatë përdorimit të aplikacionit ose aksesimit të faqes së internetit të SIZEBAY, (iv) përgjegjësinë e palëve të përfshira.</p><p><strong>POLITIKA E PRIVATËSISË</strong> ka për qëllim të sqarojë se si SIZEBAY trajton përpunimin e të dhënave gjatë përdorimit dhe aksesit të aplikacionit dhe faqes së saj të internetit, të drejtat e poseduesit të të dhënave dhe mënyrën se si ato mund të ushtrohen pranë SIZEBAY janë gjithashtu të sqaruara.</p><p>Kur përdorni dhe akseson Virtual Fitting Room dhe Fit & Size Chart, ju pranoni Politikat e SIZEBAY. Politikat e plota të SIZEBAY mund t’i gjeni në link.</p><p><strong>Më poshtë ju përmbledhim informacionet kryesore:</strong></p>",
+      "anchor": "Privatësia"
+    },
+    "share_data": {
+      "text": "<p>Ndarja e të dhënave mund të kryhet gjithmonë me qëllim ofrimin e një përvoje më të mirë të blerjes online ose që aplikacioni të funksionojë, kështu që mund të kryhet me: klientë, partnerë biznesi, ofrues shërbimesh, nënkontraktorë, prodhues të produkteve të veshjeve dhe këpucëve.</p>",
+      "title": "Me kë mund të ndajë të dhënat SIZEBAY?"
+    }
+  },
+  "product_not_found": {
+    "report_status": {
+      "sending": "Duke njoftuar...",
+      "sent": "Faleminderit!",
+      "not_sending": "Na njoftoni",
+      "not_sent": "Na njoftoni"
+    },
+    "description": "Ende nuk kemi mjaft informacion për këtë produkt që ta rekomandojmë.",
+    "title": "Oh jo!"
+  },
+  "languages": {
+    "all_langs": {
+      "fr": "Frëngjisht",
+      "et": "Estonisht",
+      "es": "Spanjisht",
+      "en": "Anglisht",
+      "fi": "Finlandeze",
+      "dk": "Danez",
+      "cn": "Kineze",
+      "de": "Gjermanisht",
+      "cz": "Çeke",
+      "br": "Portugeze",
+      "ar": "Arabisht",
+      "bg": "Bullgare",
+      "mx": "Spanjisht",
+      "no": "Norvegjisht",
+      "nl": "Hollandeze",
+      "lt": "Lituanisht",
+      "lv": "Letonisht",
+      "jp": "Japoneze",
+      "ko": "Koreane",
+      "it": "Italisht",
+      "hu": "Hungareze",
+      "hr": "Kroatisht",
+      "id": "Indonezi",
+      "gr": "Greqisht",
+      "he": "Hebraisht",
+      "vn": "Vietnamisht",
+      "uk": "Anglisht",
+      "th": "Tajlandisht",
+      "tr": "Turqisht",
+      "sr": "Serbisht",
+      "sv": "Suedeze",
+      "sl": "Sllovenisht",
+      "sk": "Sllovake",
+      "ru": "Rusisht",
+      "ro": "Rumanisht",
+      "pt": "Portugeze",
+      "pl": "Polake",
+      "esAR": "Spanjisht",
+      "esCT": "Spanjisht (kastiliane)",
+      "ukr": "Ukrainisht",
+      "zh": "Kineze",
+      "sq": "Shqipja",
+      "srLatn": "Serbisht (latin)"
+    },
+    "select": "Gjuhët e disponueshme: {{langs}}",
+    "box": "Zgjedhësi i gjuhës, po përdorni gjuhën {{currentLang}}"
+  },
+  "garment_measurements": {
+    "hip_width": "Ijeve (gjerësia)",
+    "thigh_width": "Kofshë (gjerësia)",
+    "head_circumference": "Koka (perimetri)",
+    "lower_waist_circumference": "Perimetri i belit të poshtëm",
+    "collar": "Jakë",
+    "waistband_circumference": "Perimetri i brezit",
+    "hip_circumference": "Gjithësia e ijeve",
+    "biceps": "Gjerësia e bicepsit",
+    "waistband_width": "Gjerësi e rripit të belit",
+    "hem": "Skaj",
+    "lower_waist_width": "Gjerësia e belit të poshtëm",
+    "chest_circumference": "Gjoksi (perimetri)",
+    "waist_circumference": "Perimetri i belit",
+    "insole_width": "Gjerësia e shollës së brendshme",
+    "palm_length": "Gjatësia e pëllëmbës",
+    "shoulder_length": "Gjatësia e shpatullës",
+    "length": "Gjatësia",
+    "waist_width": "Bel (gjerësia)",
+    "chest_width": "Gjerësia e gjoksit",
+    "wrist_width": "Kyç (perimetri)",
+    "insole_length": "Gjatësia e shollës së brendshme",
+    "calf_width": "Gjerësia e pulpës",
+    "heel_height": "Lartësia e takës",
+    "front_length": "Gjatësia e përparme",
+    "brim": "Strehë",
+    "sleeve": "Mëngë",
+    "thigh_circumference": "Perimetri i kofshës",
+    "inside_leg": "Pjesa e brendshme e këmbës",
+    "wrist_circumference": "Kyç (perimetri)",
+    "high_waist_circumference": "Bel i lartë (perimetri)",
+    "shaft_height": "Lartësia e boshtit",
+    "calf_circumference": "Perimetri i pulpës",
+    "full_body_length": "Gjatësia totale e trupit",
+    "back_hook": "Kapëse prapa",
+    "platform_height": "Lartësia e platformës",
+    "circumference": "Perimetri",
+    "hook": "Grepa",
+    "lower_length": "Gjatësia e poshtme",
+    "under_bust": "Nën bust",
+    "high_waist_width": "Bel i lartë (gjerësia)",
+    "back_length": "Gjatësia e shpinës"
+  },
+  "regions": {
+    "IT": "Italiane",
+    "HU": "Hungareze",
+    "FR": "Frënge",
+    "MX": "Meksikan",
+    "CUSTOM": "Ndërkombëtare",
+    "JP": "Japoneze",
+    "code": {
+      "CUSTOM": "PERSONALIZUAR",
+      "US": "SHBA",
+      "UK": "MB",
+      "AU": "AU",
+      "IT": "IT",
+      "MEX": "MEX",
+      "JP": "JP",
+      "FR": "FR",
+      "EU": "BE",
+      "CN": "CN",
+      "BR": "BR",
+      "DE": "DE"
+    },
+    "ES": "Spanjë",
+    "EU": "Evropian",
+    "DE": "Gjermanisht",
+    "CN": "Kineze",
+    "AU": "Australian",
+    "BR": "Brazilian",
+    "region": "Rajon",
+    "other": "E panjohur",
+    "mx_marti": "Marti",
+    "PT": "Portugeze PT",
+    "letter-br": "Brazilian",
+    "US": "Amerikane",
+    "UK": "Britanik"
+  },
+  "size_chart": {
+    "subtitle": "Lëvizni shiritat e rrokullisjes për të parë më shumë matje dhe madhësi",
+    "title_web": "Krahasoni matjet tuaja me këtë tabelë.",
+    "scroll_action": "Rrëshqit",
+    "subtitle_mobile": "Lëvizni për të parë më shumë masa dhe madhësi",
+    "returns_link": "Mësoni më shumë rreth politikës së kthimit",
+    "returns": "Ende keni dyshime? Mos u shqetësoni, <strong>kthimi i parë është falas.</strong>",
+    "title_accessory": "Tabela e masave për këtë aksesor",
+    "title": "Zgjidhni një madhësi dhe kontrolloni përmasat",
+    "instruction_measure": "Shikoni udhëzimet tona se si të matni veten dhe krahasoni matjet tuaja me këtë tabelë.",
+    "title_mobile": "Krahasoni përmasat e trupit tuaj me këtë tabelë. Vendosni kursorin mbi secilën nga titujt e kolonave më poshtë dhe zbuloni mënyrën më të mirë për të matur trupin tuaj."
+  },
+  "generics": {
+    "disable": "Çaktivizo",
+    "less_than_year": "< 1 vit",
+    "profile_tooltip": "Ju mund të krijoni profile të reja matjeje duke klikuar këtu",
+    "weight": "Pesha",
+    "age": "Mosha",
+    "accessibility": "QASHSUESHMËRIA",
+    "language": "Gjuha",
+    "years": "vite",
+    "female": "Femër",
+    "size_fit": "Masa dhe Përshtatja",
+    "no_name": "Pa emër",
+    "pronoun_female": "Ime",
+    "year": "Viti",
+    "suffix_male": "juaj",
+    "months": "muaj",
+    "size_chart": "Tabela e madhësive",
+    "chart": "Tabela e Madhësive",
+    "closeVfr": "Mbyll Dhomën e Provave Virtuale",
+    "about": "Rreth Sizebay",
+    "see_how_to_measure": "Shikoni si të matni",
+    "kg": "Kilogramë",
+    "assistive_mode": "Mënyra ndihmëse {{status}}",
+    "suffix_female": "juaj",
+    "switcher": {
+      "title_chart": "Matjet:"
+    },
+    "lb": "Pound",
+    "how_to_measure": "Shikoni si të matni",
+    "unavailable": "--",
+    "other_profiles": "Profile të tjera",
+    "privacy": "Privatësia",
+    "ft": "Këmbë",
+    "pronoun_male": "Im",
+    "got_it": "E kuptova",
+    "enable": "Aktivizo",
+    "cm": "Centimetra",
+    "height": "Lartësia",
+    "male_singular": "mashkull",
+    "uninformed": "Nuk informuar",
+    "female_singular": "femë",
+    "profile": {
+      "title": "Profili i përdoruesit"
+    },
+    "male": "Mashkull",
+    "confirm_edit": "OK",
+    "st": "Gurë",
+    "in": "Inç"
+  },
+  "privacy_v2": {
+    "overview": {
+      "text": "<p>Për t’ju ndihmuar të kuptoni më mirë Politikat që rregullojnë përdorimin e zgjidhjeve të zhvilluara nga <strong>SIZEBAY</strong>, kemi përgatitur këtë përmbledhje të shkurtër për ju. Ky përmbledhje nuk zëvendëson përmbajtjen e plotë të Politikave, ndaj ju rekomandojmë që pas kësaj të lexoni me kujdes secilin dokument.</p><p><strong>TERMAT DHE KUSHTET E PËRDORIMIT</strong> të <strong>SIZEBAY</strong> kanë për qëllim të rregullojnë: (i) përdorimin e shërbimeve të ofruara nga <strong>SIZEBAY</strong>, përmes platformës së e-commerce të <a href={{ pageTenant }} target=_blank>{{ tenantName }} ({{ pageTenant }})</a>, dhe gjithashtu (ii) aksesin dhe përmbajtjen që bëhet e disponueshme në faqen e internetit të <strong>SIZEBAY</strong>, (iii) detyrimet e përdoruesve, vizitorëve dhe klientëve të platformës dhe faqes së internetit gjatë përdorimit të aplikacionit ose gjatë aksesit në faqen e <strong>SIZEBAY</strong>, (iv) përgjegjësitë e palëve të përfshira.</p>{{ pagePrivacyTenant }}<p><strong>POLITIKA E PRIVATËSISË</strong> synon të sqarojë se si <strong>SIZEBAY</strong> përpunon të dhënat gjatë përdorimit dhe aksesit të aplikacionit dhe faqes së saj të internetit, të drejtat e mbajtësve gjithashtu sqarohen dhe si mund t’i ushtrojnë ato me <strong>SIZEBAY</strong>.</p>",
+      "title": "Përmbledhje"
+    },
+    "clear_data": {
+      "text": "Pastro të gjitha të dhënat e shfletimit, cache dhe cookies të ruajtura nga Sizebay",
+      "button": {
+        "initial": "fshi cookies"
+      }
+    },
+    "person": {
+      "first": {
+        "name": "Marcelo Bastos",
+        "info": "<li>Bashkimi Evropian</li> <li>privacy@sizebay.com</li>"
+      },
+      "second": {
+        "name": "Janderson Roberto Araujo",
+        "info": "<li>Vendndodhje të tjera</li> <li>privacy@sizebay.com</li>"
+      }
+    },
+    "services": {
+      "title": "Si i ofron SIZEBAY shërbimet e saj?",
+      "text": "<span><img src=https://static.sizebay.technology/assets/icons/computer-face.svg /><p> Shërbimet <strong>SIZEBAY</strong> janë të disponueshme në platformën e tregtisë elektronike në formën e softuerit si shërbim (SaaS), që do të thotë se <strong>SIZEBAY</strong> i jep tregtisë elektronike licencën për të përdorur softuerin.</p></span> <div><img src=https://static.sizebay.technology/assets/icons/computer-face.svg /></div>"
+    },
+    "contact": {
+      "text": "<p>Nëse keni ndonjë pyetje rreth Politikave të <strong>SIZEBAY</strong> ose si mund të ushtroni të drejtat tuaja si subjekt i të dhënave, ju lutemi kontaktoni Zyrtarin për Mbrojtjen e të Dhënave (DPO) të <strong>SIZEBAY</strong>:</p>",
+      "title": "Në rast dyshimesh, si të kontaktoni?"
+    },
+    "data_collected": {
+      "title": "Cilat të dhëna mblidhen nga SIZEBAY?",
+      "text": "<span><img src=https://static.sizebay.technology/assets/icons/cookies.svg /><p> Për të ofruar shërbimet e saj, <strong>SIZEBAY</strong> mund të mbledhë të dhëna profili, siç janë pseudonimi (opsionale), mosha, gjinia, gjatësia, pesha, profili anatomik dhe matjet trupore. Përveç kësaj, mund të mblidhen të dhëna të regjistrit të aksesit dhe cookies, me qëllim përmirësimin e përvojës së përdoruesit dhe lehtësimin e përdorimit të aplikacionit, pa pasur nevojë të jepen përsëri të dhëna që janë dhënë tashmë nga përdoruesi në një blerje ose analizë produkti të ardhshme.</p></span><span><img src=https://static.sizebay.technology/assets/icons/bag.svg /><p> <strong>SIZEBAY</strong> mund gjithashtu të mbledhë të dhëna nga porosia e blerjes e bërë në e-commerce, me qëllim kryerjen e analizave midis madhësisë së rekomanduar dhe asaj që është blerë realisht, për të përmirësuar shërbimet e rekomandimit të madhësive për veshje dhe këpucë.</p></span><span><img src=https://static.sizebay.technology/assets/icons/anonymous-person.svg /><p> Sqarojmë se aplikacioni <strong>SIZEBAY</strong> kujdeset për privatësinë e përdoruesve të saj, prandaj, shërbimet janë zhvilluar në mënyrë të tillë që mbledhja e të dhënave të kryhet pa qenë e mundur të identifikohen të dhënat e mbajtësve.</p></span><div><img src=https://static.sizebay.technology/assets/icons/cookies.svg /> <img src=https://static.sizebay.technology/assets/icons/bag.svg /> <img src=https://static.sizebay.technology/assets/icons/anonymous-person.svg /></div>"
+    },
+    "how_it_works": {
+      "text": "<span><img src=https://static.sizebay.technology/assets/icons/mannequin.svg /><p> Për të përdorur shërbimet, nuk është e nevojshme që përdoruesi të regjistrohet në platformën <strong>SIZEBAY</strong>. Qasja te tabela e përmasave do të jetë gjithmonë e disponueshme. Për të përdorur Dhomën Virtuale të Provës, përdoruesi duhet të plotësojë disa të dhëna bazë në mënyrë që aplikacioni të rekomandojë madhësinë e veshjeve dhe këpucëve.</p></span><span><img src=https://static.sizebay.technology/assets/icons/anonymous.svg /><p> Krijimi i një profili në aplikacionin <strong>SIZEBAY</strong> nuk kërkon nga përdoruesi të përdorë emrin ose mbiemrin tuaj, dhe madje mund të plotësojë me të dhëna fiktive, nëse jeni të interesuar të ruani privatësinë tuaj edhe më shumë.</p></span><span><img src=https://static.sizebay.technology/assets/icons/persons.svg /><p> Të miturit nuk mund të përdorin aplikacionin, përveç nëse janë të përfaqësuar dhe/ose të asistuar nga prindërit ose kujdestarët e tyre.</p></span><div><img src=https://static.sizebay.technology/assets/icons/mannequin.svg /><img src=https://static.sizebay.technology/assets/icons/anonymous.svg /><img src=https://static.sizebay.technology/assets/icons/persons.svg /></div>",
+      "title": "Si funksionon aksesi në shërbimet Dhoma e Provës Virtuale dhe Tavolina Virtuale?"
+    },
+    "share_data": {
+      "text": "<span><img src=https://static.sizebay.technology/assets/icons/share.svg /><p> Shkëmbimi i të dhënave mund të kryhet gjithmonë me qëllim të ofrimit të një eksperience më të mirë të blerjes online ose për të mundësuar funksionimin e aplikacionit, pra, mund të kryhet me: klientët dhe furnizuesit.</p></span><div><img src=https://static.sizebay.technology/assets/icons/share.svg /></div>",
+      "title": "Me kë mund të ndajë të dhënat SIZEBAY?"
+    },
+    "actions": {
+      "terms": {
+        "content": "<li><a href=https://sizebay.com/en/legal/terms-and-conditions/ target=_blank>Kushtet e përdorimit</a></li><li><a href=https://sizebay.com/en/legal/privacy-policy/ target=_blank>Politika e privatësisë</a></li><li><a href=https://sizebay.com/en/legal/cookies-policy/ target=_blank>Politika e cookies</a></li>",
+        "conditions-use": "Kushtet e përdorimit",
+        "privacy": "Politika e Privatësisë",
+        "cookies": "Politika e cookies",
+        "title": "Kushtet"
+      },
+      "statements": {
+        "gdpr": "Përputhshmëria me GDPR",
+        "title": "deklaratat",
+        "lgpd": "Përputhshmëria me LGPD",
+        "content": "<li><a href=https://sizebay.com/en/legal/gdpr target=_blank >Përputhshmëria me GDPR</a></li><li><a href=https://sizebay.com/en/legal/lgpd/ target=_blank >Përputhshmëria me LGPD</a></li><li><a href=https://sizebay.com/en/legal/ccpa/ target=_blank >Përputhshmëria me CCPA</a></li>",
+        "pipl": "Përputhshmëria me PIPL",
+        "ccpa": "Përputhshmëria me CCPA"
+      },
+      "title": "Qasuni në faqet tona të kushteve",
+      "redirect_privacy": {
+        "text": "Kliko këtu për t'ju ridrejtuar te faqja e Privatësisë së {{ tenantName }}"
+      }
+    },
+    "how_data_is_collected": {
+      "text": "<span><img src=https://static.sizebay.technology/assets/icons/computer-hanger.svg /><p> Mbledhja e të dhënave bëhet kur përdoruesi jep informacion gjatë përdorimit të shërbimeve Virtua Fitter dhe Measurement Table, ose përmes cookies, kur përdoruesi hyn në aplikacionin ose faqen e internetit <strong>SIZEBAY</strong>. gjithashtu të dhëna tashmë të dhëna nga përdoruesi në një blerje apo analizë produkti të ardhshme.</p></span><div><img src=https://static.sizebay.technology/assets/icons/computer-hanger.svg /></div>",
+      "title": "Si i mbledh të dhënat SIZEBAY?"
+    },
+    "users_obligations": {
+      "title": "Cilat janë detyrimet e përdoruesit?",
+      "text": "<span><img src=https://static.sizebay.technology/assets/icons/obligations.svg /><p> Përdoruesit e aplikacionit angazhohen të përdorin shërbimet e <strong>SIZEBAY</strong> gjithmonë duke respektuar dhe zbatuar Politikat, si edhe legjislacionin në fuqi, zakonet, rendin publik, si dhe kërkesat e detyrueshme të kërkuara për përdorimin dhe pranimin e përdorimit të platformës.</p></span><div><img src=https://static.sizebay.technology/assets/icons/obligations.svg /></div>"
+    },
+    "data_protection": {
+      "text": "<span><img src=https://static.sizebay.technology/assets/icons/security.svg /><p> <strong>SIZEBAY</strong> e konsideron fshehtësinë dhe sigurinë e informacionit të klientëve, përdoruesve dhe vizitorëve të saj shumë të rëndësishme. Për këtë arsye, përdor teknologjinë e Enkriptimit dhe Firewall-it dhe do të bëjë gjithçka që është në fuqinë e saj për të garantuar mbrojtjen e të dhënave dhe informacionit tuaj.</p></span><span><img src=https://static.sizebay.technology/assets/icons/http.svg /><p> Ju rekomandojmë që periodikisht të pastroni cookies e ruajtura në shfletuesin tuaj, në mënyrë që të parandalohet që informacioni i mbledhur të eliminohet nga baza e të dhënave e <strong>SIZEBAY</strong>, si dhe nga faqet e tjera të aksesuar.</p></span><div><img src=https://static.sizebay.technology/assets/icons/security.svg /> <img src=https://static.sizebay.technology/assets/icons/http.svg /></div>",
+      "title": "Si e mbron SIZEBAY të dhënat tuaja?"
+    }
+  },
+  "garment_measures_info": {
+    "shaft_height": "Matni nga baza e thembrës deri në majë të boshtit të këpucës",
+    "shoulder_length": "Gjerësia nga një qepje mëngësh te tjetra, në pjesën e pasme të veshjes.",
+    "full_body_length": "Matni nga qepja e sipërme deri te fundi i poshtëm i një veshjeje të plotë trupore.",
+    "hem": "Gjerësia e pjesës së poshtme.",
+    "back_length": "Matni nga jaka deri te fundi i pjesës së sipërme, nga pjesa e pasme.",
+    "lower_waist_width": "Gjerësia e rripit të belit të veshjes me bel të ulët",
+    "hip_circumference": "Gjerësia e veshjes, rreth 20 cm poshtë rripit të belit, shumëzuar me dy.",
+    "palm_length": "Matni nga kyçi i dorës deri te maja e gishtit të mesit.",
+    "calf_circumference": "Matja rreth pjesës së sipërme të boshtit të çizmes, zakonisht në pikën më të gjerë të pulpës së këmbës.",
+    "head_circumference": "Matni përreth pjesës së brendshme të kapelës ku pushon koka.",
+    "sleeve": "Masa nga brendaështi ku fillon mënga deri në fund të manshetës.",
+    "waist_width": "Gjerësia e pjesës më të ngushtë të bluzës, ndërmjet sqetullave dhe fundit.",
+    "thigh_width": "Gjerësia e pjesës më të gjerë të kofshës",
+    "waistband_circumference": "Matja e hapjes së sipërme të veshjes.",
+    "circumference": "Matni përreth një pjese, zakonisht duke shumëzuar gjerësinë me 2.",
+    "lower_waist_circumference": "Gjerësia e veshjes, pak poshtë belit natyral, shumëzuar me dy.",
+    "high_waist_width": "Gjerësia e rripit të belit të veshjes me bel të lartë",
+    "chest_circumference": "Matja e gjerësisë së pjesës së sipërme të veshjes, nga njëra anë në tjetrën, menjëherë poshtë sqetullës, shumëzuar me dy.",
+    "waist_circumference": "Gjerësia e pjesës më të ngushtë të veshjes shumëzuar me dy.",
+    "front_length": "Matni nga jaka deri te fundi i pjesës së sipërme, nga përpara.",
+    "lower_length": "Matni nga rripi i belit deri te fundi i veshjes, nga ana.",
+    "wrist_circumference": "Matja e perimetrit të hapjes së mëngës ku ajo përshtatet me kyçin e dorës.",
+    "heel_height": "Matni nga baza e takës deri te pika më e lartë.",
+    "wrist_width": "Gjerësia e pjesës te doreza.",
+    "hook": "Matni nga maja e brezit deri te qepja e ijës.",
+    "thigh_circumference": "Matja e pjesës më të gjerë të kofshës së veshjes, pak poshtë pjesës së brendshme të këmbës.",
+    "platform_height": "Matni nga baza e pjesës së përparme të këpucës deri në majën e platformës.",
+    "biceps": "Gjerësia e mëngës, afërsisht 2.5 cm poshtë sqetullës.",
+    "insole_width": "Matni pjesën më të gjerë të shollës së brendshme.",
+    "brim": "Matni nga baza deri në majën e jastëkut të kapelës.",
+    "high_waist_circumference": "Matni rreth brezit të veshjes me bel të lartë.",
+    "hip_width": "Gjerësia e pjesës, 20 cm poshtë rripit të belit.",
+    "length": "Matni nga qepja e sipërme deri te fundi i pjesës.",
+    "chest_width": "Matni gjerësinë e pjesës së sipërme, nga njëra anë në tjetrën, pak poshtë sqetullave.",
+    "calf_width": "Matja e gjerësisë së pjesës së këpucës në lartësinë e pulpës.",
+    "collar": "Gjerësia e jakës së bluzës, matur rreth bazës së qafës.",
+    "waistband_width": "Gjerësia e brezit të pjesës së poshtme.",
+    "back_hook": "Matni nga brezi deri te mbështjellja e këmbëve, në pjesën e pasme të veshjes.",
+    "insole_length": "Matni nga maja e thembrës deri te maja e gishtit të shputës së brendshme.",
+    "under_bust": "Matja e gjerësisë së pjesës së sipërme të veshjes, nga njëra anë në tjetrën, menjëherë poshtë gjoksit, shumëzuar me dy.",
+    "inside_leg": "Matni nga qepja e brendshme e këmbës deri te të fundi i pantallonave"
+  },
+  "error": {
+    "close": "Dil nga dhoma e provës",
+    "title": "Ups, diçka shkoi keq!",
+    "options": "Mund të provoni përsëri duke rifilluar profilin ose të mbyllni dhe të provoni më vonë.",
+    "restart": "Rinis profilin",
+    "description": "Mos u shqetësoni, ne tashmë po hetojmë çfarë ndodhi për të parandaluar që të ndodhë sërish."
+  },
+  "recommendation": {
+    "3d_feel": {
+      "lanes": {
+        "large": "shumë i lirshëm",
+        "ideal": "ideale",
+        "slightly_loose": "pak i lirshëm",
+        "loose": "lirshëm",
+        "slightly_fit": "pak i ngushtë",
+        "tight": "shumë të ngushta",
+        "fit": "i ngushtë"
+      },
+      "title_suggested": "Opsioni më i mirë"
+    },
+    "lanes": {
+      "tight": "NGJITUR",
+      "ideal": "IDEALE",
+      "fit": "NGUSHTË",
+      "looser": "MË I DOBËT",
+      "large": "E GJERË",
+      "loose": "E gjerë",
+      "tighter": "MË NGUSHTË"
+    },
+    "title_not_suggested": "nuk rekomandohet",
+    "measurements": {
+      "title": "Matjet",
+      "conversion": {
+        "title": "Konvertimi i Madhësisë"
+      }
+    },
+    "centered_mode": {
+      "controls": {
+        "appearance": "Pamja",
+        "comfort": "Komoditet"
+      },
+      "comfort_map": {
+        "header": "Ngjyrat në imazhin 3D tregojnë sa i ngushtë ose i lirë do të jetë veshja në trupin tuaj"
+      },
+      "tag_info": "Simulimi 3D i trupit përfaqëson matjet tuaja individuale të trupit dhe përshtatjen reale të produktit.",
+      "measure_name": "në {{measureName}} tuaj"
+    },
+    "title_suggested": "është zgjedhja më e mirë",
+    "height_warning": {
+      "threshold": {
+        "long": "gjatë",
+        "short": "i shkurtër"
+      },
+      "message": "shumë {{threshold}} tek ata që janë {{height}}"
+    },
+    "shoe": {
+      "insoleLength": "gjatësi",
+      "insoleWidth": "gjerësi"
+    },
+    "subtitle": "Shikoni nivelet e rehatisë më poshtë",
+    "subtitle_shoe": "Bazuar në madhësinë tuaj {{brandName}} {{size}}",
+    "title_also_fits": "përshtatet gjithashtu",
+    "carousel_also_try": "Provoni gjithashtu madhësitë:"
+  },
+  "product_comparison": {
+    "elements": {
+      "edit": "Redakto",
+      "foot_format": "Forma e këmbës",
+      "category": "Kategori",
+      "brand": "Markë",
+      "size": "Madhësia"
+    },
+    "title": "Krahasimi i produkteve",
+    "subtitle": "Ky është informacioni që përdoret për rekomandimin e madhësisë."
+  },
+  "warnings": {
+    "age_group": {
+      "age_group": "Produkti {{ageGroup}}",
+      "limit_reached": "Numri i profileve ka arritur kufirin e lejuar. Fshini një profil për të shtuar një të ri.",
+      "subtitle": "Gama e moshës së produktit nuk përputhet me moshën e profilit {{profileName}}. Zgjidhni ose shtoni një profil për të vazhduar.",
+      "prompt_message": "Dëshironi të provoni edhe rroba nga seksioni ({{ ageGroup }})?"
+    },
+    "we_need_more_measures": {
+      "subtitle": "Nuk arritëm të llogarisim matjet për ju. Ju lutemi rregulloni matjet më poshtë ose kthehuni për të rishikuar të dhënat e informuara.",
+      "title": "Shkruani matjet tuaja"
+    },
+    "unmatched_gender": {
+      "choose_a_profile": "Zgjidh profilin e dëshiruar",
+      "select_profile": "Jo, zgjidh një profil tjetër",
+      "tooltip": "Ky profil nuk është i përshtatshëm për llojin e produktit të zgjedhur",
+      "title": "Dëshiron gjithashtu të provosh rroba nga seksioni {{gender}}?",
+      "create_profile": "Jo, krijo një profil tjetër"
+    }
+  },
+  "brands_list": {
+    "search_question": "Cilën markë zakonisht vishni?",
+    "not_found": {
+      "title": "Nuk mundëm të gjejmë një markë me këtë emër",
+      "subtitle": "Provoni të kërkoni përsëri nëse duhet të korrigjoni ndonjë gabim shtypi"
+    },
+    "subtitle": "Pas disa pyetjeve, do t'ju ndihmojmë të zgjidhni madhësinë më të mirë të këpucëve.",
+    "title": "Dhoma Virtuale e Provës",
+    "search_placeholder": "Shkruani dhe kërkoni markën tuaj këtu",
+    "title_restricted": "A i vishni këpucët tona?"
+  },
+  "age_group": {
+    "adult": "I rritur",
+    "kids": "Fëmijë"
+  },
+  "a11y": {
+    "Chart": {
+      "vfr_button": "Shtypni tastin hapësirë për të shkuar në dhomën virtuale të provës",
+      "step_blocks": {
+        "table": {
+          "measure_description": "Kjo është madhësia {{size}}, në {{measureName}} duhet të matet"
+        },
+        "switcher": {
+          "instruction_press_space": "Shtypni tastin hapësirë për të ndryshuar vlerat",
+          "option": "Vlera juaj aktuale është {{value}}",
+          "imperial": "Masa në inç",
+          "group": "Njësia e matjes",
+          "group_age": "Njësia e moshës",
+          "group_weight": "Njësia e peshës",
+          "group_height": "Njësia e lartësisë"
+        },
+        "size_system": {
+          "instruction": "Po shikoni konvertimet për madhësinë {{size}} tani.",
+          "conversion": "Në rajonin {{region}}, masa {{size}} korrespondon me {{convertedSize}}"
+        }
+      },
+      "greeting": "Kjo është tabela e përmasave",
+      "size_system": {
+        "instruction": "Sistemi juaj aktual i madhësive është {{sizeSystem}}. Shtypni tastin hapësirë për të zgjedhur një mundësi tjetër."
+      },
+      "instruction": "Këtu mund të krahasoni matjet tuaja me ato të listuara në tabelën tonë",
+      "drawer": {
+        "close_group_handle": "Shtypni tastin e hapësirës për të mbyllur grupin",
+        "measurement_tape_handle": "Metër matëse. Shtypni tastin hapësirë për të përdorur metrin matës",
+        "measurement_tape_header": "Metër",
+        "measurement_tape_print_button": "Shtypni tastin hapësirë për të hapur metrën matëse"
+      }
+    },
+    "shoe": {
+      "Brands": {
+        "highlighted": {
+          "edit_negative": "Shtypni tastin hapësirë nëse nuk vishni asnjë nga këto marka",
+          "edit_action": "Shtypni tastin hapësirë për të vazhduar me markën e zgjedhur",
+          "instruction": "Shtypni tastin hapësirë për të vazhduar me {{brandName}}"
+        },
+        "restricted": {
+          "greeting": "Mirësevini në dhomën e provës për markat e kufizuara të këpucëve. Zgjidhni një nga markat e këpucëve që tashmë i vishni"
+        }
+      },
+      "FootSize": {
+        "instruction": "Shtypni tastierën hapësirë për të zgjedhur sistemin e madhësisë {{ sizeSystem }}"
+      },
+      "EditData": {
+        "greeting": "Këtu mund të bëni ndryshime në informacionin e këmbës dhe këpucës që na keni dërguar"
+      },
+      "FootFormat": {
+        "instruction": "Zgjidh një formë të këmbës.",
+        "edit_action": "Shtypni tastierën hapësirë për të zgjedhur {{ shoeFormat }}"
+      }
+    },
+    "clothes": {
+      "Welcome": {
+        "step_blocks": {
+          "gender": {
+            "question": "Gjinia juaj aktuale është {{gender}} . Shtyp hapësirën për të kaluar midis gjinive"
+          },
+          "age": {
+            "tooltip": "Shtypni tastin hapësirë për të lexuar më shumë informacione rreth mënyrës si mosha ndikon në rekomandim",
+            "question": "Shkruani moshën tuaj këtu."
+          },
+          "height": {
+            "question": "Shkruani gjatësinë tuaj në {{measurementSystem}} këtu."
+          },
+          "weight": {
+            "question": "Shkruani peshën tuaj në {{measurementSystem}} këtu."
+          }
+        }
+      },
+      "ProfilesMenu": {
+        "blocks": {
+          "greeting": "Këto janë të gjitha profilet tuaja në dhomën virtuale të provës",
+          "edit": {
+            "add_profile": "Shtypni tastin e hapësirës ose enter për të shtuar një profil të ri dhe për të marrë një rekomandim tjetër",
+            "profile_name": "Shtypni enter për të ndryshuar emrin e profilit tuaj",
+            "profile_box": "Ky është profili juaj {{profileName}}. Mund të zgjidhni të ndryshoni matjet ose të filloni nga e para për të plotësuar informacionin tuaj sërish."
+          }
+        },
+        "chip": {
+          "message": "Shtypni shiritin e hapësirës për të parë më shumë detaje të profilit tuaj {{profileName}}"
+        }
+      },
+      "Recommendation": {
+        "lane": "Madhësia {{ size }} është {{ label }} në {{ measureName }} ",
+        "carousel_instruction": "Gjeni më shumë opsione madhësie këtu",
+        "mannequin": "Manekin që përfaqëson formën e trupit tuaj"
+      },
+      "measures": {
+        "edit": "Shtyp tastet shigjetë për të rritur ose zvogëluar masën {{measureName}}",
+        "read": "Masa e {{measureName}} është {{measureValue}} në {{measureSystem}}"
+      },
+      "BodyAdjustment": {
+        "increase": "Rrit {{measureName}}",
+        "skin_tone": "Ngjyra e lëkurës {{index}} nga {{total}}",
+        "mannequin": "Manekin që përfaqëson formën e trupit tuaj",
+        "decrease": "Ul {{measureName}}",
+        "skin_tones_group": "Zgjidh tonin e lëkurës së modelit"
+      },
+      "product_image": "Imazhi i Produktit"
+    },
+    "generics": {
+      "welcome": "Mirë se vini në dhomën e provës virtuale",
+      "carousel": {
+        "next": "Shiko opsionin tjetër",
+        "previous": "Shiko opsionin e mëparshëm"
+      },
+      "menu": "Hap menunë e opsioneve",
+      "toggle_section": "Zgjero ose mbyll seksionin",
+      "measure_instruction_image": "Ilustrim që tregon si të merret matja",
+      "product_observation": "Vëzhgime për produktin",
+      "measurement_tape_image": "Ilustrim i një metri matës",
+      "close_chart": "Mbylle tabelën e matjeve"
+    }
+  },
+  "welcome": {
+    "age_disclaimer": "Forma e trupit ndryshon me kalimin e viteve dhe kjo ndikon në llogaritjen tonë.",
+    "gender_f_kids": "Vajzë",
+    "title": "Dhoma Virtuale e Provës",
+    "gender_m_kids": "Djalë",
+    "foot_measurement_known": "E di tashmë matjen e këmbës sime",
+    "gender_m": "Mashkull",
+    "shoe_measure": "Gjatësia e këmbës",
+    "gender_f": "Femër",
+    "gender_u": "Uniseks",
+    "subtitle": "Plotësoni detajet për të provuar këtë produkt",
+    "privacy_disclaimer": "Duke klikuar në \"Vazhdo\", ju kuptoni se Sizebay do të përdorë të dhënat tuaja për rekomandimin tuaj të madhësisë. Mësoni më shumë në <policy>Politika e Privatësisë</policy> e Sizebay."
+  },
+  "edit_measures": {
+    "view_less": "Shiko më pak matje",
+    "view_all": "Shiko më shumë matje"
+  },
+  "drawers": {
+    "manage": {
+      "actions": {
+        "select": "Zgjidh",
+        "delete": "Fshij"
+      },
+      "active_profile": {
+        "details_shoe": "Masa {{brandName}} {{size}}",
+        "no_name": "Shkruani emrin",
+        "delete": "Fshij Profilin"
+      },
+      "new_profile": {
+        "input_example": "Shembull: John Smith",
+        "title": "Shto profil",
+        "subtitle": "Shkruani një emër për këtë profil"
+      }
+    },
+    "knobs": {
+      "kids_shoes_tips": "Këshilla për madhësinë",
+      "garment_info": "Përmasat e veshjes",
+      "size_content": "Udhëzuesi i Stilit",
+      "measurement_tape": "Metër matëse",
+      "product_info": "Matjet e trupit",
+      "size_hint_promo": "Plotësoni promovimin",
+      "size_hint": "Sugjerim",
+      "sizes_conversions": "Konvertimet e Madhësive"
+    },
+    "kids_shoes_title": "Këshilla dhe udhëzime për këmbët dhe këpucët e fëmijëve",
+    "kids_shoes_button": "E kuptova",
+    "kids_shoes_message": "Këmbët e fëmijëve rriten për gjysmë numri çdo 2 deri në 4 muaj. Për shkak të këtij rritje të shpejtë, ju këshillojmë të zgjidhni madhësi pak më të lirshme për fëmijën që këpucët të zgjasin më shumë dhe të mos i shtrëngojnë këmbët e tyre që zhvillohen shpejt."
+  },
+  "landscape_vertical_subtitle": "Vendoseni pajisjen tuaj në këmbë për të filluar përdorimin",
+  "coppa_gate": {
+    "close": "Jo, jam nën 13 vjeç",
+    "confirm": "Po, unë jam kujdestari",
+    "prompt_title_months": "A jeni prindi ose kujdestari i fëmijës që është {{ months }} muajsh?",
+    "message": "Mund të vazhdoni të provoni këtë produkt nëse jeni një i rritur që keni krijuar këtë profil për të provuar një produkt për fëmijën tuaj.",
+    "prompt_title_years": "A jeni prindi ose kujdestari i fëmijës që është {{ years }} vjeç?",
+    "title": "Verifikimi i moshës"
+  },
+  "fetching": {
+    "subtitle": "Po llogarisim përmasat për të gjeneruar rekomandimin ideal të madhësisë",
+    "title": "Gati sa nuk u bë!",
+    "shoe": {
+      "success": "Llogaritja u përfundua!",
+      "calculating": "Duke llogaritur matjet tuaja",
+      "analyzing": "Duke analizuar përgjigjet tuaja"
+    }
+  },
+  "landscape_subtitle": "Mbani telefonin horizontalisht për të filluar",
+  "measurement_tape": {
+    "link_download": {
+      "in": "//static.sizebay.technology/assets/measurement_tape/measurement_tape_in_sq.pdf",
+      "cm": "//static.sizebay.technology/assets/measurement_tape/measurement_tape_cm_sq.pdf"
+    },
+    "title": "Metër",
+    "message": "Printoni, prisni dhe montoni këtë metrike për të kontrolluar matjet tuaja.",
+    "print": "Printo",
+    "print_mobile": "Shtyp metrën e matjes",
+    "download": {
+      "file": {
+        "title": "Udhëzime për printimin dhe vendosjen e shiritit të matjes",
+        "fold-and-rotate": "palo dhe rrotullo",
+        "how-to-do": "Printo:\nPara se të printoni, sigurohuni që opsioni “fit to page” në dritaren e dialogut të printimit të jetë i çaktivizuar që printeri të mos zvogëlojë ose rrisë përmasat e shiritit.\n\nPrit:\nDuke përdorur gërshërë ose një stilolaps, priteni të gjitha vijat e zeza të vazhdueshme të shënuara me \"gërshërë\" për të krijuar segmentet e shiritit.\n\nMontim:\nPërdredhni dhe kthejini skajet (siç tregohet në printim) duke bashkuar vijat e ndërprera derisa të formohet një shirit i vetëm.\n\nFiksoni palosjet:\nPas montimit, fiksoni palosjet e shiritit duke përdorur ngjitës, shirit ngjitës ose kapëse letrash."
+      }
+    }
+  },
+  "foot_size": {
+    "select_region": "Zgjidhni një rajon:",
+    "not_selected": "Sigurohuni që të zgjidhni një madhësi për të vazhduar",
+    "title": "Cila është madhësia e këpucëve tuaja?",
+    "pattern": "Sistemi {{region}}",
+    "subtitle": "Zgjidhni madhësinë tuaj në"
+  },
+  "child_name": {
+    "name": "Emri",
+    "title": "A do të na tregoni emrin e fëmijës suaj?",
+    "subtitle": "Kjo na ndihmon të krijojmë një profil për Dhomën e Provës"
+  },
+  "size_hint": {
+    "title": "Ne kemi zgjedhur disa produkte që përshtaten edhe për ju",
+    "discount-original-price": "Çmimi i rregullt: <span class='size-hint__discount-original-price discount-description-price'>{{ price }}</span> <span class='size-hint__discount-percentage'>-{{discount }}%</span>",
+    "discount-lowest-price": "Çmimi më i ulët nga 30 ditët para uljes: <span class='size-hint__discount-lowest-price discount-description-price'>{{ price }}</span> <span class='size-hint__discount-percentage'>-{{ discount }}%</span>",
+    "title_promo": "Përfundo promovimin",
+    "try_now": "Provo tani"
+  },
+  "size_tailor": {
+    "action_button": "Ne e personalizojmë për ju",
+    "title": "Produkt i Personalizuar",
+    "description": "Konfirmoni përmasat e trupit tuaj që të mund të zhvillojmë produktin tuaj të personalizuar."
+  },
+  "miscellaneous": {
+    "hannaLinks": {
+      "recommendation": "Kthehu te rezultatet e mia",
+      "welcome": "Kthehu mbrapa"
+    }
+  },
+  "measure_shape": {
+    "shape_bigger": "Më i madh",
+    "shape_smaller": "Më i vogël",
+    "skin_types": {
+      "toggle": "Ndrysho ngjyrën e lëkurës"
+    },
+    "subtitle": "Kjo është forma e përafërt e trupit që gjenerojmë nga matjet tuaja. Rregulloni vetëm nëse është e nevojshme.",
+    "measure_range": {
+      "1": "Më i vogël",
+      "2": "Më i vogël",
+      "3": "Mesatare",
+      "4": "Më i madh",
+      "5": "Shumë më i madh"
+    },
+    "shape_regular": "I rregullt",
+    "title": "Rregullo formën e trupit"
+  },
+  "calculating": {
+    "subtitle": "Kontrolloni matjet dhe rregulloni nëse është e nevojshme",
+    "circle_title_loading": "Duke ngarkuar...",
+    "circle_title_completed": "Gati!",
+    "title": "Përfundoi llogaritja!"
+  },
+  "brands_grid": {
+    "subtitle": "Cilën markë vesh zakonisht?",
+    "unique_brand": "A i vishni tashmë këpucët {{ brandName }}?",
+    "search_other_brands": "Kërko për një markë tjetër"
+  },
+  "modals": {
+    "remove_profile": {
+      "title_alt": "Jeni i sigurt që doni ta fshini këtë profil?",
+      "title": "Fshini profilin {{profileName}}?",
+      "action": "Hiq profilin",
+      "confirm": "Fshi profilin"
+    }
+  },
+  "no_recommendation": {
+    "expected_size": "Madhësia e rekomanduar është {{recommendedSize}}.",
+    "title_shoe": "Për fat të keq aktualisht ky model dhe kjo madhësi nuk janë në dispozicion në dyqanin tonë.",
+    "based_on": "Ju mund të redaktoni informacionin tuaj për të provuar sërish",
+    "calculate_again": "Rillogarit",
+    "title": "Masa juaj nuk është e disponueshme tani",
+    "subtitle": "Nuk mundëm të gjejmë një madhësi për matjet më poshtë. Rregulloni nëse është e nevojshme."
+  },
+  "accessory": {
+    "welcome": {
+      "subtitle": "Për të provuar këtë produkt, ndiqni udhëzimet për të marrë matjet tuaja dhe informoni numrin përkatës",
+      "shoe": {
+        "subtitle": "Zgjidh matjen e këmbës më poshtë, duke ndjekur udhëzimet tona se si të matësh veten"
+      }
+    },
+    "bike": {
+      "recommendation": {
+        "title_suggested": "Madhësia e biçikletës që rekomandojmë është më e mira për performancën dhe qëndrimin tuaj. As shumë e madhe as shumë e vogël, do të mund të bëni biçikletë rehatshëm.",
+        "subtitle": "bazuar në gjatësinë tuaj",
+        "title_also_fits": "Madhësia e biçikletës që rekomandojmë është më e mira për performancën dhe qëndrimin tuaj. As shumë e lartë dhe as shumë e shkurtër, do të mund të ngisni biçikletën rehat.",
+        "title_not_suggested": "Madhësia e biçikletës që rekomandojmë është më e mira për performancën dhe qëndrimin tuaj. As shumë e lartë dhe as shumë e ulët, do të mund të ngisni biçikletën në mënyrë komode."
+      }
+    },
+    "shoe_size": {
+      "subtitle": "Për të provuar këtë produkt, zgjidhni një madhësi sipas gjatësisë së këmbës suaj"
+    }
+  },
+  "foot_format": {
+    "formats": {
+      "0": {
+        "description": "Këmbët e ngushta priren të kenë më shumë hapësirë në anët e këpucëve.",
+        "title": "I ngushtë"
+      },
+      "1": {
+        "title": "Mesatare",
+        "description": "Këmbët mesatare zakonisht përshtaten mirë në shumicën e këpucëve"
+      },
+      "2": {
+        "title": "I gjerë",
+        "description": "Këmbët e gjera përputhen me gjatësinë e këpucës, por ndihen të ngushta anash."
+      }
+    },
+    "subtitle": "Zgjidhni sa e gjerë është këmba juaj për të përmirësuar përshtatjen tuaj.",
+    "title": "Forma e këmbës"
+  },
+  "landscape_warning": {
+    "title": "Dhoma Virtuale e Provës"
+  },
+  "my_measures": {
+    "title": "Matjet e mia",
+    "subtitle": "Rregulloni matjet sipas nevojës"
+  },
+  "subcategory": {
+    "subtitle": "Zgjidh llojin e këpucës <strong>{{brandName}}</strong> që zakonisht vesh",
+    "title": "Çfarë lloji të {{categoryName}} veshni?"
+  },
+  "model": {
+    "title": "Çfarë lloji të {{composedName}} vesh?",
+    "subtitle": "Zgjidh modelin e këpucës <strong>{{brandName}}</strong> që zakonisht mban"
+  },
+  "landscape_horizontal_subtitle": "Vendoseni pajisjen tuaj horizontalisht për të filluar përdorimin",
+  "category": {
+    "subtitle": "Zgjidhni një lloj nga lista më poshtë që i ngjan më shumë këpucës suaj <strong>{{brandName}}</strong>",
+    "title": "Cili është lloji i këpucës suaj?"
+  },
+  "header": {
+    "title": "Gjetësi i Madhësisë"
+  }
+}

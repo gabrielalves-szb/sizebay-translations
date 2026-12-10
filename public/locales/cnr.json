@@ -1,0 +1,995 @@
+{
+  "shoe_size": {
+    "fit_loose": "Široko",
+    "shoe_accessory": {
+      "no_recommendation": {
+        "subtitle": "Ne možemo pronaći odgovarajuću veličinu za mjere navedene ispod. Prilagodite ih ako je potrebno.",
+        "title": "Nijesmo pronašli nijednu veličinu"
+      },
+      "all_measures": {
+        "measurements_guide": "Vodič za mjere [PDF]",
+        "title": "Koja je veličina vaših stopala"
+      },
+      "info_drawer_subtitle": "Da bismo pronašli vašu idealnu veličinu obuće, zašto nam ne biste rekli nešto više o sebi?"
+    },
+    "recommendation": "Na osnovu vaših podataka, ovo je mjera vašeg stopala. Prilagodite ako je potrebno",
+    "foot_shape_question": "Koji je oblik vašeg stopala",
+    "title": "Koja je dužina vašeg stopala?",
+    "drawer_title": "Koliko su Vam dugačka stopala",
+    "subtitle": {
+      "0": "Recite nam nešto o sebi kako bismo pronašli najbolju veličinu obuće",
+      "box": {
+        "subtitle": "Postavite list papira na pod uz zid. Stanite petom na papir i uz zid. Označite vrh najdužeg prsta, zatim izmjerite razdaljinu.",
+        "title": "Kako ispravno izmjeriti svoje stopalo"
+      }
+    },
+    "fit_description_ideal": "Između vaših prstiju i cipele postoji <strong>mali razmak</strong>.",
+    "length_example": "Obujte svoj broj <strong>{{size}}</strong> <strong>{{brandName}}</strong> i recite nam kako vam dužina odgovara na stopalima.",
+    "fit_tight": "Prijanja",
+    "fit_ideal": "Baš odgovara",
+    "open_drawer_button": "Kako da izmjerite sebe",
+    "fit_description_loose": "Između vaših prstiju i obuće postoji <strong>veliki razmak</strong>.",
+    "shoe_accessory_subtitle": "Izaberite svoju mjeru stopala ispod, prateći naše uputstvo kako da se izmjerite.",
+    "drawer_button": "Razumijem",
+    "fit_description_tight": "Cipela dodiruje vaše prste <strong>bez dodatnog prostora</strong>.",
+    "length_question": "Kako vam pristaje cipela po duzini?"
+  },
+  "footer": {
+    "add_to_cart_mobile_2": "Dodajte u korpu",
+    "confirm": "Potvrdite",
+    "none_of_those": "Nijedno od navedenog",
+    "save_measures": "Sačuvajte mjere",
+    "view_recommendation": "Pogledajte preporuku",
+    "print_measurement_tape": "Odštampajte metar za mjerenje",
+    "virtual_fitting_room": "Virtuelna kabina za probu",
+    "info_box": "Izaberite Prilagođenu Veličinu ako želite da vam jakna bude skrojena po vašim mjerama",
+    "yes": "Da",
+    "add_to_cart": "Dodajte u korpu",
+    "brand_not_found": "Ne mogu pronaći brend",
+    "proceed": "Nastavite",
+    "edit_data": "Uredite podatke",
+    "not_yet": "Još nijeste",
+    "cancel_alt": "Ne, otkažite",
+    "next": "Dalje",
+    "cancel": "Otkažite",
+    "by-sizebay": "od Sizebay®",
+    "sure": "Naravno!",
+    "add_profile": "Kreirajte profil",
+    "create_new_profile": "Kreirajte novi profil",
+    "restart": "Restartujte",
+    "close": "Zatvorite",
+    "select_another_profile": "Izaberite drugi profil",
+    "continue_without_brand": "Ne mogu pronaći brend",
+    "unsure": "Nisam siguran/na",
+    "save": "Sačuvajte",
+    "edit_measures": "Izmijenite mjere",
+    "proceed_anyway": "Nastavite ipak",
+    "edit_profile": "Uredi profile",
+    "add_to_cart_mobile": "Kupi",
+    "back": "Prethodno"
+  },
+  "composed_measures": {
+    "welcome": {
+      "link_tooltip": "<b>Širina {{suffix}} {{measureName}}.</b>",
+      "item_text": "Moja {{measureName}} je široka {{range}} {{sizeSystem}}",
+      "measures_range_item": "{{initialRange}} do {{finalRange}}",
+      "tooltip_text": "Kliknite da izaberete drugu veličinu",
+      "tooltip_instructions": "Kliknite ovdje da saznate kako da izmjerite vašu {{measureName}}",
+      "height": {
+        "item_text": "Visok/a sam {{range}} {{sizeSystem}}",
+        "link_tooltip": "<b>koliko ste visoki.</b>",
+        "title": "Koliko ste visoki?",
+        "instructions": "Potrebno je da znamo Vašu <b>visinu</b> kako bismo Vam prikazali moguće preporuke u skladu sa"
+      },
+      "title": "Koja je mjera za {{suffix}} {{measureName}}?",
+      "instructions": "Kolika je širina {{suffix}} <b>{{measureName}}</b>? Potrebno je da znamo veličinu {{suffix}} {{measureName}} kako bismo Vam mogli prikazati moguće preporuke u skladu sa",
+      "option": "Izaberite varijantu"
+    },
+    "height": {
+      "title": "Koja je vaša visina",
+      "link_tooltip": "prikažite svoju visinu"
+    },
+    "table": {
+      "helper_height": "Ova visina se kreće od {{range}} {{sizeSystem}} visoko. Da li je ova mjera netačna?",
+      "tooltip_change": "Promijenite ovdje.",
+      "helper": "Ova {{measureName}} se kreće od {{range}} {{sizeSystem}} dužine. Da li je ova mjera netačna?",
+      "title": "Ovo su moguće veličine za <span>{{range}}</span> {{measureName}}",
+      "vfr_tooltip": "Imate li svoje mjere? Zašto ne pokušate da otkrijete svoju veličinu u Virtuelnoj kabini za probu?"
+    }
+  },
+  "body_measurements": {
+    "diameter": "PREČNIK",
+    "collar": "Ogrlica",
+    "length": "Dužina proizvoda",
+    "centralSeam": "Prednji rast",
+    "weightChart": "Težina",
+    "width": "Širina",
+    "waistUpper": "Gornji struk",
+    "weight": "Težina",
+    "circumference": "Obim",
+    "insoleLength": "Dužina stopala",
+    "label1": "VELIČINA (SAD)",
+    "sleve": "Dužina rukava",
+    "waist": "Struk",
+    "chest_m": "Grudi",
+    "chest_f": "Grudi",
+    "neck": "Vrat",
+    "comfort": "Udobnost",
+    "sleeve": "Ruka",
+    "thigh": "Butina",
+    "headCircumference": "Glava",
+    "hip": "Kukovi",
+    "shoulderWidth": "Ramena",
+    "waistLower": "Donji struk",
+    "wrist": "Zglob ruke",
+    "palm": "Dlan ruke",
+    "bar": "Porub",
+    "chest": "Grudi",
+    "lowerLength": "Donja dužina",
+    "finger_circumference": "OPSEG",
+    "insoleWidth": "Širina stopala",
+    "height": "Visina",
+    "ageChart": "Godine",
+    "underBust": "Ispod grudi",
+    "insideLeg": "Unutrašnji šav",
+    "biceps": "Biceps",
+    "calf": "List",
+    "fist": "Pesnica",
+    "fullBodyLength": "Puna dužina tijela"
+  },
+  "measures_info": {
+    "insideLeg": "Izmjerite unutrašnju dužinu noge od prepona do tabana.",
+    "fullBodyLength": "Izmjerite rastojanje od vaših ramena do poda.",
+    "weightChart": "Koliko imate kilograma?",
+    "waistUpper": "Izmjerite obim struka iznad pupka.",
+    "insoleLength": "Postavite list papira na pod uz zid. Stanite petom na papir, leđima uz zid. Označite vrh najdužeg prsta, a zatim izmjerite rastojanje.",
+    "biceps": "Postavite metar oko sredine svoje ruke, tako da obuhvati njen najširi dio.",
+    "height": "Ovo je jednostavno. To je rastojanje od vrha vaše glave (lobanje) do poda (tabana), mjeri se u uspravnom položaju.",
+    "width": "Izmjerite širinu vaše odjeće",
+    "weight": "Vaša težina.",
+    "sleeve": "Sa blago savijenom rukom, izmjerite rastojanje između ramena i zgloba prolazeći metar iza lakta.",
+    "neck": "Izmjerite prosječnu visinu svog vrata pomoću krojačkog metra, bez stezanja. Koristite ogledalo kako biste provjerili mjerenje.",
+    "collar": "Izmjerite oko vrata, odmah iznad ključne kosti, stavljajući jedan prst između trake i vrata.",
+    "chest": "Obim grudi ili grudnog dijela tijela izmjerite metrom, dišući normalno. Obratite pažnju na promjene tokom disanja i zabilježite najveći izmjereni broj.",
+    "ageChart": "Koliko imate godina?",
+    "circumference": "Izmjerite obim vaše odjeće",
+    "length_botton": "Postavite početak metra na najvišu tačku na vašem tijelu gdje će odjevni predmet biti. Otpustite ostatak metra i označite izmjerenu vrijednost.",
+    "waist": "Stanite ispred ogledala tako da vam je struk jasno vidljiv. Blago nagnite torzo u stranu kako biste vizuelno uočili nastanak pregiba koji pokazuje položaj prirodnog struka. Obmotajte struk.",
+    "footLength": "Stanite na ravnu površinu, s visinom poravnanom uz zid. Izmjerite najduži dio stopala (od pete do prstiju) pomoću lenjira.",
+    "lowerLength": "Ovo je razdaljina između vašeg kuka i poda.",
+    "chest_m": "Obuhvatite grudi krojačkim metrom i dišite normalno. Obratite pažnju na promjene dok dišete i zabilježite najveći broj.",
+    "chest_f": "Obuhvatite grudi (područje poprsja) krojačkim metrom i dišite normalno. Obratite pažnju na varijacije dok dišete i zabilježite najveći broj.",
+    "palm": "Postavite lenjir na ravnu površinu, savijte ruku, smjestite lijevu stranu svoje dominantne ruke na nultu tačku lenjira i zabilježite raspon svoje šake.",
+    "waistLower": "Izmjerite obim struka ispod pupka, na mjestu gdje kaiš (niski struk) obično stoji.",
+    "thigh": "Postavite krojački metar oko najšireg dijela butine, odmah ispod zadnjice.",
+    "underBust": "Izmjerite grudi metrom oko dijela neposredno ispod vaših grudi. Dišite normalno, obratite pažnju na varijacije u mjerama i zabilježite najveći broj.",
+    "bar": "Izmjerite porub svoje odjeće",
+    "insoleWidth": "Izvadite ulozak iz cipele koja vam dobro odgovara i izmjerite širinu uloška kao što je prikazano na slici.",
+    "headCircumference": "Izmjerite obim glave (iznad ušiju) pomoću krojačkog metra.",
+    "wrist": "Postavite krojački metar oko svog zgloba, tačno tamo gdje biste, na primjer, stavili sat.",
+    "hip": "Obuhvatite metrom \"najširi\" dio ispod struka, držeći ga paralelno sa najvišim dijelom zadnjice.",
+    "diameter": "Izmjerite prečnik unutrašnjeg kruga prstena koji nosite na istom prstu iste ruke na kojoj želite nositi ovaj proizvod",
+    "length": "Izmjerite rastojanje između gornjeg dijela vašeg trupa (spoje sa vratom) i donjeg struka (neposredno ispod stomaka) oko stomaka.",
+    "fist": "Postavite krojački metar oko svog zgloba, tačno na mjestu gdje biste, na primjer, stavili sat.",
+    "calf": "Sjednite na stolicu i držite stopalo na podu, savijajući nogu pod uglom od 90 stepeni. Držeći krojački metar sa strane lista, izmjerite dužinu od osnove stopala do pregiba koljena.",
+    "shoulderWidth": "Uz pomoć druge osobe izmjerite rastojanje između krajeva vaših ramena kao što je prikazano.",
+    "ring": "Obmotajte tanak konac oko istog prsta na koji želite da nosite ovaj proizvod, označite mjesto gdje se konac preklapa i izmjerite dužinu da biste dobili obim",
+    "centralSeam": "Sjedeći na ravnoj podlozi, izmjerite udaljenost između svog struka i podloge metrom"
+  },
+  "privacy": {
+    "services": {
+      "anchor": "Sizebay usluge",
+      "text": "<p>SIZEBAY usluge su dostupne na e-commerce platformi u vidu softvera kao usluge (SaaS), što znači da SIZEBAY daje e-commerce-u licencu za korišćenje softvera.</p>",
+      "title": "Kako SIZEBAY omogućava svoje usluge"
+    },
+    "clear_data": {
+      "button": {
+        "initial": "Obrišite sve podatke",
+        "cleared": "očišćeno!",
+        "cleaning": "Čišćenje u toku..."
+      },
+      "title": "Brisanje kolačića",
+      "tooltip": "Vaši podaci su izbrisani!",
+      "text": "Kliknite na dugme ispod ako želite da obrišete sve svoje podatke pretrage, keš i kolačiće koje je sačuvao Sizebay."
+    },
+    "contact": {
+      "title": "U slučaju nedoumice, kako stupiti u kontakt?",
+      "text": "<p>Ako imate bilo kakva pitanja u vezi sa politikama SIZEBAY-a ili o tome kako možete ostvariti svoja prava kao vlasnik podataka, obratite se Službeniku za zaštitu podataka (DPO) kompanije SIZEBAY:<br><br>Janderson Roberto Araujo<br>Adresa: R. Blumenau, 953 – Sala 402 – América, Joinville – SC, 89204-251 – Brazil.<br>Telefon: +55 48 4042-0150<br>E-mail: <a href='mailto:privacy@sizebay.com' target='_blank'>privacy@sizebay.com</a></p><br><a href='https://sizebay.com/pt/legal/' target='_blank'><strong>Pogledajte više politika</strong></a>"
+    },
+    "data_protection": {
+      "anchor": "Zaštita podataka",
+      "title": "Kako SIZEBAY štiti svoje podatke?",
+      "text": "<p>SIZEBAY smatra povjerljivost i sigurnost informacija svojih kupaca, korisnika i posjetilaca izuzetno važnim; zbog toga koristi tehnologiju enkripcije i zaštitne zidove (Firewall), i učiniće sve što je u njegovoj moći da obezbijedi zaštitu vaših podataka i informacija.</p><p>Preporučujemo da povremeno očistite kolačiće sačuvane u pregledaču koji koristite, kako biste spriječili da prikupljene informacije budu izbrisane iz baze podataka SIZEBAY-a, kao i sa drugih web sajtova kojima pristupate.</p>"
+    },
+    "how_data_is_collected": {
+      "text": "<p>Prikupljanje podataka se vrši kada korisnik unese informacije prilikom korišćenja usluga Virtuelne Kabine i Fit & Size Tabela, ili putem kolačića, kada korisnik pristupi SIZEBAY aplikaciji ili veb sajtu.</p>",
+      "title": "Kako SIZEBAY prikuplja podatke"
+    },
+    "users_obligations": {
+      "anchor": "Obaveze korisnika",
+      "title": "Koje su obaveze korisnika",
+      "text": "<p>Korisnici aplikacije se obavezuju da koriste SIZEBAY-ove usluge uvijek poštujući i pridržavajući se Politika, kao i važećih zakona, običaja, javnog reda i obaveznih uslova potrebnih za korišćenje i prihvatanje platforme.</p>"
+    },
+    "data_collected": {
+      "title": "Koje podatke prikuplja SIZEBAY?",
+      "text": "<p>Za pružanje svojih usluga, SIZEBAY može prikupljati podatke profila kao što su nadimak (opciono), starost, pol, visina, težina, anatomski profil i mjere tijela. Pored toga, mogu se prikupljati i podaci iz pristupnih logova i kolačića, radi unapređenja korisničkog iskustva i lakšeg korišćenja aplikacije, bez potrebe da ponovo unosite podatke koje ste već ranije naveli prilikom naredne kupovine ili analize proizvoda.</p><p>SIZEBAY takođe može prikupljati podatke o narudžbini izvršenoj putem e-commerce platforme, kako bi analizirao preporučenu i stvarno kupljenu veličinu, u cilju unapređenja usluga preporuke veličine odjeće i obuće.</p><p>Pojašnjavamo da je SIZEBAY aplikacija posvećena zaštiti privatnosti svojih korisnika, pa su usluge razvijene na način da se podaci prikupljaju bez mogućnosti identifikacije vlasnika podataka.</p>",
+      "anchor": "Prikupljeni podaci"
+    },
+    "how_it_works": {
+      "anchor": "Kako funkcioniše?",
+      "title": "Kako funkcioniše pristup Virtuelnoj kabini i Fit & Size tabeli?",
+      "text": "<p>Da biste koristili usluge, nije potrebno da se registrujete na SIZEBAY platformi. Pristup Fit & Size Chart opciji je dostupan, a za korišćenje virtuelne kabine za probu potrebno je da unesete određene osnovne podatke kako bi aplikacija mogla da da preporuku veličine odjeće i obuće.</p><p>Kreiranje profila u SIZEBAY aplikaciji ne zahtijeva da unesete svoje ime ili prezime, a možete unijeti i izmišljene podatke ukoliko želite dodatno da sačuvate svoju privatnost.</p><p>Maloljetna lica neće moći da koriste aplikaciju osim ukoliko ih ne predstavljaju i/ili pruže pomoć roditelji ili staratelji.</p>"
+    },
+    "title": "Privatnost",
+    "overview": {
+      "title": "Za šta služe Uslovi korišćenja i Politika privatnosti?",
+      "text": "<p>USLOVI I PRAVILA KORIŠĆENJA SIZEBAY platforme su namijenjeni regulisanju: (i) korišćenja usluga koje SIZEBAY stavlja na raspolaganje putem e-commerce platforme svojih klijenata, (ii) pristupa i sadržaja dostupnih na web sajtu SIZEBAY, (iii) obaveza korisnika, posjetilaca i kupaca platforme i web sajta tokom korišćenja aplikacije ili pristupa SIZEBAY web sajtu, (iv) odgovornosti uključenih strana.</p><p><strong>POLITIKA PRIVATNOSTI</strong> ima za cilj da objasni kako SIZEBAY vrši obradu podataka tokom korišćenja i pristupa svojoj aplikaciji i web sajtu, koja su prava nosilaca podataka i na koji način ih mogu ostvariti kod SIZEBAY-a.</p><p>Korišćenjem Virtuelne kabine i Tabele veličina, prihvatate SIZEBAY pravila. Kompletna SIZEBAY pravila možete pronaći na ovom linku.</p><p><strong>U nastavku vam izdvajamo najvažnije informacije:</strong></p>",
+      "anchor": "Privatnost"
+    },
+    "share_data": {
+      "text": "<p>Dijeljenje podataka se uvijek može vršiti s ciljem omogućavanja boljeg online iskustva kupovine ili kako bi aplikacija mogla funkcionisati, pa se tako može vršiti sa: kupcima, poslovnim partnerima, pružaocima usluga, podizvođačima, proizvođačima odjeće i obuće.</p>",
+      "title": "Sa kim SIZEBAY može dijeliti podatke?"
+    }
+  },
+  "product_not_found": {
+    "report_status": {
+      "sending": "Obavještavam...",
+      "sent": "Hvala vam!",
+      "not_sending": "Obavijestite nas",
+      "not_sent": "Obavijestite nas"
+    },
+    "description": "Još uvijek nemamo dovoljno informacija o ovom proizvodu da bismo mogli da damo preporuku.",
+    "title": "Jao, ne!"
+  },
+  "languages": {
+    "all_langs": {
+      "fr": "Francuski",
+      "et": "Estonski",
+      "es": "Španski",
+      "en": "Engleski",
+      "fi": "Finski",
+      "dk": "Danski",
+      "cn": "Kineski",
+      "de": "Njemački",
+      "cz": "Češki",
+      "br": "Portugalski",
+      "ar": "Arapski",
+      "bg": "Bugarski",
+      "mx": "španski",
+      "no": "Norveški",
+      "nl": "Holandski",
+      "lt": "Litvanski",
+      "lv": "Letonski",
+      "jp": "Japanski",
+      "ko": "Korejski",
+      "it": "Italijanski",
+      "hu": "Mađarski",
+      "hr": "Hrvatski",
+      "id": "Indonezija",
+      "gr": "Grčki",
+      "he": "Hebrejski",
+      "vn": "Vijetnamski",
+      "uk": "Engleski",
+      "th": "Tajlandski",
+      "tr": "Turski",
+      "sr": "Srpski",
+      "sv": "Švedski",
+      "sl": "Slovenački",
+      "sk": "Slovački",
+      "ru": "Ruski",
+      "ro": "Rumunski",
+      "pt": "Portugalski",
+      "pl": "Poljski",
+      "esAR": "Španski",
+      "esCT": "španski (kastiljanski)",
+      "ukr": "Ukrajinski",
+      "zh": "Kineski",
+      "sq": "Albanski",
+      "srLatn": "Srpski (latinica)"
+    },
+    "select": "Dostupni jezici: {{langs}}",
+    "box": "Birač jezika, koristite {{currentLang}} jezik"
+  },
+  "garment_measurements": {
+    "hip_width": "Širina kukova",
+    "thigh_width": "Širina butine",
+    "head_circumference": "Obim glave",
+    "lower_waist_circumference": "Donji struk (obim)",
+    "collar": "Ovratnik",
+    "waistband_circumference": "Obim struka (pojas)",
+    "hip_circumference": "Obim kukova",
+    "biceps": "Širina bicepsa",
+    "waistband_width": "Širina pojasa",
+    "hem": "Porub",
+    "lower_waist_width": "Donji obim struka (širina)",
+    "chest_circumference": "Obim grudi",
+    "waist_circumference": "Obim struka",
+    "insole_width": "Širina uloška",
+    "palm_length": "Dužina dlana",
+    "shoulder_length": "Dužina ramena",
+    "length": "Dužina",
+    "waist_width": "Širina struka",
+    "chest_width": "Širina grudi",
+    "wrist_width": "Obim ručnog zgloba",
+    "insole_length": "Dužina uloška",
+    "calf_width": "List (širina)",
+    "heel_height": "Visina pete",
+    "front_length": "Dužina naprijed",
+    "brim": "Obod",
+    "sleeve": "Rukav",
+    "thigh_circumference": "Obim butine",
+    "inside_leg": "Unutrašnja dužina nogavice",
+    "wrist_circumference": "Obim ručnog zgloba",
+    "high_waist_circumference": "Visoki struk (obim)",
+    "shaft_height": "Visina skafa",
+    "calf_circumference": "Obim lista",
+    "full_body_length": "Ukupna dužina tijela",
+    "back_hook": "Zadnja kopča",
+    "platform_height": "Visina platforme",
+    "circumference": "Obim",
+    "hook": "Kuka",
+    "lower_length": "Donja dužina",
+    "under_bust": "Ispod grudi",
+    "high_waist_width": "Širina visokog struka",
+    "back_length": "Dužina leđa"
+  },
+  "regions": {
+    "IT": "Italija",
+    "HU": "Mađarska",
+    "FR": "Francuska",
+    "MX": "Meksički",
+    "CUSTOM": "Međunarodni",
+    "JP": "Japanski",
+    "code": {
+      "CUSTOM": "PRILAGOĐENO",
+      "US": "SAD",
+      "UK": "UK",
+      "AU": "AU",
+      "IT": "IT",
+      "MEX": "Meksiko",
+      "JP": "JP",
+      "FR": "Francuska",
+      "EU": "EU",
+      "CN": "Kina",
+      "BR": "Brazil",
+      "DE": "DE"
+    },
+    "ES": "Španija",
+    "EU": "Evropski",
+    "DE": "Njemačka",
+    "CN": "Kineski",
+    "AU": "Australijski",
+    "BR": "Brazilijski",
+    "region": "Region",
+    "other": "Nepoznat",
+    "mx_marti": "Marti",
+    "PT": "Portugalska PT",
+    "letter-br": "Brazilijski",
+    "US": "Američki",
+    "UK": "Britanski"
+  },
+  "size_chart": {
+    "subtitle": "Pomjerite klizače da biste vidjeli više mjera i veličina",
+    "title_web": "Uporedite svoje mjere sa ovom tabelom.",
+    "scroll_action": "Pomjerite",
+    "subtitle_mobile": "Prevucite da vidite još mjera i veličina",
+    "returns_link": "Saznajte više o politici povraćaja.",
+    "returns": "Još uvijek imate nedoumica? Ne brinite, prva <strong>zamjena je besplatna.</strong>",
+    "title_accessory": "Tabela veličina za ovaj aksesoar",
+    "title": "Izaberite veličinu i provjerite mjere",
+    "instruction_measure": "Pogledajte naš materijal o tome kako da izmjerite sebe i uporedite svoje mjere sa ovom tabelom.",
+    "title_mobile": "Uporedite svoje tjelesne mjere sa ovom tabelom. Zadržite pokazivač iznad naslova svake kolone ispod i saznajte najbolji način za mjerenje tijela."
+  },
+  "generics": {
+    "disable": "Onemogući",
+    "less_than_year": "Manje od 1 godine",
+    "profile_tooltip": "Možete kreirati nove profile mjera klikom ovdje",
+    "weight": "Težina",
+    "age": "Godine",
+    "accessibility": "PRISTUPAČNOST",
+    "language": "Jezik",
+    "years": "godine",
+    "female": "Žensko",
+    "size_fit": "Veličina i kroj",
+    "no_name": "Bez imena",
+    "pronoun_female": "Moje",
+    "year": "Godina",
+    "suffix_male": "vaš",
+    "months": "mjeseci",
+    "size_chart": "Tabela veličina",
+    "chart": "Tabela veličina",
+    "closeVfr": "Zatvorite virtuelnu kabinu za probu",
+    "about": "O Sizebay-u",
+    "see_how_to_measure": "Pogledajte kako da izmjerite",
+    "kg": "Kilogrami",
+    "assistive_mode": "{{status}} pomoćni režim",
+    "suffix_female": "vaša",
+    "switcher": {
+      "title_chart": "Mjere:"
+    },
+    "lb": "Funte",
+    "how_to_measure": "Pogledajte kako da izmjerite",
+    "unavailable": "Nije dostupno",
+    "other_profiles": "Drugi profili",
+    "privacy": "Privatnost",
+    "ft": "Stopala",
+    "pronoun_male": "Moj",
+    "got_it": "Razumijem",
+    "enable": "Omogući",
+    "cm": "Centimetri",
+    "height": "Visina",
+    "male_singular": "muški",
+    "uninformed": "Nije informisano",
+    "female_singular": "žensko",
+    "profile": {
+      "title": "Korisnički profil"
+    },
+    "male": "Muški",
+    "confirm_edit": "U redu",
+    "st": "Stone",
+    "in": "Inči"
+  },
+  "privacy_v2": {
+    "overview": {
+      "text": "<p>Kako biste bolje razumjeli Politike koje uređuju korišćenje rešenja koje je razvio <strong>SIZEBAY</strong>, pripremili smo ovaj kratak sažetak za vas. Ovaj pregled ne zamjenjuje cjelokupni sadržaj Politika, pa preporučujemo da nakon toga pažljivo pročitate svaki dokument.</p><p><strong>USLOVI I PRAVILA KORIŠĆENJA</strong> za <strong>SIZEBAY</strong> imaju za cilj da urede: (i) korišćenje usluga koje pruža <strong>SIZEBAY</strong> putem e-commerce platforme <a href={{ pageTenant }} target=_blank>{{ tenantName }} ({{ pageTenant }})</a>, i takođe (ii) pristup i sadržaj koji je dostupan na veb-sajtu <strong>SIZEBAY</strong>, (iii) obaveze korisnika, posjetilaca i kupaca platforme i veb-sajta tokom korišćenja aplikacije ili pristupa veb-sajtu <strong>SIZEBAY</strong>, (iv) odgovornost uključenih strana.</p>{{ pagePrivacyTenant }}<p><strong>POLITIKA PRIVATNOSTI</strong> ima za cilj da objasni kako <strong>SIZEBAY</strong> obrađuje podatke tokom korišćenja i pristupa svojoj aplikaciji i veb-sajtu, takođe su pojašnjena prava vlasnika podataka i način na koji ih mogu ostvariti kod <strong>SIZEBAY</strong>.</p>",
+      "title": "Pregled"
+    },
+    "clear_data": {
+      "text": "Obrišite sve Vaše podatke o pretrazi, keš i kolačiće koje je sačuvao Sizebay",
+      "button": {
+        "initial": "obrišite kolačiće"
+      }
+    },
+    "person": {
+      "first": {
+        "name": "Marcelo Bastos",
+        "info": "<li>Evropska unija</li> <li>privacy@sizebay.com</li>"
+      },
+      "second": {
+        "name": "Janderson Roberto Araujo",
+        "info": "<li>Druge lokacije</li> <li>privacy@sizebay.com</li>"
+      }
+    },
+    "services": {
+      "title": "Kako SIZEBAY pruža svoje usluge",
+      "text": "<span><img src=https://static.sizebay.technology/assets/icons/computer-face.svg /><p> Usluge <strong>SIZEBAY</strong> dostupne su na e-commerce platformi u vidu softvera kao usluge (SaaS), što znači da <strong>SIZEBAY</strong> daje licencu e-commerce platformi za korišćenje softvera.</p></span> <div><img src=https://static.sizebay.technology/assets/icons/computer-face.svg /></div>"
+    },
+    "contact": {
+      "text": "<p>Ako imate bilo kakva pitanja u vezi sa <strong>SIZEBAY</strong> politikama ili o tome kako možete ostvariti svoja prava kao subjekt podataka, molimo kontaktirajte <strong>SIZEBAY</strong> službenika za zaštitu podataka (DPO):</p>",
+      "title": "U slučaju nedoumica, kako stupiti u kontakt?"
+    },
+    "data_collected": {
+      "title": "Koje podatke prikuplja SIZEBAY?",
+      "text": "<span><img src=https://static.sizebay.technology/assets/icons/cookies.svg /><p> Kako bi pružio svoje usluge, <strong>SIZEBAY</strong> može prikupljati podatke iz profila, kao što su nadimak (opciono), godine, pol, visina, težina, anatomski profil i tjelesne mjere. Pored toga, mogu se prikupljati i podaci o pristupu i kolačići, sa ciljem unapređenja korisničkog iskustva i olakšavanja korišćenja aplikacije, bez potrebe da ponovo unosite podatke koje ste već unijeli prilikom naredne kupovine ili analize proizvoda.</p></span><span><img src=https://static.sizebay.technology/assets/icons/bag.svg /><p> <strong>SIZEBAY</strong> može takođe prikupljati podatke iz porudžbine realizovane putem e-komerca, sa ciljem analize preporučene i stvarno kupljene veličine, kako bi unaprijedio usluge preporuke veličine odjeće i obuće.</p></span><span><img src=https://static.sizebay.technology/assets/icons/anonymous-person.svg /><p> Želimo da vas obavijestimo da aplikacija <strong>SIZEBAY</strong> posebno vodi računa o privatnosti svojih korisnika, te su usluge razvijene tako da se podaci prikupljaju bez mogućnosti identifikacije vlasnika podataka.</p></span><div><img src=https://static.sizebay.technology/assets/icons/cookies.svg /> <img src=https://static.sizebay.technology/assets/icons/bag.svg /> <img src=https://static.sizebay.technology/assets/icons/anonymous-person.svg /></div>"
+    },
+    "how_it_works": {
+      "text": "<span><img src=https://static.sizebay.technology/assets/icons/mannequin.svg /><p> Za korišćenje usluga nije potrebno da se korisnik registruje na <strong>SIZEBAY</strong> platformi. Pristup tabeli mjera uvijek će biti dostupan. Za korišćenje Virtuelne garderobe, korisnik mora da unese neke osnovne podatke kako bi aplikacija mogla da preporuči odgovarajuću veličinu odjeće i obuće.</p></span><span><img src=https://static.sizebay.technology/assets/icons/anonymous.svg /><p> Kreiranje profila u <strong>SIZEBAY</strong> aplikaciji ne zahtijeva od korisnika da unosi svoje ime ili prezime, i može popuniti i fiktivne podatke, ukoliko želi dodatno da zaštiti svoju privatnost.</p></span><span><img src=https://static.sizebay.technology/assets/icons/persons.svg /><p> Maloletna lica ne mogu koristiti aplikaciju, osim ako ih ne predstavljaju i/ili ne pomažu njihovi roditelji ili staratelji.</p></span><div><img src=https://static.sizebay.technology/assets/icons/mannequin.svg /><img src=https://static.sizebay.technology/assets/icons/anonymous.svg /><img src=https://static.sizebay.technology/assets/icons/persons.svg /></div>",
+      "title": "Kako funkcioniše pristup uslugama Virtuelne kabine i Virtuelne tabele?"
+    },
+    "share_data": {
+      "text": "<span><img src=https://static.sizebay.technology/assets/icons/share.svg /><p>Dijeljenje podataka se uvijek može vršiti u cilju pružanja boljeg iskustva online kupovine ili omogućavanja funkcionisanja aplikacije, te se može vršiti sa: kupcima i dobavljačima.</p></span><div><img src=https://static.sizebay.technology/assets/icons/share.svg /></div>",
+      "title": "Sa kim SIZEBAY može dijeliti podatke?"
+    },
+    "actions": {
+      "terms": {
+        "content": "<li><a href=https://sizebay.com/en/legal/terms-and-conditions/ target=_blank>Uslovi korišćenja</a></li><li><a href=https://sizebay.com/en/legal/privacy-policy/ target=_blank>Politika privatnosti</a></li><li><a href=https://sizebay.com/en/legal/cookies-policy/ target=_blank>Politika kolačića</a></li>",
+        "conditions-use": "Uslovi korišćenja",
+        "privacy": "Politika privatnosti",
+        "cookies": "Politika kolačića",
+        "title": "Uslovi"
+      },
+      "statements": {
+        "gdpr": "Usklađenost sa GDPR-om",
+        "title": "izjave",
+        "lgpd": "Usklađenost sa LGPD regulativom",
+        "content": "<li><a href=https://sizebay.com/en/legal/gdpr target=_blank >Usklađenost sa GDPR</a></li><li><a href=https://sizebay.com/en/legal/lgpd/ target=_blank >Usklađenost sa LGPD</a></li><li><a href=https://sizebay.com/en/legal/ccpa/ target=_blank >Usklađenost sa CCPA</a></li>",
+        "pipl": "Usklađenost sa PIPL",
+        "ccpa": "CCPA usklađenost"
+      },
+      "title": "Pristupite našim stranicama sa uslovima",
+      "redirect_privacy": {
+        "text": "Kliknite ovdje da biste bili preusmjereni na stranicu o privatnosti kompanije {{ tenantName }}"
+      }
+    },
+    "how_data_is_collected": {
+      "text": "<span><img src=https://static.sizebay.technology/assets/icons/computer-hanger.svg /><p> Prikupljanje podataka se vrši kada korisnik dostavi informacije prilikom korišćenja usluga Virtuelne kabine i Tabele mjera, ili putem kolačića, kada korisnik pristupi <strong>SIZEBAY</strong> aplikaciji ili veb-sajtu. Takođe, mogu se koristiti podaci koje je korisnik već prethodno dostavio prilikom naredne kupovine ili analize proizvoda.</p></span><div><img src=https://static.sizebay.technology/assets/icons/computer-hanger.svg /></div>",
+      "title": "Kako SIZEBAY prikuplja podatke?"
+    },
+    "users_obligations": {
+      "title": "Koje su obaveze korisnika?",
+      "text": "<span><img src=https://static.sizebay.technology/assets/icons/obligations.svg /><p>Korisnici aplikacije se obavezuju da koriste usluge <strong>SIZEBAY</strong> uvijek poštujući i pridržavajući se Politika, kao i važećih zakona, običaja, javnog reda, kao i obaveznih zahtjeva koji se traže za korišćenje i prihvatanje korišćenja ove platforme.</p></span><div><img src=https://static.sizebay.technology/assets/icons/obligations.svg /></div>"
+    },
+    "data_protection": {
+      "text": "<span><img src=https://static.sizebay.technology/assets/icons/security.svg /><p> <strong>SIZEBAY</strong> smatra tajnost i bezbjednost informacija svojih kupaca, korisnika i posjetilaca izuzetno važnom. Zbog toga koristi tehnologiju za enkripciju i zaštitni zid (Firewall) i učiniće sve što je u njegovoj moći da obezbijedi zaštitu vaših podataka i informacija.</p></span><span><img src=https://static.sizebay.technology/assets/icons/http.svg /><p> Preporučujemo da povremeno očistite kolačiće sačuvane u vašem internet pretraživaču, kako biste spriječili da prikupljene informacije budu uklonjene iz baze podataka <strong>SIZEBAY</strong>, kao i sa drugih posjećenih sajtova.</p></span><div><img src=https://static.sizebay.technology/assets/icons/security.svg /> <img src=https://static.sizebay.technology/assets/icons/http.svg /></div>",
+      "title": "Kako SIZEBAY štiti vaše podatke?"
+    }
+  },
+  "garment_measures_info": {
+    "shaft_height": "Izmjerite od osnove pete do vrha sara obuće.",
+    "shoulder_length": "Širina od jednog šava rukava do drugog, na leđima odjevnog predmeta.",
+    "full_body_length": "Izmjerite od gornjeg šava do donjeg poruba cijelog odjevnog komada.",
+    "hem": "Širina donjeg dijela proizvoda.",
+    "back_length": "Izmjerite od okovratnika do ruba gornjeg dijela, sa leđa.",
+    "lower_waist_width": "Širina pojasa odjevnog predmeta sa niskim strukom",
+    "hip_circumference": "Širina odjevnog predmeta, otprilike 20 cm ispod pojasa, pomnožena sa dva.",
+    "palm_length": "Izmjerite od zgloba do vrha srednjeg prsta.",
+    "calf_circumference": "Mjerenje oko gornjeg dijela sara čizme, obično na najširem dijelu lista.",
+    "head_circumference": "Izmjerite unutrašnji obim šešira na mjestu gdje šešir dodiruje glavu.",
+    "sleeve": "Mjerite od unutrašnjeg šava gdje rukav počinje do kraja manžetne.",
+    "waist_width": "Širina najužeg dijela gornjeg dijela odjeće, između pazuha i poruba.",
+    "thigh_width": "Širina najšireg dijela butine.",
+    "waistband_circumference": "Mjerenje gornjeg otvora odjevnog predmeta.",
+    "circumference": "Izmjerite oko komada, obično tako što ćete širinu pomnožiti sa 2.",
+    "lower_waist_circumference": "Širina odjevnog predmeta, odmah ispod prirodnog struka, pomnožena sa dva.",
+    "high_waist_width": "Širina pojasa odjevnog predmeta sa visokim strukom",
+    "chest_circumference": "Mjerenje širine gornjeg dijela odjeće, s jedne strane na drugu, odmah ispod pazuha, pomnoženo sa dva.",
+    "waist_circumference": "Širina najužeg dijela odjevnog predmeta pomnožena sa dva",
+    "front_length": "Izmjerite od kragne do ivice gornjeg dijela, sprijeda.",
+    "lower_length": "Izmjerite od pojasa do ivice odjevnog predmeta, sa strane.",
+    "wrist_circumference": "Mjerenje obima otvora rukava na mjestu gdje pristaje uz zglob.",
+    "heel_height": "Izmjerite od osnove pete do najvišeg dijela.",
+    "wrist_width": "Širina rukava na kraju.",
+    "hook": "Izmjerite od vrha pojasa do šava prepone.",
+    "thigh_circumference": "Mjerenje najšireg dijela butine odjevnog predmeta, odmah ispod prepone.",
+    "platform_height": "Izmjerite od baze prednjeg dijela obuće do vrha platforme.",
+    "biceps": "Širina rukava, otprilike 2,5 cm ispod pazuha.",
+    "insole_width": "Izmjerite najširi dio uloška.",
+    "brim": "Izmjerite od baze do vrha šilta kape.",
+    "high_waist_circumference": "Izmjerite oko pojasa odjevnog predmeta sa visokim strukom.",
+    "hip_width": "Širina dijela, 20 cm ispod pojasa.",
+    "length": "Izmjerite od gornjeg šava do donjeg poruba modela.",
+    "chest_width": "Izmjerite širinu gornjeg dijela, s jedne strane na drugu, neposredno ispod pazuha.",
+    "calf_width": "Mjerenje širine sara čizme na visini lista.",
+    "collar": "Širina okovratnika bluze, mjeri se oko osnove vrata.",
+    "waistband_width": "Širina pojasa donjeg dijela.",
+    "back_hook": "Izmjerite od pojasa do šava prepone, na zadnjoj strani odjevnog predmeta.",
+    "insole_length": "Izmjerite od vrha pete do vrha prsta uloška.",
+    "under_bust": "Mjerenje širine gornjeg dijela odjeće, s jedne strane na drugu, neposredno ispod grudi, pomnoženo sa dva.",
+    "inside_leg": "Izmjerite od prepone do ivice nogavice pantalona"
+  },
+  "error": {
+    "close": "Izađite iz kabine za probu",
+    "title": "Ups, desila se greška!",
+    "options": "Možete pokušati ponovo tako što ćete restartovati profil ili zatvoriti i pokušati kasnije.",
+    "restart": "Restartujte profil",
+    "description": "Ne brinite, već istražujemo šta se desilo da bismo spriječili da se to ponovi."
+  },
+  "recommendation": {
+    "3d_feel": {
+      "lanes": {
+        "large": "preširoko",
+        "ideal": "idealno",
+        "slightly_loose": "blago široko",
+        "loose": "široko",
+        "slightly_fit": "blago tijesno",
+        "tight": "veoma usko",
+        "fit": "usko"
+      },
+      "title_suggested": "Najbolja opcija"
+    },
+    "lanes": {
+      "tight": "PRIPIJENO",
+      "ideal": "IDEALNO",
+      "fit": "USKO",
+      "looser": "ŠIRE",
+      "large": "ŠIROKO",
+      "loose": "ŠIROKO",
+      "tighter": "Uže"
+    },
+    "title_not_suggested": "nije preporučeno",
+    "measurements": {
+      "title": "Mjere",
+      "conversion": {
+        "title": "Konverzija veličina"
+      }
+    },
+    "centered_mode": {
+      "controls": {
+        "appearance": "Izgled",
+        "comfort": "Udobnost"
+      },
+      "comfort_map": {
+        "header": "Boje na 3D slici pokazuju koliko će odjevni predmet biti uzak ili širok na vašem tijelu"
+      },
+      "tag_info": "3D simulacija tijela prikazuje vaše individualne tjelesne mjere i realističan prikaz pristajanja proizvoda.",
+      "measure_name": "na vašoj {{measureName}}"
+    },
+    "title_suggested": "je najbolja opcija",
+    "height_warning": {
+      "threshold": {
+        "long": "dugo",
+        "short": "kratko"
+      },
+      "message": "previše {{threshold}} za one koji su {{height}}"
+    },
+    "shoe": {
+      "insoleLength": "dužina",
+      "insoleWidth": "širina"
+    },
+    "subtitle": "Pogledajte nivoe udobnosti ispod",
+    "subtitle_shoe": "Na osnovu vaše {{brandName}} veličine {{size}}",
+    "title_also_fits": "takođe odgovara",
+    "carousel_also_try": "Takođe probajte sledeće veličine:"
+  },
+  "product_comparison": {
+    "elements": {
+      "edit": "Uredi",
+      "foot_format": "Oblik stopala",
+      "category": "Kategorija",
+      "brand": "Brend",
+      "size": "Veličina"
+    },
+    "title": "Poređenje proizvoda",
+    "subtitle": "Ovo su podaci koji se koriste za preporuku veličine."
+  },
+  "warnings": {
+    "age_group": {
+      "age_group": "Proizvod za {{ageGroup}}",
+      "limit_reached": "Broj profila je dostigao svoj limit. Obrišite profil da biste dodali novi.",
+      "subtitle": "Raspon godina proizvoda se ne poklapa sa godinama profila {{profileName}}. Izaberite ili dodajte profil da biste nastavili.",
+      "prompt_message": "Da li takođe želite da probate odjeću iz sekcije za {{ ageGroup }}?"
+    },
+    "we_need_more_measures": {
+      "subtitle": "Nijesmo uspjeli da izračunamo mjere za vas. Molimo vas da podesite mjere ispod ili se vratite da provjerite unijete podatke.",
+      "title": "Unesite svoje mjere"
+    },
+    "unmatched_gender": {
+      "choose_a_profile": "Izaberite željeni profil",
+      "select_profile": "Ne, izaberite drugi profil",
+      "tooltip": "Ovaj profil nije odgovarajući za izabrani tip proizvoda",
+      "title": "Želite li takođe da probate garderobu iz {{gender}} odjeljka?",
+      "create_profile": "Ne, kreirajte drugi profil"
+    }
+  },
+  "brands_list": {
+    "search_question": "Koji brend obično nosite?",
+    "not_found": {
+      "title": "Nijesmo mogli pronaći brend s ovim imenom",
+      "subtitle": "Pokušajte ponovo da pretražujete ukoliko želite da ispravite eventualne greške u kucanju."
+    },
+    "subtitle": "Nakon nekoliko pitanja, pomoći ćemo vam da odaberete najbolju veličinu obuće.",
+    "title": "Virtuelna kabina za isprobavanje",
+    "search_placeholder": "Unesite i pretražite svoj brend ovdje",
+    "title_restricted": "Da li nosite našu obuću?"
+  },
+  "age_group": {
+    "adult": "Odrasla osoba",
+    "kids": "Djeca"
+  },
+  "a11y": {
+    "Chart": {
+      "vfr_button": "Pritisnite razmaknicu da pređete u virtuelnu probnu kabinu",
+      "step_blocks": {
+        "table": {
+          "measure_description": "Ovo je veličina {{size}}, na {{measureName}} trebalo bi da mjeri"
+        },
+        "switcher": {
+          "instruction_press_space": "Pritisnite razmaknicu da promijenite vrijednosti",
+          "option": "Vaša trenutna vrijednost je {{value}}",
+          "imperial": "Mjere u inčima",
+          "group": "Jedinica mjere",
+          "group_age": "Jedinica za godine",
+          "group_weight": "Jedinica težine",
+          "group_height": "Jedinica visine"
+        },
+        "size_system": {
+          "instruction": "Trenutno pregledate konverzije za veličinu {{size}}.",
+          "conversion": "U regionu {{region}}, veličina {{size}} odgovara veličini {{convertedSize}}"
+        }
+      },
+      "greeting": "Ovo je tabela veličina",
+      "size_system": {
+        "instruction": "Vaš trenutni sistem veličina je {{sizeSystem}}. Pritisnite razmaknicu da izaberete drugu opciju."
+      },
+      "instruction": "Ovdje možete uporediti svoje mjere sa onima navedenim u našoj tabeli",
+      "drawer": {
+        "close_group_handle": "Pritisnite razmaknicu da zatvorite grupu",
+        "measurement_tape_handle": "Metar. Pritisnite razmaknicu da pristupite metru",
+        "measurement_tape_header": "Metar",
+        "measurement_tape_print_button": "Pritisnite razmaknicu da otvorite metar"
+      }
+    },
+    "shoe": {
+      "Brands": {
+        "highlighted": {
+          "edit_negative": "Pritisnite razmak ako ne nosite nijedan od ovih brendova",
+          "edit_action": "Pritisnite razmaknicu da nastavite sa izabranim brendom",
+          "instruction": "Pritisnite razmaknicu da nastavite sa {{brandName}}"
+        },
+        "restricted": {
+          "greeting": "Dobrodošli u prostoriju za isprobavanje obuće sa ograničenim brendovima. Izaberite jedan od brendova obuće koji već nosite"
+        }
+      },
+      "FootSize": {
+        "instruction": "Pritisnite razmaknicu da izaberete {{ sizeSystem }} sistem veličina"
+      },
+      "EditData": {
+        "greeting": "Ovdje možete izvršiti izmjene informacija o stopalu i obući koje ste nam poslali"
+      },
+      "FootFormat": {
+        "instruction": "Izaberite oblik stopala.",
+        "edit_action": "Pritisnite razmaknicu da izaberete {{ shoeFormat }}"
+      }
+    },
+    "clothes": {
+      "Welcome": {
+        "step_blocks": {
+          "gender": {
+            "question": "Vaš trenutno izabrani pol je {{gender}} . Pritisnite razmaknicu da promijenite pol"
+          },
+          "age": {
+            "tooltip": "Pritisnite razmaknicu da pročitate više informacija o tome kako starost utiče na preporuku",
+            "question": "Unesite ovdje svoje godine."
+          },
+          "height": {
+            "question": "Unesite ovdje svoju visinu u {{measurementSystem}}."
+          },
+          "weight": {
+            "question": "Unesite ovdje svoju težinu u {{measurementSystem}}."
+          }
+        }
+      },
+      "ProfilesMenu": {
+        "blocks": {
+          "greeting": "Ovo su svi vaši profili u virtuelnoj garderobi",
+          "edit": {
+            "add_profile": "Pritisnite razmak ili enter da dodate novi profil i dobijete još jednu preporuku",
+            "profile_name": "Pritisnite Enter da promijenite ime vašeg profila",
+            "profile_box": "Ovo je vaš profil {{profileName}}. Možete izabrati da uredite njegove mjere ili da počnete ispočetka kako biste ponovo unijeli svoje podatke."
+          }
+        },
+        "chip": {
+          "message": "Pritisnite razmaknicu da pristupite dodatnim detaljima profila {{profileName}}"
+        }
+      },
+      "Recommendation": {
+        "lane": "Veličina {{ size }} je {{ label }} na {{ measureName }}",
+        "carousel_instruction": "Pronađite više opcija veličina ovdje",
+        "mannequin": "Maneken koji predstavlja oblik vašeg tijela"
+      },
+      "measures": {
+        "edit": "Pritisnite tastere sa strelicama da povećate ili smanjite mjeru {{measureName}}",
+        "read": "Vaša mjera za {{measureName}} iznosi {{measureValue}} u {{measureSystem}}"
+      },
+      "BodyAdjustment": {
+        "increase": "Povećajte {{measureName}}",
+        "skin_tone": "Nijansa kože {{index}} od {{total}}",
+        "mannequin": "Maneken koji predstavlja oblik vašeg tijela",
+        "decrease": "Smanjite {{measureName}}",
+        "skin_tones_group": "Odaberite ton kože modela"
+      },
+      "product_image": "Slika proizvoda"
+    },
+    "generics": {
+      "welcome": "Dobro došli u virtuelnu kabinu za probu",
+      "carousel": {
+        "next": "Prikažite sljedeću opciju",
+        "previous": "Prikaz prethodne opcije"
+      },
+      "menu": "Otvorite meni sa opcijama",
+      "toggle_section": "Proširite ili sažmite odjeljak",
+      "measure_instruction_image": "Ilustracija koja prikazuje kako se uzima mjera",
+      "product_observation": "Zapažanja o proizvodu",
+      "measurement_tape_image": "Ilustracija metarske trake",
+      "close_chart": "Zatvorite tabelu mjera"
+    }
+  },
+  "welcome": {
+    "age_disclaimer": "Oblik tijela se mijenja tokom godina i to utiče na našu kalkulaciju.",
+    "gender_f_kids": "Djevojčica",
+    "title": "Virtuelna probna kabina",
+    "gender_m_kids": "Dječak",
+    "foot_measurement_known": "Već znam svoju mjeru stopala",
+    "gender_m": "Muško",
+    "shoe_measure": "Dužina stopala",
+    "gender_f": "Žensko",
+    "gender_u": "Uniseks",
+    "subtitle": "Unesite podatke da biste isprobali ovaj proizvod",
+    "privacy_disclaimer": "Klikom na \"Dalje\" razumijete da će Sizebay koristiti vaše podatke za preporuku vaše veličine. Saznajte više u Sizebay <policy>Politici privatnosti</policy>."
+  },
+  "edit_measures": {
+    "view_less": "Prikažite manje mjera",
+    "view_all": "Prikažite još mjera"
+  },
+  "drawers": {
+    "manage": {
+      "actions": {
+        "select": "Izaberite",
+        "delete": "Obrišite"
+      },
+      "active_profile": {
+        "details_shoe": "Veličina {{size}} brenda {{brandName}}",
+        "no_name": "Unesite ime",
+        "delete": "Obrišite profil"
+      },
+      "new_profile": {
+        "input_example": "Primjer: John Smith",
+        "title": "Dodajte profil",
+        "subtitle": "Unesite naziv za ovaj profil"
+      }
+    },
+    "knobs": {
+      "kids_shoes_tips": "Savjeti za veličinu",
+      "garment_info": "Mjere odjevnog predmeta",
+      "size_content": "Vodič za stil",
+      "measurement_tape": "Metar za mjerenje",
+      "product_info": "Tjelesne mjere",
+      "size_hint_promo": "Dovršite promo akciju",
+      "size_hint": "Preporuka",
+      "sizes_conversions": "Konverzije veličina"
+    },
+    "kids_shoes_title": "Savjeti i uputstva o dječijim stopalima i obući",
+    "kids_shoes_button": "Razumijem",
+    "kids_shoes_message": "Dječja stopala porastu za pola broja svakih 2 do 4 mjeseca. Zbog ovog brzog rasta, savjetujemo vam da odaberete malo veće veličine za dijete kako bi obuća duže trajala i ne bi stezala stopala koja se brzo razvijaju."
+  },
+  "landscape_vertical_subtitle": "Postavite svoj uređaj uspravno da biste počeli koristiti",
+  "coppa_gate": {
+    "close": "Ne, imam manje od 13 godina",
+    "confirm": "Da, ja sam staratelj",
+    "prompt_title_months": "Da li ste roditelj ili staratelj djeteta koje ima {{ months }} mjeseci?",
+    "message": "Možete nastaviti da isprobavate ovaj proizvod ako ste odrasla osoba koja je kreirala ovaj profil da bi isprobala proizvod za svoje dijete.",
+    "prompt_title_years": "Da li ste roditelj ili staratelj djeteta koje ima {{ years }} godina?",
+    "title": "Potvrda starosne dobi"
+  },
+  "fetching": {
+    "subtitle": "Izračunavamo mjere kako bismo generisali idealnu preporuku veličine",
+    "title": "Skoro ste stigli!",
+    "shoe": {
+      "success": "Izračun završen!",
+      "calculating": "Izračunavam vaše mjere",
+      "analyzing": "Analiziram vaše odgovore"
+    }
+  },
+  "landscape_subtitle": "Držite telefon horizontalno da biste započeli",
+  "measurement_tape": {
+    "link_download": {
+      "in": "//static.sizebay.technology/assets/measurement_tape/measurement_tape_in_en.pdf",
+      "cm": "//static.sizebay.technology/assets/measurement_tape/measurement_tape_cm_en.pdf"
+    },
+    "title": "Metar",
+    "message": "Odštampajte, izrežite i sastavite ovu krojačku traku kako biste provjerili svoje mjere.",
+    "print": "Štampaj",
+    "print_mobile": "Odštampajte krojački metar",
+    "download": {
+      "file": {
+        "title": "Uputstva za štampanje i podešavanje metra",
+        "fold-and-rotate": "presavijte i rotirajte",
+        "how-to-do": "Štampanje:\nPrije štampanja, provjerite da li je opcija “prilagodi stranici” u dijalogu za štampanje onemogućena, kako štampač ne bi smanjio ili povećao dimenzije metra.\n\nIsijecanje:\nKoristeći makaze ili olovku, isijecite sve neprekidne crne linije označene simbolom \"makaze\" kako biste napravili segmente metra.\n\nSklapanje:\nPresavijte i zarotirajte krajeve (kako je naznačeno na štampi) spajajući isprekidane linije dok se ne dobije jedan metar.\n\nUčvrstite presavijene dijelove:\nNakon sklapanja, učvrstite presavijene dijelove metra koristeći ljepilo, selotejp ili heftalicu."
+      }
+    }
+  },
+  "foot_size": {
+    "select_region": "Izaberite region:",
+    "not_selected": "Obavezno izaberite veličinu da biste nastavili",
+    "title": "Koja je vaša veličina obuće",
+    "pattern": "{{region}} sistem",
+    "subtitle": "Izaberite vašu veličinu u"
+  },
+  "child_name": {
+    "name": "Ime",
+    "title": "Možete li nam reći ime Vašeg djeteta",
+    "subtitle": "Ovo nam pomaže da kreiramo profil za Fitting Room"
+  },
+  "size_hint": {
+    "title": "Odabrali smo neke proizvode koji Vam takođe odgovaraju",
+    "discount-original-price": "Redovna cijena: <span class='size-hint__discount-original-price discount-description-price'>{{ price }}</span> <span class='size-hint__discount-percentage'>-{{discount }}%</span>",
+    "discount-lowest-price": "Najniža cijena u prethodnih 30 dana prije sniženja: <span class='size-hint__discount-lowest-price discount-description-price'>{{ price }}</span> <span class='size-hint__discount-percentage'>-{{ discount }}%</span>",
+    "title_promo": "Dovršite promociju",
+    "try_now": "Probajte sada"
+  },
+  "size_tailor": {
+    "action_button": "Prilagođavamo za vas",
+    "title": "Prilagođen proizvod",
+    "description": "Potvrdite svoje tjelesne mjere kako bismo mogli razviti proizvod po vašoj mjeri."
+  },
+  "miscellaneous": {
+    "hannaLinks": {
+      "recommendation": "Povratak na moje rezultate",
+      "welcome": "Vratite se nazad"
+    }
+  },
+  "measure_shape": {
+    "shape_bigger": "Veće",
+    "shape_smaller": "Manje",
+    "skin_types": {
+      "toggle": "Promijenite boju kože"
+    },
+    "subtitle": "Ovo je približan oblik tijela koji generišemo na osnovu Vaših mjera. Prilagodite samo ako je potrebno.",
+    "measure_range": {
+      "1": "Znatno manje",
+      "2": "Manje",
+      "3": "Prosječno",
+      "4": "Veće",
+      "5": "Mnogo veće"
+    },
+    "shape_regular": "Pravilna",
+    "title": "Podesite oblik tijela"
+  },
+  "calculating": {
+    "subtitle": "Provjerite mjere i prilagodite ih ako je potrebno",
+    "circle_title_loading": "Učitavanje...",
+    "circle_title_completed": "Spremno!",
+    "title": "Završeno izračunavanje!"
+  },
+  "brands_grid": {
+    "subtitle": "Koji brend obično nosite",
+    "unique_brand": "Da li već nosite {{ brandName }} obuću?",
+    "search_other_brands": "Potražite drugi brend"
+  },
+  "modals": {
+    "remove_profile": {
+      "title_alt": "Da li ste sigurni da želite da obrišete ovaj profil?",
+      "title": "Obrisati profil {{profileName}}?",
+      "action": "Uklonite profil",
+      "confirm": "Obrišite profil"
+    }
+  },
+  "no_recommendation": {
+    "expected_size": "Preporučena veličina je {{recommendedSize}}.",
+    "title_shoe": "Nažalost, trenutno ovaj model i veličina nijesu dostupni u našoj prodavnici.",
+    "based_on": "Možete urediti svoje podatke da pokušate ponovo",
+    "calculate_again": "Izračunajte ponovo",
+    "title": "Vaša veličina trenutno nije dostupna",
+    "subtitle": "Nijesmo mogli pronaći odgovarajuću veličinu za mjere ispod. Prilagodite ih ako je potrebno."
+  },
+  "accessory": {
+    "welcome": {
+      "subtitle": "Da biste isprobali ovaj proizvod, pratite uputstva za mjerenje i unesite odgovarajući broj",
+      "shoe": {
+        "subtitle": "Izaberite svoju mjeru stopala ispod, prateći naše uputstvo kako da se izmjerite"
+      }
+    },
+    "bike": {
+      "recommendation": {
+        "title_suggested": "Preporučena veličina bicikla je najbolja za vašu udobnost i pravilno držanje. Nije ni previsok ni prenizak, tako da možete voziti biciklo udobno.",
+        "subtitle": "na osnovu vaše visine",
+        "title_also_fits": "Veličina bicikla koju preporučujemo je najbolja za vašu učinkovitost i držanje. Nije ni previsoka ni preniska, pa ćete moći udobno voziti biciklo.",
+        "title_not_suggested": "Preporučena veličina bicikla je najbolja za vašu udobnost i posturu. Nije ni previsoka ni preniska, pa ćete moći udobno da vozite bicikl."
+      }
+    },
+    "shoe_size": {
+      "subtitle": "Da biste probali ovaj proizvod, izaberite veličinu prema dužini stopala"
+    }
+  },
+  "foot_format": {
+    "formats": {
+      "0": {
+        "description": "Uska stopala obično imaju višak prostora sa strane cipele.",
+        "title": "Usko"
+      },
+      "1": {
+        "title": "Srednje",
+        "description": "Srednja stopala obično odgovaraju većini cipela."
+      },
+      "2": {
+        "title": "Široko",
+        "description": "Šira stopala odgovaraju po dužini cipele, ali su tijesna sa strane."
+      }
+    },
+    "subtitle": "Izaberite koliko je vaše stopalo široko da biste poboljšali odgovarajuću veličinu.",
+    "title": "Oblik stopala"
+  },
+  "landscape_warning": {
+    "title": "Virtuelna probna kabina"
+  },
+  "my_measures": {
+    "title": "Moje mjere",
+    "subtitle": "Prilagodite mjere po potrebi"
+  },
+  "subcategory": {
+    "subtitle": "Izaberite tip <strong>{{brandName}}</strong> obuće koji obično nosite",
+    "title": "Koju vrstu {{categoryName}} nosite?"
+  },
+  "model": {
+    "title": "Koju vrstu {{composedName}} nosite?",
+    "subtitle": "Izaberite model <strong>{{brandName}}</strong> obuće koji inače nosite"
+  },
+  "landscape_horizontal_subtitle": "Postavite svoj uređaj horizontalno da biste počeli sa korišćenjem",
+  "category": {
+    "subtitle": "Izaberite jedan tip sa liste ispod koji je najsličniji vašoj <strong>{{brandName}}</strong> obući",
+    "title": "Koja je vrsta vaše obuće"
+  },
+  "header": {
+    "title": "Pronalazač veličine"
+  }
+}

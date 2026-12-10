@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-27T16:37:40.065Z",
+  "generatedAt": "2026-12-10T16:50:46.646Z",
   "locales": [
     {
       "code": "br",
@@ -20,6 +20,16 @@
       "code": "mx",
       "file": "mx.json",
       "keys": 649
+    },
+    {
+      "code": "esAR",
+      "file": "esAR.json",
+      "keys": 683
+    },
+    {
+      "code": "esCT",
+      "file": "esCT.json",
+      "keys": 683
     },
     {
       "code": "en",
@@ -120,6 +130,26 @@
       "code": "sr",
       "file": "sr.json",
       "keys": 649
+    },
+    {
+      "code": "srLatn",
+      "file": "srLatn.json",
+      "keys": 676
+    },
+    {
+      "code": "bs",
+      "file": "bs.json",
+      "keys": 681
+    },
+    {
+      "code": "cnr",
+      "file": "cnr.json",
+      "keys": 681
+    },
+    {
+      "code": "sq",
+      "file": "sq.json",
+      "keys": 681
     },
     {
       "code": "ru",
