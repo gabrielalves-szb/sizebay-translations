@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T16:50:46.646Z",
+  "generatedAt": "2026-12-10T18:43:18.287Z",
   "locales": [
     {
       "code": "br",
@@ -34,11 +34,6 @@
     {
       "code": "en",
       "file": "en.json",
-      "keys": 649
-    },
-    {
-      "code": "uk",
-      "file": "uk.json",
       "keys": 649
     },
     {
@@ -157,6 +152,11 @@
       "keys": 649
     },
     {
+      "code": "ukr",
+      "file": "ukr.json",
+      "keys": 683
+    },
+    {
       "code": "lt",
       "file": "lt.json",
       "keys": 649
@@ -189,7 +189,7 @@
     {
       "code": "cn",
       "file": "cn.json",
-      "keys": 649
+      "keys": 683
     },
     {
       "code": "jp",

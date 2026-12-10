@@ -82,7 +82,8 @@
         "instructions": "我们需要知道你的<b>身高</b>，以便根据推荐给你可能的建议"
       },
       "title": "{{suffix}} {{measureName}}的测量值是多少",
-      "instructions": "{{suffix}} <b>{{measureName}}</b> 有多宽？我们需要知道 {{suffix}} {{measureName}} 的尺寸，以便向您显示可能的推荐内容，依据"
+      "instructions": "{{suffix}} <b>{{measureName}}</b> 有多宽？我们需要知道 {{suffix}} {{measureName}} 的尺寸，以便向您显示可能的推荐内容，依据",
+      "option": "选择变体"
     },
     "height": {
       "title": "你多高？",
@@ -282,7 +283,9 @@
       "esAR": "西班牙语",
       "esCT": "西班牙语（卡斯蒂利亚语）",
       "ukr": "乌克兰",
-      "zh": "中国人"
+      "zh": "中国人",
+      "sq": "阿尔巴尼亚语",
+      "srLatn": "塞尔维亚语（拉丁文）"
     },
     "select": "可用语言：{{langs}}",
     "box": "语言选择器，您正在使用{{currentLang}}语言"
@@ -413,7 +416,7 @@
     "pronoun_male": "我的",
     "got_it": "知道了",
     "enable": "使能夠",
-    "cm": "公分",
+    "cm": "厘米",
     "height": "身高",
     "male_singular": "男性",
     "uninformed": "未通知",
@@ -422,7 +425,9 @@
       "title": "用户资料"
     },
     "male": "男性",
-    "confirm_edit": "OK"
+    "confirm_edit": "OK",
+    "st": "石头",
+    "in": "英寸"
   },
   "privacy_v2": {
     "overview": {
@@ -467,7 +472,7 @@
     },
     "actions": {
       "terms": {
-        "content": "<li><a href=https://home.sizebay.com/{{lang}}/legal/conditions-of-use target=_blank>使用条款</a></li><li><a href=https://home.sizebay.com/{{lang}}/legal/privacy target=_blank>隐私政策</a></li><li><a href=https://home.sizebay.com/{{lang}}/legal/cookies-policy target=_blank>Cookie政策</a></li>",
+        "content": "<li><a href=https://sizebay.com/en/legal/terms-and-conditions/ target=_blank>使用条款</a></li><li><a href=https://sizebay.com/en/legal/privacy-policy/ target=_blank>隐私政策</a></li><li><a href=https://sizebay.com/en/legal/cookies-policy/ target=_blank>Cookie政策</a></li>",
         "conditions-use": "使用条款",
         "privacy": "隐私政策",
         "cookies": "Cookie 政策",
@@ -477,7 +482,7 @@
         "gdpr": "GDPR 合规性",
         "title": "声明",
         "lgpd": "LGPD 合规性",
-        "content": "<li><a href=https://home.sizebay.com/{{lang}}/legal/gdpr target=_blank >GDPR 合规性</a></li><li><a href=https: / /home.sizebay.com/{{lang}}/legal/lgpd target=_blank >LGPD 合规性</a></li><li><a href=https://home.sizebay.com/{ {lang }}/legal/ccpa target=_blank >CCPA 合规性</a></li><li><a href=https://sizebay.com/{{lang}}/legal/pipl target=_blank >PIPL 合规性</a></li>",
+        "content": "<li><a href=https://sizebay.com/en/legal/gdpr target=_blank >GDPR 合规性</a></li><li><a href=https://sizebay.com/en/legal/lgpd/ target=_blank >LGPD 合规性</a></li><li><a href=https://sizebay.com/en/legal/ccpa/ target=_blank >CCPA 合规性</a></li>",
         "pipl": "PIPL 合规性",
         "ccpa": "CCPA 合规性"
       },
@@ -656,18 +661,33 @@
       "vfr_button": "按空格键进入虚拟试衣间",
       "step_blocks": {
         "table": {
-          "measure_description": "这是{{size}}尺寸，在{{measureName}}上应为{{measure}}"
+          "measure_description": "这是{{size}}尺寸，在{{measureName}}上应为"
         },
         "switcher": {
           "instruction_press_space": "按空格键切换数值",
-          "option": "您当前的数值是 {{value}}"
+          "option": "您当前的数值是 {{value}}",
+          "imperial": "以英寸为单位的测量",
+          "group": "计量单位",
+          "group_age": "年龄单位",
+          "group_weight": "重量单位",
+          "group_height": "高度单位"
+        },
+        "size_system": {
+          "instruction": "您正在查看{{size}}的转换结果。",
+          "conversion": "在{{region}}地区，{{size}}的大小等于{{convertedSize}}"
         }
       },
       "greeting": "这是尺码表",
       "size_system": {
         "instruction": "您当前的尺码系统是{{sizeSystem}}。按空格键选择其他选项。"
       },
-      "instruction": "在这里，您可以将您的测量值与我们图表中列出的数值进行比较"
+      "instruction": "在这里，您可以将您的测量值与我们图表中列出的数值进行比较",
+      "drawer": {
+        "close_group_handle": "按空格键关闭该组",
+        "measurement_tape_handle": "卷尺。按空格键访问卷尺",
+        "measurement_tape_header": "胶带",
+        "measurement_tape_print_button": "按空格键打开测量尺"
+      }
     },
     "shoe": {
       "Brands": {
@@ -691,30 +711,36 @@
         "edit_action": "按空格键选择{{ shoeFormat }}"
       }
     },
-    "drawer": {
-      "measurement_tape_header": "胶带",
-      "measurement_tape_handle": "卷尺。按空格键访问卷尺",
-      "close_group_handle": "按空格键关闭该组",
-      "measurement_tape_print_button": "按空格键打开测量尺"
-    },
     "clothes": {
       "Welcome": {
         "step_blocks": {
           "gender": {
-            "question": "请选择性别以继续。您当前的性别是{{gender}}"
+            "question": "您当前的性别是{{gender}}。按空格键切换性别",
+            "options": {
+              "female": " ",
+              "male": " "
+            }
           },
           "age": {
-            "tooltip": "按空格键阅读更多关于年龄如何影响推荐的信息"
+            "tooltip": "按空格键阅读更多关于年龄如何影响推荐的信息",
+            "question": "在此输入您的年龄"
           },
           "height": {
             "question": "在此输入您的身高（{{measurementSystem}}）。"
+          },
+          "weight": {
+            "question": "请在此处输入您的{{measurementSystem}}体重"
           }
         }
       },
       "ProfilesMenu": {
         "blocks": {
           "greeting": "这些是您在虚拟试衣间中的所有个人资料",
-          "edit": "在这里，您可以选择添加或移除配置文件"
+          "edit": {
+            "add_profile": "按空格键或回车键添加新档案并获取其他推荐",
+            "profile_name": "按回车键更改您的个人资料名称",
+            "profile_box": "这是您的{{profileName}}个人资料。您可以选择编辑其测量信息，或重新开始以便再次填写您的信息。"
+          }
         },
         "chip": {
           "message": "按空格键以查看更多您的{{profileName}}个人资料的详细信息"
@@ -722,28 +748,48 @@
       },
       "Recommendation": {
         "lane": "{{ size }} 尺寸在 {{ measureName }} 上为 {{ label }}",
-        "carousel_instruction": "在这里查看更多尺寸选项"
+        "carousel_instruction": "在这里查看更多尺寸选项",
+        "mannequin": "人体模型展示您的身体形态"
       },
       "measures": {
         "edit": "按箭头键增加或减少{{measureName}}指标",
         "read": "您的{{measureName}}在{{measureSystem}}中测量为{{measureValue}}"
-      }
+      },
+      "BodyAdjustment": {
+        "increase": "增加{{measureName}}",
+        "skin_tone": "肤色 {{index}} / {{total}}",
+        "mannequin": "代表你身体形状的人体模型",
+        "decrease": "减少{{measureName}}",
+        "skin_tones_group": "选择人体模型的肤色"
+      },
+      "product_image": "产品图片"
     },
     "generics": {
-      "welcome": "欢迎来到虚拟试衣间"
+      "welcome": "欢迎来到虚拟试衣间",
+      "carousel": {
+        "next": "请查看下一个选项。",
+        "previous": "查看上一个选项"
+      },
+      "menu": "打开选项菜单",
+      "toggle_section": "展开或折叠该部分",
+      "measure_instruction_image": "插图展示如何进行测量",
+      "product_observation": "产品备注",
+      "measurement_tape_image": "卷尺插图",
+      "close_chart": "关闭度量表"
     }
   },
   "welcome": {
     "age_disclaimer": "體型隨著年齡的增長而變化，這會影響我們的計算。",
-    "gender_f_kids": "女性化",
+    "gender_f_kids": "女孩",
     "title": "虚拟试衣间",
-    "gender_m_kids": "男性",
+    "gender_m_kids": "男孩",
     "foot_measurement_known": "我已经知道我的脚尺寸",
     "gender_m": "男性",
     "shoe_measure": "脚长",
     "gender_f": "女性",
     "gender_u": "中性",
-    "subtitle": "请填写详细信息以试用此产品"
+    "subtitle": "请填写详细信息以试用此产品",
+    "privacy_disclaimer": "点击“继续”即表示您理解Sizebay将使用您的数据为您推荐尺码。详细信息请参见Sizebay的<policy>隐私政策</policy>。"
   },
   "edit_measures": {
     "view_less": "查看更少的测量值",
