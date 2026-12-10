@@ -82,7 +82,8 @@
         "instructions": "Нам потрібно знати ваш <b>зріст</b>, щоб показати вам можливі рекомендації відповідно до цього параметра.\n"
       },
       "title": "Яке значення {{measureName}} {{suffix}}?",
-      "instructions": "Яка ширина {{suffix}} <b>{{measureName}}</b>? Нам потрібно знати розмір {{suffix}} {{measureName}}, щоб показати вам можливі рекомендації відповідно до цього розміру.\n"
+      "instructions": "Яка ширина {{suffix}} <b>{{measureName}}</b>? Нам потрібно знати розмір {{suffix}} {{measureName}}, щоб показати вам можливі рекомендації відповідно до цього розміру.\n",
+      "option": "Виберіть варіацію"
     },
     "height": {
       "title": "Який у тебе зріст?",
@@ -282,7 +283,9 @@
       "esAR": "Іспанська",
       "esCT": "іспанська (каталонська)",
       "ukr": "українська",
-      "zh": "Китайська"
+      "zh": "Китайська",
+      "sq": "Албанська ",
+      "srLatn": "Сербська (латиниця)"
     },
     "select": "Доступні мови: {{langs}}",
     "box": "Вибір мови, ви використовуєте мову {{currentLang}}"
@@ -385,14 +388,14 @@
     "age": "Вік",
     "accessibility": "ДОСЯЖНІСТЬ",
     "language": "Мова",
-    "years": "Роки",
+    "years": "роки",
     "female": "Жіночий",
     "size_fit": "Розмір",
     "no_name": "Без назви",
     "pronoun_female": "Мій",
     "year": "Рік",
     "suffix_male": "твій",
-    "months": "Місяці",
+    "months": "місяці",
     "size_chart": "Таблиця розмірів",
     "chart": "Таблиця розмірів",
     "closeVfr": "Закрити віртуальну примірочну",
@@ -409,7 +412,7 @@
     "unavailable": "--",
     "other_profiles": "Інші профілі",
     "privacy": "Конфіденційність",
-    "ft": "Дюйми",
+    "ft": "Стопи",
     "pronoun_male": "Мій",
     "got_it": "Зрозуміло",
     "enable": "Увімкнути",
@@ -422,7 +425,9 @@
       "title": "Профіль користувача"
     },
     "male": "Чоловічий",
-    "confirm_edit": "OK"
+    "confirm_edit": "OK",
+    "st": "Камені",
+    "in": "Дюйми"
   },
   "privacy_v2": {
     "overview": {
@@ -467,7 +472,7 @@
     },
     "actions": {
       "terms": {
-        "content": "<li><a href=https://home.sizebay.com/{{lang}}/legal/conditions-of-use target=_blank>Умови використання</a></li><li><a href=https://home.sizebay.com/{{lang}}/legal/privacy target=_blank>Політика конфіденційності</a></li><li><a href=https://home.sizebay.com/{{lang}}/legal/cookies-policy target=_blank>Політика файлів cookie</a></li>",
+        "content": "<li><a href=https://sizebay.com/en/legal/terms-and-conditions/ target=_blank>Умови використання</a></li><li><a href=https://sizebay.com/en/legal/privacy-policy/ target=_blank>Політика конфіденційності</a></li><li><a href=https://sizebay.com/en/legal/cookies-policy/ target=_blank>Політика файлів cookie</a></li>",
         "conditions-use": "Умови використання",
         "privacy": "Політика конфіденційності",
         "cookies": "Політика файлів cookie",
@@ -477,7 +482,7 @@
         "gdpr": "Відповідність GDPR",
         "title": "Заяви",
         "lgpd": "Відповідність LGPD",
-        "content": "<li><a href=https://home.sizebay.com/{{lang}}/legal/gdpr target=_blank >Відповідність GDPR</a></li><li><a href=https: / /home.sizebay.com/{{lang}}/legal/lgpd target=_blank >Відповідність LGPD</a></li><li><a href=https://home.sizebay.com/{ {lang }}/legal/ccpa target=_blank >Відповідність CCPA</a></li><li><a href=https://sizebay.com/{{lang}}/legal/pipl target=_blank >Відповідність PIPL </a></li>",
+        "content": "<li><a href=https://sizebay.com/en/legal/gdpr target=_blank >Відповідність GDPR</a></li><li><a href=https://sizebay.com/en/legal/lgpd/ target=_blank >Відповідність LGPD</a></li><li><a href=https://sizebay.com/en/legal/ccpa/ target=_blank >Відповідність CCPA</a></li>",
         "pipl": "Відповідність PIPL",
         "ccpa": "Відповідність CCPA"
       },
@@ -656,18 +661,33 @@
       "vfr_button": "Натисніть пробіл, щоб перейти до віртуальної примірочної",
       "step_blocks": {
         "table": {
-          "measure_description": "Це розмір {{size}}, на {{measureName}} він повинен становити {{measure}}"
+          "measure_description": "Це розмір {{size}}, на {{measureName}} він повинен становити "
         },
         "switcher": {
           "instruction_press_space": "Натисніть пробіл, щоб змінити значення",
-          "option": "Ваше поточне значення — {{value}}"
+          "option": "Ваше поточне значення — {{value}}",
+          "imperial": "Вимірювання в дюймах",
+          "group": "Одиниця вимірювання",
+          "group_age": "Одиниця віку",
+          "group_weight": "Одиниця ваги",
+          "group_height": "Одиниця висоти"
+        },
+        "size_system": {
+          "instruction": "Ви зараз переглядаєте конверсії для розміру {{size}}.",
+          "conversion": "У регіоні {{region}} розмір {{size}} відповідає {{convertedSize}}"
         }
       },
       "greeting": "Це таблиця розмірів",
       "size_system": {
         "instruction": "Ваша поточна система розмірів — {{sizeSystem}}. Натисніть пробіл, щоб вибрати інший варіант."
       },
-      "instruction": "Тут ви можете порівняти свої вимірювання з тими, що наведені в нашій таблиці"
+      "instruction": "Тут ви можете порівняти свої вимірювання з тими, що наведені в нашій таблиці",
+      "drawer": {
+        "close_group_handle": "Натисніть пробіл, щоб закрити групу",
+        "measurement_tape_handle": "Мірна стрічка. Натисніть пробіл, щоб отримати доступ до мірної стрічки",
+        "measurement_tape_header": "Стрічка",
+        "measurement_tape_print_button": "Натисніть пробіл, щоб відкрити вимірювальну стрічку"
+      }
     },
     "shoe": {
       "Brands": {
@@ -691,30 +711,36 @@
         "edit_action": "Натисніть пробіл, щоб вибрати {{ shoeFormat }}"
       }
     },
-    "drawer": {
-      "measurement_tape_header": "Стрічка",
-      "measurement_tape_handle": "Мірна стрічка. Натисніть пробіл, щоб отримати доступ до мірної стрічки",
-      "close_group_handle": "Натисніть пробіл, щоб закрити групу",
-      "measurement_tape_print_button": "Натисніть пробіл, щоб відкрити вимірювальну стрічку"
-    },
     "clothes": {
       "Welcome": {
         "step_blocks": {
           "gender": {
-            "question": "Оберіть гендер, щоб продовжити. Ваш поточний гендер — {{gender}}"
+            "question": "Ваш поточний гендер — {{gender}} . Натисніть пробіл, щоб переключити гендер",
+            "options": {
+              "female": " ",
+              "male": " "
+            }
           },
           "age": {
-            "tooltip": "Натисніть пробіл, щоб дізнатися більше інформації про те, як вік впливає на рекомендацію"
+            "tooltip": "Натисніть пробіл, щоб дізнатися більше інформації про те, як вік впливає на рекомендацію",
+            "question": "Введіть свій вік тут."
           },
           "height": {
             "question": "Введіть свій зріст у {{measurementSystem}} тут."
+          },
+          "weight": {
+            "question": "Введіть свою вагу в {{measurementSystem}} тут."
           }
         }
       },
       "ProfilesMenu": {
         "blocks": {
           "greeting": "Ось всі ваші профілі у віртуальній примірочній",
-          "edit": "Тут ви можете вибрати, чи додати, чи видалити профілі"
+          "edit": {
+            "add_profile": "Натисніть пробіл або Enter, щоб додати новий профіль і отримати ще одну рекомендацію",
+            "profile_name": "Натисніть Enter, щоб змінити ім'я профілю",
+            "profile_box": "Це ваш профіль {{profileName}}. Ви можете обрати, чи змінювати його параметри, або почати спочатку, щоб знову ввести свої дані."
+          }
         },
         "chip": {
           "message": "Натисніть пробіл, щоб отримати більше деталей про профіль {{profileName}}"
@@ -722,28 +748,48 @@
       },
       "Recommendation": {
         "lane": "Розмір {{ size }} є {{ label }} на {{ measureName }}",
-        "carousel_instruction": "Знайдіть більше варіантів розміру тут"
+        "carousel_instruction": "Знайдіть більше варіантів розміру тут",
+        "mannequin": "Манекен, що відображає форму вашого тіла"
       },
       "measures": {
         "edit": "Натискайте клавіші зі стрілками, щоб збільшити або зменшити міру {{measureName}}",
         "read": "Ваш {{measureName}} становить {{measureValue}} у {{measureSystem}}"
-      }
+      },
+      "BodyAdjustment": {
+        "increase": "Збільшити {{measureName}}",
+        "skin_tone": "Відтінок шкіри {{index}} з {{total}}",
+        "mannequin": "Манекен, що відображає форму вашого тіла",
+        "decrease": "Зменшити {{measureName}}",
+        "skin_tones_group": "Виберіть відтінок шкіри манекена"
+      },
+      "product_image": "Зображення товару"
     },
     "generics": {
-      "welcome": "Ласкаво просимо до віртуальної примірочної"
+      "welcome": "Ласкаво просимо до віртуальної примірочної",
+      "carousel": {
+        "next": "Дивіться наступний варіант",
+        "previous": "Переглянути попередній варіант"
+      },
+      "menu": "Відкрити меню параметрів",
+      "toggle_section": "Розгорнути або згорнути розділ",
+      "measure_instruction_image": "Ілюстрація, що показує, як зробити вимірювання",
+      "product_observation": "Зауваження щодо продукту",
+      "measurement_tape_image": "Ілюстрація рулетки",
+      "close_chart": "Закрити таблицю вимірювань"
     }
   },
   "welcome": {
     "age_disclaimer": "З роками форма тіла змінюється, і це впливає на наш розрахунок.",
-    "gender_f_kids": "Жіночий",
+    "gender_f_kids": "Дівчина",
     "title": "Віртуальна примірочна",
-    "gender_m_kids": "чоловічого роду",
+    "gender_m_kids": "Хлопчик",
     "foot_measurement_known": "Я вже знаю розмір своєї стопи",
     "gender_m": "Чоловічий",
     "shoe_measure": "Довжина стопи",
     "gender_f": "Жіночий",
     "gender_u": "Унісекс",
-    "subtitle": "Заповніть дані, щоб приміряти цей товар"
+    "subtitle": "Заповніть дані, щоб приміряти цей товар",
+    "privacy_disclaimer": "Після натискання «Далі» ви погоджуєтесь, що Sizebay використовуватиме ваші дані для рекомендацій щодо розміру. Дізнайтеся більше у <policy>Політиці конфіденційності</policy> Sizebay."
   },
   "edit_measures": {
     "view_less": "Дивіться менше вимірювань",
