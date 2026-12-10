@@ -41,7 +41,6 @@ const CODES = [
   "he",
   "tr",
   "cn",
-  "zh",
   "jp",
   "ko",
   "th",
